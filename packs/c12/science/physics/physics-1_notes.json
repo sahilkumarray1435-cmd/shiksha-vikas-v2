@@ -1,0 +1,41 @@
+{
+  "chapterId": "physics-1",
+  "title": "Electric Charges and Fields — Quick Revision Notes",
+  "summary": "Core NCERT Class 12 Physics Chapter 1 formulas, SI units, vector relations, and Gauss's Law applications for fast board revision.",
+  "sections": [
+    {
+      "heading": "1. Basic Properties of Electric Charge",
+      "points": [
+        "Additivity: Total charge is the algebraic sum of individual charges.",
+        "Conservation: Net charge of an isolated system remains constant.",
+        "Quantization: q = ± n e, where e = 1.6 × 10⁻¹⁹ C."
+      ]
+    },
+    {
+      "heading": "2. Coulomb's Law & Permittivity",
+      "points": [
+        "Scalar form: F = (1 / 4πε₀) · (|q₁q₂| / r²), where 1 / 4πε₀ ≈ 9 × 10⁹ N·m²·C⁻².",
+        "Permittivity of free space: ε₀ = 8.854 × 10⁻¹² C²·N⁻¹·m⁻².",
+        "Dielectric constant: K = ε / ε₀ = F_vacuum / F_medium."
+      ]
+    },
+    {
+      "heading": "3. Electric Dipole Formulas (Short Dipole, r >> a)",
+      "points": [
+        "Dipole moment: p = q × 2a (directed from −q to +q, SI unit: C·m).",
+        "Axial field: E_axial = (1 / 4πε₀) · (2p / r³).",
+        "Equatorial field: E_eq = (1 / 4πε₀) · (p / r³), opposite to p.",
+        "Torque in uniform field: τ = p × E = pE sin θ (maximum at θ = 90°)."
+      ]
+    },
+    {
+      "heading": "4. Gauss's Law & Key Results",
+      "points": [
+        "Gauss's Law: Φ = ∮ E · dS = q_enclosed / ε₀ (SI unit of flux: N·m²·C⁻¹ or V·m).",
+        "Infinitely long straight wire: E = λ / (2πε₀r).",
+        "Infinite plane sheet of charge: E = σ / (2ε₀) (independent of distance).",
+        "Uniformly charged spherical shell: E_outside = kQ/r², E_inside = 0."
+      ]
+    }
+  ]
+}

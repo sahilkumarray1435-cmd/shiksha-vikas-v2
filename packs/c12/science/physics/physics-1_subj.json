@@ -1,0 +1,94 @@
+[
+  {
+    "marks": 2,
+    "tag": "VVI / High-Yield",
+    "question": "State the principle of quantization of electric charge and write its mathematical expression.",
+    "answer": "Definition: Quantization of electric charge states that the total electric charge on any charged body is always an integral multiple of the basic elementary charge (e).\n\nFormula: q = ± n e, where n = 1, 2, 3, ... (integer) and e = 1.6 × 10⁻¹⁹ C.",
+    "steps": [
+      {
+        "title": "Statement (Principle)",
+        "marks": 1,
+        "text": "The electric charge on any body always exists in discrete packets and is an integral multiple of the elementary charge e."
+      },
+      {
+        "title": "Mathematical Formula & Value",
+        "marks": 1,
+        "text": "q = ± n e, where n is any integer (1, 2, 3, ...) and e = 1.6 × 10⁻¹⁹ C."
+      }
+    ]
+  },
+  {
+    "marks": 2,
+    "tag": "VVI / High-Yield",
+    "question": "Write two important properties of electric field lines.",
+    "answer": "1. Electric field lines originate from positive charges and terminate on negative charges; they never form closed loops.\n2. Two electric field lines can never intersect each other because that would imply two directions of electric field at a single point, which is impossible.",
+    "steps": [
+      {
+        "title": "Property 1 (Origin & Termination)",
+        "marks": 1,
+        "text": "Field lines start on positive charges and end on negative charges; they do not form closed loops in electrostatics."
+      },
+      {
+        "title": "Property 2 (No Intersection)",
+        "marks": 1,
+        "text": "Two electric field lines never cross each other, because at the point of intersection there would be two tangents indicating two directions of electric field simultaneously."
+      }
+    ]
+  },
+  {
+    "marks": 5,
+    "tag": "VVI / High-Yield",
+    "question": "State Gauss's law in electrostatics and use it to derive the expression for electric field due to an infinitely long straight uniformly charged wire.",
+    "answer": "Statement: The total electric flux through a closed surface in vacuum is equal to 1/ε₀ times the net charge enclosed inside it (Φ = ∮ E·dS = q / ε₀).\n\nConstruction: Consider an infinitely long thin wire with uniform linear charge density λ. Draw a coaxial cylindrical Gaussian surface of radius r and length l around the wire.\n\nDerivation: By symmetry, E is radially outward and perpendicular to the curved surface, while parallel to the flat circular ends (flux through flat ends = 0).\nTotal flux Φ = E × (2πrl).\nEnclosed charge q = λl.\n\nResult: Applying Gauss's law, E(2πrl) = λl / ε₀ ⇒ E = λ / (2πε₀r).",
+    "steps": [
+      {
+        "title": "Gauss's Law Statement & Formula",
+        "marks": 1,
+        "text": "The total electric flux linked with any closed surface in vacuum is 1/ε₀ times the net charge enclosed by the surface:\nΦ = ∮ E · dS = q_enclosed / ε₀"
+      },
+      {
+        "title": "Gaussian Surface Setup",
+        "marks": 1,
+        "text": "Consider an infinitely long straight wire having uniform linear charge density λ. Choose a coaxial cylindrical Gaussian surface of radius r and length l."
+      },
+      {
+        "title": "Flux Calculation (Flat vs Curved Surfaces)",
+        "marks": 1.5,
+        "text": "• On both circular flat ends, angle between E and dS is 90°, so flux = 0.\n• On the curved cylindrical surface, E is parallel to dS (θ = 0°) and constant in magnitude:\nΦ = E × (2πrl)"
+      },
+      {
+        "title": "Final Formula Derivation",
+        "marks": 1.5,
+        "text": "Net charge enclosed q = λl.\nBy Gauss's law: E(2πrl) = λl / ε₀\nHence, E = λ / (2πε₀r) directed radially outward for λ > 0."
+      }
+    ]
+  },
+  {
+    "marks": 5,
+    "tag": "VVI / High-Yield",
+    "question": "Derive an expression for the electric field intensity at a point on the axial line of an electric dipole.",
+    "answer": "Definition: An electric dipole consists of two equal and opposite charges −q and +q separated by distance 2a, with dipole moment p = q(2a).\n\nSetup: Let point P lie on the axial line at distance r from the centre O of the dipole.\nField due to +q: E₁ = kq / (r − a)² (away from +q).\nField due to −q: E₂ = kq / (r + a)² (towards −q).\n\nDerivation: Net field E = E₁ − E₂ = kq [1/(r − a)² − 1/(r + a)²] = kq [4ar / (r² − a²)²] = 2kpr / (r² − a²)².\n\nShort Dipole Approximation: For r >> a, a² is neglected, giving E = 2kp / r³ = (1 / 4πε₀) · (2p / r³).",
+    "steps": [
+      {
+        "title": "Dipole Setup & Distances",
+        "marks": 1,
+        "text": "Consider charges −q at A and +q at B separated by 2a (centre O). Dipole moment p = 2aq directed from −q to +q. Point P lies on the axis at distance r from O."
+      },
+      {
+        "title": "Fields Due to Individual Charges",
+        "marks": 1.5,
+        "text": "• Field at P due to +q: E₊ = (1/4πε₀) · q / (r − a)² (along dipole axis)\n• Field at P due to −q: E₋ = (1/4πε₀) · q / (r + a)² (opposite to dipole axis)"
+      },
+      {
+        "title": "Resultant Electric Field",
+        "marks": 1.5,
+        "text": "E = E₊ − E₋ = (q / 4πε₀) [ 1/(r−a)² − 1/(r+a)² ]\n= (q / 4πε₀) [ 4ar / (r² − a²)² ]\nSince p = 2aq, E = (1 / 4πε₀) · [ 2pr / (r² − a²)² ]"
+      },
+      {
+        "title": "Short Dipole Case (r >> a)",
+        "marks": 1,
+        "text": "Neglecting a² compared to r²:\nE_axial = (1 / 4πε₀) · (2p / r³), directed along the dipole moment p."
+      }
+    ]
+  }
+]

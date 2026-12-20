@@ -1,0 +1,132 @@
+[
+  [
+    "The SI unit of electric charge is:",
+    [
+      "Ampere",
+      "Coulomb",
+      "Volt",
+      "Farad"
+    ],
+    1,
+    "Electric Charge",
+    "HIGH YIELD",
+    "Recall the relation Q = I × t (1 A·s)."
+  ],
+  [
+    "The minimum possible magnitude of free electric charge (elementary charge e) is approximately:",
+    [
+      "1.6 × 10⁻¹⁹ C",
+      "9.1 × 10⁻³¹ C",
+      "8.85 × 10⁻¹² C",
+      "6.63 × 10⁻³⁴ C"
+    ],
+    0,
+    "Quantization of Charge",
+    "HIGH YIELD",
+    "Charge on any body is an integral multiple q = ±ne of the magnitude of electron charge."
+  ],
+  [
+    "According to Coulomb's law, the electrostatic force between two stationary point charges in vacuum varies with distance r as:",
+    [
+      "1 / r",
+      "1 / r²",
+      "r²",
+      "1 / r³"
+    ],
+    1,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Electrostatic force follows an inverse-square relationship like gravitation."
+  ],
+  [
+    "The SI unit of permittivity of free space (ε₀) is:",
+    [
+      "N·m²·C⁻²",
+      "C²·N⁻¹·m⁻²",
+      "N·C⁻¹",
+      "V·m⁻¹"
+    ],
+    1,
+    "Permittivity of Free Space",
+    "HIGH YIELD",
+    "Rearrange F = (1 / 4πε₀) · (q₁q₂ / r²) to isolate ε₀."
+  ],
+  [
+    "The electric field intensity E at a point is defined as force per unit:",
+    [
+      "Positive test charge",
+      "Unit mass",
+      "Unit area",
+      "Unit dipole moment"
+    ],
+    0,
+    "Electric Field",
+    "HIGH YIELD",
+    "Use E = lim(q₀→0) F / q₀."
+  ],
+  [
+    "The SI unit of electric dipole moment (p = q × 2a) is:",
+    [
+      "C / m",
+      "C · m",
+      "N · m",
+      "V · m"
+    ],
+    1,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Multiply the unit of charge with the unit of separation length."
+  ],
+  [
+    "The torque τ acting on an electric dipole of moment p placed in a uniform electric field E at angle θ is:",
+    [
+      "pE cos θ",
+      "pE sin θ",
+      "pE tan θ",
+      "p / E"
+    ],
+    1,
+    "Dipole in Uniform Field",
+    "HIGH YIELD",
+    "Torque is given by the cross product τ = p × E."
+  ],
+  [
+    "For a short electric dipole, the ratio of electric field magnitude on the axial line to that on the equatorial line at the same distance r is:",
+    [
+      "1 : 2",
+      "2 : 1",
+      "1 : 1",
+      "4 : 1"
+    ],
+    1,
+    "Dipole Electric Field",
+    "HIGH YIELD",
+    "Compare E_axial = 2kp/r³ with E_equatorial = kp/r³."
+  ],
+  [
+    "According to Gauss's law, the total electric flux Φ through any closed surface enclosing net charge q is:",
+    [
+      "q · ε₀",
+      "q / ε₀",
+      "ε₀ / q",
+      "q / 4πε₀"
+    ],
+    1,
+    "Gauss's Law",
+    "HIGH YIELD",
+    "Surface integral ∮ E·dA depends only on enclosed charge divided by free-space permittivity."
+  ],
+  [
+    "Electric field lines never intersect each other because at the point of intersection:",
+    [
+      "Electric potential becomes zero",
+      "Two tangents would indicate two directions of electric field simultaneously",
+      "Charge cannot exist there",
+      "Flux becomes infinite"
+    ],
+    1,
+    "Electric Field Lines",
+    "HIGH YIELD",
+    "At any single point in space, the resultant electric field vector has only one unique direction."
+  ]
+]
