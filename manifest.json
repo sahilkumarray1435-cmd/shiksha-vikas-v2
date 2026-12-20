@@ -1,0 +1,26 @@
+{
+  "name": "SHIKSHA VIKAS • Class 8th–12th Offline Practice Portal",
+  "short_name": "Shiksha Vikas",
+  "description": "100% Free, Offline-First MCQ, Subjective & Revision Notes Portal for Class 8th to 12th students.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a1638",
+  "theme_color": "#0a1638",
+  "lang": "hi",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
