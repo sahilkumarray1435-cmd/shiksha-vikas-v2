@@ -11,5 +11,200 @@
     "Electrostatics",
     "HIGH YIELD",
     "V = W/q"
+  ],
+  [
+    "What is the amount of work done in moving a test charge along an equipotential surface?",
+    [
+      "Zero",
+      "Positive",
+      "Negative",
+      "Infinite"
+    ],
+    0,
+    "Equipotential Surfaces",
+    "HIGH YIELD",
+    "Work done $W = q\\Delta V$. Since $\\Delta V = 0$ on an equipotential surface, $W = 0$."
+  ],
+  [
+    "The SI unit of electric potential is:",
+    [
+      "Newton/Coulomb",
+      "Joule-Coulomb",
+      "Volt",
+      "Farad"
+    ],
+    2,
+    "Electrostatic Potential",
+    "HIGH YIELD",
+    "Electric potential is defined as work done per unit charge, measured in Joules per Coulomb, which is Volt."
+  ],
+  [
+    "The capacitance of a parallel plate capacitor increases with:",
+    [
+      "Decrease in distance between plates",
+      "Increase in distance between plates",
+      "Decrease in area of plates",
+      "Decrease in dielectric constant"
+    ],
+    0,
+    "Capacitors and Capacitance",
+    "HIGH YIELD",
+    "Capacitance $C = \\frac{\\varepsilon_0 A}{d}$. Thus, $C$ is inversely proportional to $d$ and directly proportional to $A$."
+  ],
+  [
+    "Dimensional formula of electric potential is:",
+    [
+      "[MLT^{-2}A^{-1}]",
+      "[ML^2T^{-3}A^{-1}]",
+      "[ML^2T^{-2}A^{-2}]",
+      "[MLT^{-3}A^{-2}]"
+    ],
+    1,
+    "Electrostatic Potential",
+    "HIGH YIELD",
+    "Potential = Work / Charge = $[ML^2T^{-2}] / [AT] = [ML^2T^{-3}A^{-1}]$."
+  ],
+  [
+    "If a dielectric slab is introduced between the plates of a charged parallel plate capacitor (disconnected from the battery), the electric field between the plates:",
+    [
+      "Increases",
+      "Decreases",
+      "Remains unchanged",
+      "Becomes zero"
+    ],
+    1,
+    "Dielectrics and Polarisation",
+    "HIGH YIELD",
+    "Polarisation of the dielectric sets up an internal field opposite to the external field, reducing the net electric field."
+  ],
+  [
+    "The electric potential at a distance $r$ from a point charge $q$ is proportional to:",
+    [
+      "$r$",
+      "$1/r$",
+      "$1/r^2$",
+      "$r^2$"
+    ],
+    1,
+    "Potential due to a Point Charge",
+    "HIGH YIELD",
+    "The potential due to a point charge is given by $V = \\frac{1}{4\\pi\\varepsilon_0} \\frac{q}{r}$, so $V \\propto 1/r$."
+  ],
+  [
+    "Energy stored in a capacitor of capacitance $C$ with a potential difference $V$ across its plates is given by:",
+    [
+      "CV",
+      "CV^2",
+      "\\frac{1}{2}CV^2",
+      "\\frac{1}{2}C^2V"
+    ],
+    2,
+    "Energy Stored in a Capacitor",
+    "HIGH YIELD",
+    "Electrostatic potential energy stored in a capacitor is $U = \\frac{1}{2}CV^2$."
+  ],
+  [
+    "Equipotential surfaces are always _____ to the electric field lines at any point.",
+    [
+      "Parallel",
+      "Perpendicular",
+      "At 45 degrees",
+      "At 60 degrees"
+    ],
+    1,
+    "Equipotential Surfaces",
+    "HIGH YIELD",
+    "Since $W = -q \\int \\vec{E} \\cdot d\\vec{r} = 0$ along the surface, $\\vec{E}$ must be perpendicular to $d\\vec{r}$."
+  ],
+  [
+    "Two capacitors of capacitances $C_1$ and $C_2$ are connected in series. Their equivalent capacitance is:",
+    [
+      "C_1 + C_2",
+      "\\frac{C_1 C_2}{C_1 + C_2}",
+      "\\frac{C_1 + C_2}{C_1 C_2}",
+      "\\frac{1}{C_1} + \\frac{1}{C_2}"
+    ],
+    1,
+    "Combination of Capacitors",
+    "HIGH YIELD",
+    "For series combination, $\\frac{1}{C_{eq}} = \\frac{1}{C_1} + \\frac{1}{C_2}$, which simplifies to $C_{eq} = \\frac{C_1 C_2}{C_1 + C_2}$."
+  ],
+  [
+    "The electric potential inside a charged hollow spherical conductor is:",
+    [
+      "Zero",
+      "Constant and equal to that on its surface",
+      "Varies inversely as distance from center",
+      "Varies directly as distance from center"
+    ],
+    1,
+    "Electrostatic Potential",
+    "HIGH YIELD",
+    "The electric field inside a charged hollow conductor is zero, meaning the potential is constant throughout the interior and equals the surface value."
+  ],
+  [
+    "Which of the following quantities is vector?",
+    [
+      "Electric potential",
+      "Electric potential energy",
+      "Electric intensity",
+      "Capacitance"
+    ],
+    2,
+    "Electrostatic Potential",
+    "HIGH YIELD",
+    "Electric intensity (Electric field) is a vector quantity, while potential, energy, and capacitance are scalars."
+  ],
+  [
+    "The dielectric constant of a metal is:",
+    [
+      "Zero",
+      "1",
+      "Infinity",
+      "Between 0 and 1"
+    ],
+    2,
+    "Dielectrics and Polarisation",
+    "HIGH YIELD",
+    "The electric field inside a metal is zero, implying its dielectric constant ($K$) is effectively infinite."
+  ],
+  [
+    "If the distance between two plates of a capacitor is doubled, its capacitance:",
+    [
+      "Doubles",
+      "Halves",
+      "Remains same",
+      "Quadruples"
+    ],
+    1,
+    "Capacitors and Capacitance",
+    "HIGH YIELD",
+    "Capacitance $C \\propto 1/d$. Doubling $d$ halves the capacitance."
+  ],
+  [
+    "Torque experienced by an electric dipole placed in a uniform electric field is maximum when the angle between dipole moment and electric field is:",
+    [
+      "0 degrees",
+      "90 degrees",
+      "180 degrees",
+      "45 degrees"
+    ],
+    1,
+    "Electrostatic Potential",
+    "HIGH YIELD",
+    "Torque $\\tau = pE \\sin\\theta$. $\\sin\\theta$ is maximum when $\\theta = 90^\\circ$."
+  ],
+  [
+    "Van de Graaff generator is a device used for:",
+    [
+      "Storing electrical energy",
+      "Generating high high-voltage potentials",
+      "Measuring current",
+      "Detecting charges"
+    ],
+    1,
+    "Van de Graaff Generator",
+    "HIGH YIELD",
+    "A Van de Graaff generator is an electrostatic generator that can accumulate very high electromotive forces (voltages) of the order of millions of volts."
   ]
 ]
