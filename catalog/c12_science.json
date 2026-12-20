@@ -1159,7 +1159,9 @@
       "no": 2,
       "name": "Electrostatic Potential and Capacitance",
       "by": "",
-      "alt": ""
+      "alt": "",
+      "mcqPack": "c12/science/physics/physics-2_mcq.json",
+      "mcqCount": 1
     },
     {
       "id": "physics-3",
