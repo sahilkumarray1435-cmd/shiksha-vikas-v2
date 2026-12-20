@@ -1,0 +1,519 @@
+{
+  "version": 1,
+  "stream": "c10",
+  "title": "Class 10th Bihar Board / NCERT",
+  "subjects": [
+    {
+      "id": "hindi",
+      "icon": "🇮🇳",
+      "name": "हिंदी",
+      "name_hi": "हिंदी",
+      "name_en": "Hindi"
+    },
+    {
+      "id": "english",
+      "icon": "🇬🇧",
+      "name": "English",
+      "name_hi": "English",
+      "name_en": "English"
+    },
+    {
+      "id": "science",
+      "icon": "🔬",
+      "name": "Science",
+      "name_hi": "विज्ञान (Science)",
+      "name_en": "Science"
+    },
+    {
+      "id": "maths",
+      "icon": "📐",
+      "name": "Maths",
+      "name_hi": "गणित (Maths)",
+      "name_en": "Maths"
+    },
+    {
+      "id": "sst",
+      "icon": "🌍",
+      "name": "Social Science",
+      "name_hi": "सामाजिक विज्ञान",
+      "name_en": "Social Science"
+    },
+    {
+      "id": "sanskrit",
+      "icon": "📜",
+      "name": "Sanskrit",
+      "name_hi": "संस्कृत",
+      "name_en": "Sanskrit"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c10_hindi-1",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2",
+      "no": 1,
+      "name": "श्रम विभाजन और जाति प्रथा",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_hindi-2",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2",
+      "no": 2,
+      "name": "विष के दाँत",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_hindi-3",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2",
+      "no": 3,
+      "name": "भारत से हम क्या सीखें",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_hindi-4",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2",
+      "no": 4,
+      "name": "नाखून क्यों बढ़ते हैं",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_hindi-5",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2",
+      "no": 5,
+      "name": "हिंदी व्याकरण",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_english-1",
+      "sub": "english",
+      "grp": "Panorama Part-2",
+      "no": 1,
+      "name": "The Pace for Living",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_english-2",
+      "sub": "english",
+      "grp": "Panorama Part-2",
+      "no": 2,
+      "name": "Me and the Ecology Bit",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_english-3",
+      "sub": "english",
+      "grp": "Panorama Part-2",
+      "no": 3,
+      "name": "Gillu",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_english-4",
+      "sub": "english",
+      "grp": "Panorama Part-2",
+      "no": 4,
+      "name": "Grammar & Composition",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-1",
+      "sub": "science",
+      "grp": "Chemistry",
+      "no": 1,
+      "name": "Chemical Reactions and Equations",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-2",
+      "sub": "science",
+      "grp": "Chemistry",
+      "no": 2,
+      "name": "Acids, Bases and Salts",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-3",
+      "sub": "science",
+      "grp": "Chemistry",
+      "no": 3,
+      "name": "Metals and Non-metals",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-4",
+      "sub": "science",
+      "grp": "Chemistry",
+      "no": 4,
+      "name": "Carbon and its Compounds",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-5",
+      "sub": "science",
+      "grp": "Chemistry",
+      "no": 5,
+      "name": "Periodic Classification of Elements",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-6",
+      "sub": "science",
+      "grp": "Biology",
+      "no": 6,
+      "name": "Life Processes",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-7",
+      "sub": "science",
+      "grp": "Biology",
+      "no": 7,
+      "name": "Control and Coordination",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-8",
+      "sub": "science",
+      "grp": "Biology",
+      "no": 8,
+      "name": "How do Organisms Reproduce?",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-9",
+      "sub": "science",
+      "grp": "Biology",
+      "no": 9,
+      "name": "Heredity and Evolution",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-10",
+      "sub": "science",
+      "grp": "Biology",
+      "no": 10,
+      "name": "Our Environment",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-11",
+      "sub": "science",
+      "grp": "Physics",
+      "no": 11,
+      "name": "Light — Reflection and Refraction",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-12",
+      "sub": "science",
+      "grp": "Physics",
+      "no": 12,
+      "name": "The Human Eye and the Colourful World",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-13",
+      "sub": "science",
+      "grp": "Physics",
+      "no": 13,
+      "name": "Electricity",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-14",
+      "sub": "science",
+      "grp": "Physics",
+      "no": 14,
+      "name": "Magnetic Effects of Electric Current",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_science-15",
+      "sub": "science",
+      "grp": "Physics",
+      "no": 15,
+      "name": "Sources of Energy",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-1",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 1,
+      "name": "Real Numbers",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-2",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 2,
+      "name": "Polynomials",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-3",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 3,
+      "name": "Pair of Linear Equations in Two Variables",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-4",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 4,
+      "name": "Quadratic Equations",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-5",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 5,
+      "name": "Arithmetic Progressions",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-6",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 6,
+      "name": "Triangles",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-7",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 7,
+      "name": "Coordinate Geometry",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-8",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 8,
+      "name": "Introduction to Trigonometry",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-9",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 9,
+      "name": "Some Applications of Trigonometry",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-10",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 10,
+      "name": "Circles",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-11",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 11,
+      "name": "Areas Related to Circles",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-12",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 12,
+      "name": "Surface Areas and Volumes",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-13",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 13,
+      "name": "Statistics",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_maths-14",
+      "sub": "maths",
+      "grp": "NCERT / BSEB Class 10 Maths",
+      "no": 14,
+      "name": "Probability",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sst-1",
+      "sub": "sst",
+      "grp": "History",
+      "no": 1,
+      "name": "Rise of Nationalism in Europe",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sst-2",
+      "sub": "sst",
+      "grp": "History",
+      "no": 2,
+      "name": "Socialism and Communism",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sst-3",
+      "sub": "sst",
+      "grp": "History",
+      "no": 3,
+      "name": "Nationalism in India",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sst-4",
+      "sub": "sst",
+      "grp": "Geography",
+      "no": 4,
+      "name": "Resources and Development",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sst-5",
+      "sub": "sst",
+      "grp": "Geography",
+      "no": 5,
+      "name": "Agriculture",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sst-6",
+      "sub": "sst",
+      "grp": "Geography",
+      "no": 6,
+      "name": "Minerals and Energy Resources",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sst-7",
+      "sub": "sst",
+      "grp": "Civics & Economics",
+      "no": 7,
+      "name": "Power Sharing",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sst-8",
+      "sub": "sst",
+      "grp": "Civics & Economics",
+      "no": 8,
+      "name": "Federalism",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sst-9",
+      "sub": "sst",
+      "grp": "Civics & Economics",
+      "no": 9,
+      "name": "Development",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sst-10",
+      "sub": "sst",
+      "grp": "Civics & Economics",
+      "no": 10,
+      "name": "Money and Credit",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sanskrit-1",
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2",
+      "no": 1,
+      "name": "मङ्गलम्",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sanskrit-2",
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2",
+      "no": 2,
+      "name": "पाटलिपुत्रवैभवम्",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sanskrit-3",
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2",
+      "no": 3,
+      "name": "अलसकथा",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c10_sanskrit-4",
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2",
+      "no": 4,
+      "name": "संस्कृत व्याकरण",
+      "by": "",
+      "alt": ""
+    }
+  ]
+}

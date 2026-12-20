@@ -1,0 +1,1399 @@
+{
+  "version": 1,
+  "stream": "c12_science",
+  "title": "Class 12th Science (BSEB / NCERT)",
+  "subjects": [
+    {
+      "id": "hindi",
+      "icon": "🇮🇳",
+      "name": "हिंदी",
+      "name_hi": "हिंदी",
+      "name_en": "Hindi"
+    },
+    {
+      "id": "english",
+      "icon": "🇬🇧",
+      "name": "English",
+      "name_hi": "English",
+      "name_en": "English"
+    },
+    {
+      "id": "biology",
+      "icon": "🧬",
+      "name": "Biology",
+      "name_hi": "जीव विज्ञान (Bio)",
+      "name_en": "Biology"
+    },
+    {
+      "id": "chemistry",
+      "icon": "⚗️",
+      "name": "Chemistry",
+      "name_hi": "रसायन (Chem)",
+      "name_en": "Chemistry"
+    },
+    {
+      "id": "physics",
+      "icon": "⚛️",
+      "name": "Physics",
+      "name_hi": "भौतिकी (Phy)",
+      "name_en": "Physics"
+    },
+    {
+      "id": "maths",
+      "icon": "📐",
+      "name": "Maths",
+      "name_hi": "गणित (Maths)",
+      "name_en": "Maths"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "hindi-1",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 1,
+      "name": "बातचीत",
+      "by": "बालकृष्ण भट्ट • निबंध",
+      "alt": "Baatcheet"
+    },
+    {
+      "id": "hindi-2",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 2,
+      "name": "उसने कहा था",
+      "by": "चंद्रधर शर्मा गुलेरी • कहानी",
+      "alt": "Usne Kaha Tha"
+    },
+    {
+      "id": "hindi-3",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 3,
+      "name": "संपूर्ण क्रांति",
+      "by": "जयप्रकाश नारायण • भाषण",
+      "alt": "Sampoorna Kranti"
+    },
+    {
+      "id": "hindi-4",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 4,
+      "name": "अर्धनारीश्वर",
+      "by": "रामधारी सिंह 'दिनकर' • निबंध",
+      "alt": "Ardhanarishwar"
+    },
+    {
+      "id": "hindi-5",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 5,
+      "name": "रोज",
+      "by": "सच्चिदानंद हीरानंद वात्स्यायन 'अज्ञेय' • कहानी",
+      "alt": "Roj"
+    },
+    {
+      "id": "hindi-6",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 6,
+      "name": "एक लेख और एक पत्र",
+      "by": "भगत सिंह • पत्र/लेख",
+      "alt": "Ek Lekh Aur Ek Patra"
+    },
+    {
+      "id": "hindi-7",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 7,
+      "name": "ओ सदानीरा",
+      "by": "जगदीशचंद्र माथुर • निबंध",
+      "alt": "O Sadanira"
+    },
+    {
+      "id": "hindi-8",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 8,
+      "name": "सिपाही की माँ",
+      "by": "मोहन राकेश • एकांकी",
+      "alt": "Sipahi Ki Maa"
+    },
+    {
+      "id": "hindi-9",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 9,
+      "name": "प्रगीत और समाज",
+      "by": "नामवर सिंह • आलोचना",
+      "alt": "Prageet Aur Samaj"
+    },
+    {
+      "id": "hindi-10",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 10,
+      "name": "जूठन",
+      "by": "ओमप्रकाश वाल्मीकि • आत्मकथा",
+      "alt": "Joothan"
+    },
+    {
+      "id": "hindi-11",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 11,
+      "name": "हँसते हुए मेरा अकेलापन",
+      "by": "मलयज • डायरी",
+      "alt": "Hanste Hue Mera Akelapan"
+    },
+    {
+      "id": "hindi-12",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 12,
+      "name": "तिरिछ",
+      "by": "उदय प्रकाश • कहानी",
+      "alt": "Tirichh"
+    },
+    {
+      "id": "hindi-13",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Prose (Digant Part-2)",
+      "no": 13,
+      "name": "शिक्षा",
+      "by": "जे. कृष्णमूर्ति • संभाषण",
+      "alt": "Shiksha"
+    },
+    {
+      "id": "hindi-14",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 14,
+      "name": "कड़बक",
+      "by": "मलिक मुहम्मद जायसी",
+      "alt": "Kadbak"
+    },
+    {
+      "id": "hindi-15",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 15,
+      "name": "पद",
+      "by": "सूरदास",
+      "alt": "Pad — Surdas"
+    },
+    {
+      "id": "hindi-16",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 16,
+      "name": "पद",
+      "by": "तुलसीदास",
+      "alt": "Pad — Tulsidas"
+    },
+    {
+      "id": "hindi-17",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 17,
+      "name": "छप्पय",
+      "by": "नाभादास",
+      "alt": "Chhappay"
+    },
+    {
+      "id": "hindi-18",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 18,
+      "name": "कवित्त",
+      "by": "भूषण",
+      "alt": "Kavitt"
+    },
+    {
+      "id": "hindi-19",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 19,
+      "name": "तुमुल कोलाहल कलह में",
+      "by": "जयशंकर प्रसाद",
+      "alt": "Tumul Kolahal Kalah Mein"
+    },
+    {
+      "id": "hindi-20",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 20,
+      "name": "पुत्र-वियोग",
+      "by": "सुभद्रा कुमारी चौहान",
+      "alt": "Putra-Viyog"
+    },
+    {
+      "id": "hindi-21",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 21,
+      "name": "उषा",
+      "by": "शमशेर बहादुर सिंह",
+      "alt": "Usha"
+    },
+    {
+      "id": "hindi-22",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 22,
+      "name": "जन-जन का चेहरा एक",
+      "by": "गजानन माधव 'मुक्तिबोध'",
+      "alt": "Jan-Jan Ka Chehra Ek"
+    },
+    {
+      "id": "hindi-23",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 23,
+      "name": "अधिनायक",
+      "by": "रघुवीर सहाय",
+      "alt": "Adhinayak"
+    },
+    {
+      "id": "hindi-24",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 24,
+      "name": "प्यारे नन्हे बेटे को",
+      "by": "विनोद कुमार शुक्ल",
+      "alt": "Pyare Nanhe Bete Ko"
+    },
+    {
+      "id": "hindi-25",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 25,
+      "name": "हार-जीत",
+      "by": "अशोक वाजपेयी",
+      "alt": "Haar-Jeet"
+    },
+    {
+      "id": "hindi-26",
+      "sub": "hindi",
+      "grp": "काव्य खंड — Poetry (Digant Part-2)",
+      "no": 26,
+      "name": "गाँव का घर",
+      "by": "ज्ञानेंद्रपति",
+      "alt": "Gaon Ka Ghar"
+    },
+    {
+      "id": "hindi-27",
+      "sub": "hindi",
+      "grp": "प्रतिपूर्ति — Supplementary (3 Chapters)",
+      "no": 27,
+      "name": "रस्सी का टुकड़ा",
+      "by": "गाइ डी मोपासाँ",
+      "alt": "Rassi Ka Tukda"
+    },
+    {
+      "id": "hindi-28",
+      "sub": "hindi",
+      "grp": "प्रतिपूर्ति — Supplementary (3 Chapters)",
+      "no": 28,
+      "name": "क्लर्क की मौत",
+      "by": "अंतोन चेखव",
+      "alt": "Clerk Ki Maut"
+    },
+    {
+      "id": "hindi-29",
+      "sub": "hindi",
+      "grp": "प्रतिपूर्ति — Supplementary (3 Chapters)",
+      "no": 29,
+      "name": "पेशगी",
+      "by": "हेनरी लोपेज",
+      "alt": "Peshgi"
+    },
+    {
+      "id": "hindi-30",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 30,
+      "name": "संज्ञा",
+      "by": "",
+      "alt": "Noun"
+    },
+    {
+      "id": "hindi-31",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 31,
+      "name": "सर्वनाम",
+      "by": "",
+      "alt": "Pronoun"
+    },
+    {
+      "id": "hindi-32",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 32,
+      "name": "विशेषण",
+      "by": "",
+      "alt": "Adjective"
+    },
+    {
+      "id": "hindi-33",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 33,
+      "name": "क्रिया",
+      "by": "",
+      "alt": "Verb"
+    },
+    {
+      "id": "hindi-34",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 34,
+      "name": "कारक",
+      "by": "",
+      "alt": "Case"
+    },
+    {
+      "id": "hindi-35",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 35,
+      "name": "काल",
+      "by": "",
+      "alt": "Tense"
+    },
+    {
+      "id": "hindi-36",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 36,
+      "name": "लिंग",
+      "by": "",
+      "alt": "Gender"
+    },
+    {
+      "id": "hindi-37",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 37,
+      "name": "वचन",
+      "by": "",
+      "alt": "Number"
+    },
+    {
+      "id": "hindi-38",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 38,
+      "name": "संधि",
+      "by": "",
+      "alt": "Sandhi"
+    },
+    {
+      "id": "hindi-39",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 39,
+      "name": "समास",
+      "by": "",
+      "alt": "Samas"
+    },
+    {
+      "id": "hindi-40",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 40,
+      "name": "उपसर्ग",
+      "by": "",
+      "alt": "Prefix"
+    },
+    {
+      "id": "hindi-41",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 41,
+      "name": "प्रत्यय",
+      "by": "",
+      "alt": "Suffix"
+    },
+    {
+      "id": "hindi-42",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 42,
+      "name": "पर्यायवाची शब्द",
+      "by": "",
+      "alt": "Synonyms"
+    },
+    {
+      "id": "hindi-43",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 43,
+      "name": "विलोम शब्द",
+      "by": "",
+      "alt": "Antonyms"
+    },
+    {
+      "id": "hindi-44",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 44,
+      "name": "मुहावरे और लोकोक्तियाँ",
+      "by": "",
+      "alt": "Idioms"
+    },
+    {
+      "id": "hindi-45",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 45,
+      "name": "अनेक शब्दों के लिए एक शब्द",
+      "by": "",
+      "alt": "One-Word Substitution"
+    },
+    {
+      "id": "hindi-46",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 46,
+      "name": "वाक्य शुद्धि",
+      "by": "",
+      "alt": "Sentence Correction"
+    },
+    {
+      "id": "hindi-47",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 47,
+      "name": "निबंध",
+      "by": "",
+      "alt": "Essay"
+    },
+    {
+      "id": "hindi-48",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 48,
+      "name": "पत्र-लेखन",
+      "by": "",
+      "alt": "Letter"
+    },
+    {
+      "id": "hindi-49",
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Grammar & Composition",
+      "no": 49,
+      "name": "संक्षेपण",
+      "by": "",
+      "alt": "Precis"
+    },
+    {
+      "id": "english-1",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-2 (11 Chapters)",
+      "no": 1,
+      "name": "Indian Civilization and Culture",
+      "by": "M. Gandhi",
+      "alt": ""
+    },
+    {
+      "id": "english-2",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-2 (11 Chapters)",
+      "no": 2,
+      "name": "Bharat is My Home",
+      "by": "Dr. Zakir Hussain",
+      "alt": ""
+    },
+    {
+      "id": "english-3",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-2 (11 Chapters)",
+      "no": 3,
+      "name": "A Pinch of Snuff",
+      "by": "Manohar Malgonkar",
+      "alt": ""
+    },
+    {
+      "id": "english-4",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-2 (11 Chapters)",
+      "no": 4,
+      "name": "I Have a Dream",
+      "by": "Martin Luther King Jr.",
+      "alt": ""
+    },
+    {
+      "id": "english-5",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-2 (11 Chapters)",
+      "no": 5,
+      "name": "Ideas That Have Helped Mankind",
+      "by": "B. Russell",
+      "alt": ""
+    },
+    {
+      "id": "english-6",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-2 (11 Chapters)",
+      "no": 6,
+      "name": "The Artist",
+      "by": "Shiga Naoya",
+      "alt": ""
+    },
+    {
+      "id": "english-7",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-2 (11 Chapters)",
+      "no": 7,
+      "name": "A Child is Born",
+      "by": "Germaine Greer",
+      "alt": ""
+    },
+    {
+      "id": "english-8",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-2 (11 Chapters)",
+      "no": 8,
+      "name": "How Free is the Press",
+      "by": "Dorothy L. Sayers",
+      "alt": ""
+    },
+    {
+      "id": "english-9",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-2 (11 Chapters)",
+      "no": 9,
+      "name": "The Earth",
+      "by": "H. E. Bates",
+      "alt": ""
+    },
+    {
+      "id": "english-10",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-2 (11 Chapters)",
+      "no": 10,
+      "name": "India Through a Traveller's Eyes",
+      "by": "Pearl S. Buck",
+      "alt": ""
+    },
+    {
+      "id": "english-11",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-2 (11 Chapters)",
+      "no": 11,
+      "name": "A Marriage Proposal",
+      "by": "Anton Chekhov",
+      "alt": ""
+    },
+    {
+      "id": "english-12",
+      "sub": "english",
+      "grp": "Poetry (10 Poems)",
+      "no": 12,
+      "name": "Sweetest Love, I Do Not Goe",
+      "by": "John Donne",
+      "alt": ""
+    },
+    {
+      "id": "english-13",
+      "sub": "english",
+      "grp": "Poetry (10 Poems)",
+      "no": 13,
+      "name": "Song of Myself",
+      "by": "Walt Whitman",
+      "alt": ""
+    },
+    {
+      "id": "english-14",
+      "sub": "english",
+      "grp": "Poetry (10 Poems)",
+      "no": 14,
+      "name": "Now the Leaves are Falling Fast",
+      "by": "W. H. Auden",
+      "alt": ""
+    },
+    {
+      "id": "english-15",
+      "sub": "english",
+      "grp": "Poetry (10 Poems)",
+      "no": 15,
+      "name": "Ode to Autumn",
+      "by": "John Keats",
+      "alt": ""
+    },
+    {
+      "id": "english-16",
+      "sub": "english",
+      "grp": "Poetry (10 Poems)",
+      "no": 16,
+      "name": "An Epitaph",
+      "by": "Walter de la Mare",
+      "alt": ""
+    },
+    {
+      "id": "english-17",
+      "sub": "english",
+      "grp": "Poetry (10 Poems)",
+      "no": 17,
+      "name": "The Soldier",
+      "by": "Rupert Brooke",
+      "alt": ""
+    },
+    {
+      "id": "english-18",
+      "sub": "english",
+      "grp": "Poetry (10 Poems)",
+      "no": 18,
+      "name": "Macavity: The Mystery Cat",
+      "by": "T. S. Eliot",
+      "alt": ""
+    },
+    {
+      "id": "english-19",
+      "sub": "english",
+      "grp": "Poetry (10 Poems)",
+      "no": 19,
+      "name": "Fire-Hymn",
+      "by": "Keki N. Daruwalla",
+      "alt": ""
+    },
+    {
+      "id": "english-20",
+      "sub": "english",
+      "grp": "Poetry (10 Poems)",
+      "no": 20,
+      "name": "Snake",
+      "by": "D. H. Lawrence",
+      "alt": ""
+    },
+    {
+      "id": "english-21",
+      "sub": "english",
+      "grp": "Poetry (10 Poems)",
+      "no": 21,
+      "name": "My Grandmother's House",
+      "by": "Kamala Das",
+      "alt": ""
+    },
+    {
+      "id": "english-22",
+      "sub": "english",
+      "grp": "Story of English",
+      "no": 22,
+      "name": "Old English",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-23",
+      "sub": "english",
+      "grp": "Story of English",
+      "no": 23,
+      "name": "Middle English",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-24",
+      "sub": "english",
+      "grp": "Story of English",
+      "no": 24,
+      "name": "Modern English",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-25",
+      "sub": "english",
+      "grp": "Story of English",
+      "no": 25,
+      "name": "English as a World Language",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-26",
+      "sub": "english",
+      "grp": "Story of English",
+      "no": 26,
+      "name": "Future of English",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-27",
+      "sub": "english",
+      "grp": "Story of English",
+      "no": 27,
+      "name": "Drama & Novel in English",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-28",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 28,
+      "name": "Tense",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-29",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 29,
+      "name": "Voice",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-30",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 30,
+      "name": "Narration",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-31",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 31,
+      "name": "Modals",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-32",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 32,
+      "name": "Prepositions",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-33",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 33,
+      "name": "Articles",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-34",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 34,
+      "name": "Subject-Verb Agreement",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-35",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 35,
+      "name": "Spelling",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-36",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 36,
+      "name": "Idioms & Phrases",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-37",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 37,
+      "name": "Synonyms / Antonyms",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-38",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 38,
+      "name": "Essay",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-39",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 39,
+      "name": "Letter",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "english-40",
+      "sub": "english",
+      "grp": "Grammar & Writing",
+      "no": 40,
+      "name": "Precis",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-1",
+      "sub": "biology",
+      "grp": "Unit 1: Reproduction • 14 Marks",
+      "no": 1,
+      "name": "Reproduction in Organisms",
+      "by": "",
+      "alt": "",
+      "mcqPack": "c12/science/biology/biology-1_mcq.json",
+      "mcqCount": 5
+    },
+    {
+      "id": "biology-2",
+      "sub": "biology",
+      "grp": "Unit 1: Reproduction • 14 Marks",
+      "no": 2,
+      "name": "Sexual Reproduction in Flowering Plants",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-3",
+      "sub": "biology",
+      "grp": "Unit 1: Reproduction • 14 Marks",
+      "no": 3,
+      "name": "Human Reproduction",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-4",
+      "sub": "biology",
+      "grp": "Unit 1: Reproduction • 14 Marks",
+      "no": 4,
+      "name": "Reproductive Health",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-5",
+      "sub": "biology",
+      "grp": "Unit 2: Genetics and Evolution • 18 Marks",
+      "no": 5,
+      "name": "Principles of Inheritance and Variation",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-6",
+      "sub": "biology",
+      "grp": "Unit 2: Genetics and Evolution • 18 Marks",
+      "no": 6,
+      "name": "Molecular Basis of Inheritance",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-7",
+      "sub": "biology",
+      "grp": "Unit 2: Genetics and Evolution • 18 Marks",
+      "no": 7,
+      "name": "Evolution",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-8",
+      "sub": "biology",
+      "grp": "Unit 3: Biology in Human Welfare • 14 Marks",
+      "no": 8,
+      "name": "Human Health and Disease",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-9",
+      "sub": "biology",
+      "grp": "Unit 3: Biology in Human Welfare • 14 Marks",
+      "no": 9,
+      "name": "Strategies for Enhancement in Food Production",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-10",
+      "sub": "biology",
+      "grp": "Unit 3: Biology in Human Welfare • 14 Marks",
+      "no": 10,
+      "name": "Microbes in Human Welfare",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-11",
+      "sub": "biology",
+      "grp": "Unit 4: Biotechnology • 10 Marks",
+      "no": 11,
+      "name": "Biotechnology: Principles and Processes",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-12",
+      "sub": "biology",
+      "grp": "Unit 4: Biotechnology • 10 Marks",
+      "no": 12,
+      "name": "Biotechnology and its Applications",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-13",
+      "sub": "biology",
+      "grp": "Unit 5: Ecology • 14 Marks",
+      "no": 13,
+      "name": "Organisms and Populations",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-14",
+      "sub": "biology",
+      "grp": "Unit 5: Ecology • 14 Marks",
+      "no": 14,
+      "name": "Ecosystem",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-15",
+      "sub": "biology",
+      "grp": "Unit 5: Ecology • 14 Marks",
+      "no": 15,
+      "name": "Biodiversity and Conservation",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "biology-16",
+      "sub": "biology",
+      "grp": "Unit 5: Ecology • 14 Marks",
+      "no": 16,
+      "name": "Environmental Issues",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-1",
+      "sub": "chemistry",
+      "grp": "Physical Chemistry",
+      "no": 1,
+      "name": "The Solid State",
+      "by": "04 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-2",
+      "sub": "chemistry",
+      "grp": "Physical Chemistry",
+      "no": 2,
+      "name": "Solutions",
+      "by": "05 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-3",
+      "sub": "chemistry",
+      "grp": "Physical Chemistry",
+      "no": 3,
+      "name": "Electrochemistry",
+      "by": "05 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-4",
+      "sub": "chemistry",
+      "grp": "Physical Chemistry",
+      "no": 4,
+      "name": "Chemical Kinetics",
+      "by": "05 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-5",
+      "sub": "chemistry",
+      "grp": "Physical Chemistry",
+      "no": 5,
+      "name": "Surface Chemistry",
+      "by": "04 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-6",
+      "sub": "chemistry",
+      "grp": "Inorganic Chemistry",
+      "no": 6,
+      "name": "General Principles and Processes of Isolation of Elements (Metallurgy)",
+      "by": "03 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-7",
+      "sub": "chemistry",
+      "grp": "Inorganic Chemistry",
+      "no": 7,
+      "name": "The p-Block Elements",
+      "by": "08 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-8",
+      "sub": "chemistry",
+      "grp": "Inorganic Chemistry",
+      "no": 8,
+      "name": "The d- and f-Block Elements",
+      "by": "05 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-9",
+      "sub": "chemistry",
+      "grp": "Inorganic Chemistry",
+      "no": 9,
+      "name": "Coordination Compounds",
+      "by": "03 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-10",
+      "sub": "chemistry",
+      "grp": "Organic Chemistry",
+      "no": 10,
+      "name": "Haloalkanes and Haloarenes",
+      "by": "04 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-11",
+      "sub": "chemistry",
+      "grp": "Organic Chemistry",
+      "no": 11,
+      "name": "Alcohols, Phenols and Ethers",
+      "by": "04 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-12",
+      "sub": "chemistry",
+      "grp": "Organic Chemistry",
+      "no": 12,
+      "name": "Aldehydes, Ketones and Carboxylic Acids",
+      "by": "06 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-13",
+      "sub": "chemistry",
+      "grp": "Organic Chemistry",
+      "no": 13,
+      "name": "Amines (Organic Compounds Containing Nitrogen)",
+      "by": "04 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-14",
+      "sub": "chemistry",
+      "grp": "Organic Chemistry",
+      "no": 14,
+      "name": "Biomolecules",
+      "by": "04 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-15",
+      "sub": "chemistry",
+      "grp": "Organic Chemistry",
+      "no": 15,
+      "name": "Polymers",
+      "by": "03 Marks",
+      "alt": ""
+    },
+    {
+      "id": "chemistry-16",
+      "sub": "chemistry",
+      "grp": "Organic Chemistry",
+      "no": 16,
+      "name": "Chemistry in Everyday Life",
+      "by": "03 Marks",
+      "alt": ""
+    },
+    {
+      "id": "physics-1",
+      "sub": "physics",
+      "grp": "Unit 1: Electrostatics • 08 Marks",
+      "no": 1,
+      "name": "Electric Charges and Fields",
+      "by": "",
+      "alt": "",
+      "mcqPack": "c12/science/physics/physics-1_mcq.json",
+      "subjPack": "c12/science/physics/physics-1_subj.json",
+      "notesPack": "c12/science/physics/physics-1_notes.json",
+      "mcqCount": 10,
+      "subjCount": 4
+    },
+    {
+      "id": "physics-2",
+      "sub": "physics",
+      "grp": "Unit 1: Electrostatics • 08 Marks",
+      "no": 2,
+      "name": "Electrostatic Potential and Capacitance",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-3",
+      "sub": "physics",
+      "grp": "Unit 2: Current Electricity • 07 Marks",
+      "no": 3,
+      "name": "Current Electricity",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-4",
+      "sub": "physics",
+      "grp": "Unit 3: Magnetic Effects of Current & Magnetism • 08 Marks",
+      "no": 4,
+      "name": "Moving Charges and Magnetism",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-5",
+      "sub": "physics",
+      "grp": "Unit 3: Magnetic Effects of Current & Magnetism • 08 Marks",
+      "no": 5,
+      "name": "Magnetism and Matter",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-6",
+      "sub": "physics",
+      "grp": "Unit 4: Electromagnetic Induction & AC • 08 Marks",
+      "no": 6,
+      "name": "Electromagnetic Induction",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-7",
+      "sub": "physics",
+      "grp": "Unit 4: Electromagnetic Induction & AC • 08 Marks",
+      "no": 7,
+      "name": "Alternating Current",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-8",
+      "sub": "physics",
+      "grp": "Unit 5: Electromagnetic Waves • 03 Marks",
+      "no": 8,
+      "name": "Electromagnetic Waves",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-9",
+      "sub": "physics",
+      "grp": "Unit 6: Optics • 14 Marks",
+      "no": 9,
+      "name": "Ray Optics and Optical Instruments",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-10",
+      "sub": "physics",
+      "grp": "Unit 6: Optics • 14 Marks",
+      "no": 10,
+      "name": "Wave Optics",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-11",
+      "sub": "physics",
+      "grp": "Unit 7: Dual Nature of Radiation & Matter • 04 Marks",
+      "no": 11,
+      "name": "Dual Nature of Radiation and Matter",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-12",
+      "sub": "physics",
+      "grp": "Unit 8: Atoms and Nuclei • 06 Marks",
+      "no": 12,
+      "name": "Atoms",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-13",
+      "sub": "physics",
+      "grp": "Unit 8: Atoms and Nuclei • 06 Marks",
+      "no": 13,
+      "name": "Nuclei",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-14",
+      "sub": "physics",
+      "grp": "Unit 9: Electronic Devices • 07 Marks",
+      "no": 14,
+      "name": "Semiconductor Electronics: Materials, Devices & Simple Circuits",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "physics-15",
+      "sub": "physics",
+      "grp": "Unit 10: Communication Systems • 05 Marks",
+      "no": 15,
+      "name": "Communication Systems",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-1",
+      "sub": "maths",
+      "grp": "Unit 1: Relations and Functions • 10 Marks",
+      "no": 1,
+      "name": "Relations and Functions",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-2",
+      "sub": "maths",
+      "grp": "Unit 1: Relations and Functions • 10 Marks",
+      "no": 2,
+      "name": "Inverse Trigonometric Functions",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-3",
+      "sub": "maths",
+      "grp": "Unit 2: Algebra • 13 Marks",
+      "no": 3,
+      "name": "Matrices",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-4",
+      "sub": "maths",
+      "grp": "Unit 2: Algebra • 13 Marks",
+      "no": 4,
+      "name": "Determinants",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-5",
+      "sub": "maths",
+      "grp": "Unit 3: Calculus • 44 Marks",
+      "no": 5,
+      "name": "Continuity and Differentiability",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-6",
+      "sub": "maths",
+      "grp": "Unit 3: Calculus • 44 Marks",
+      "no": 6,
+      "name": "Application of Derivatives",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-7",
+      "sub": "maths",
+      "grp": "Unit 3: Calculus • 44 Marks",
+      "no": 7,
+      "name": "Integrals",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-8",
+      "sub": "maths",
+      "grp": "Unit 3: Calculus • 44 Marks",
+      "no": 8,
+      "name": "Application of Integrals",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-9",
+      "sub": "maths",
+      "grp": "Unit 3: Calculus • 44 Marks",
+      "no": 9,
+      "name": "Differential Equations",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-10",
+      "sub": "maths",
+      "grp": "Unit 4: Vectors and 3D Geometry • 17 Marks",
+      "no": 10,
+      "name": "Vector Algebra",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-11",
+      "sub": "maths",
+      "grp": "Unit 4: Vectors and 3D Geometry • 17 Marks",
+      "no": 11,
+      "name": "Three-Dimensional Geometry",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-12",
+      "sub": "maths",
+      "grp": "Unit 5: Linear Programming • 06 Marks",
+      "no": 12,
+      "name": "Linear Programming",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "maths-13",
+      "sub": "maths",
+      "grp": "Unit 6: Probability • 10 Marks",
+      "no": 13,
+      "name": "Probability",
+      "by": "",
+      "alt": ""
+    }
+  ]
+}

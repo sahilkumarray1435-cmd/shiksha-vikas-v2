@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "app": "Shiksha Vikas V2",
+  "updatedAt": "2026-12-20",
+  "streams": {
+    "c12_science": {
+      "title": "Class 12 Science",
+      "catalog": "catalog/c12_science.json",
+      "chapters": 149
+    },
+    "c12_arts": {
+      "title": "Class 12 Arts",
+      "catalog": "catalog/c12_arts.json",
+      "chapters": 24
+    },
+    "c12_commerce": {
+      "title": "Class 12 Commerce",
+      "catalog": "catalog/c12_commerce.json",
+      "chapters": 20
+    },
+    "c11_science": {
+      "title": "Class 11 Science",
+      "catalog": "catalog/c11_science.json",
+      "chapters": 32
+    },
+    "c11_arts": {
+      "title": "Class 11 Arts",
+      "catalog": "catalog/c11_arts.json",
+      "chapters": 6
+    },
+    "c11_commerce": {
+      "title": "Class 11 Commerce",
+      "catalog": "catalog/c11_commerce.json",
+      "chapters": 6
+    },
+    "c10": {
+      "title": "Class 10",
+      "catalog": "catalog/c10.json",
+      "chapters": 52
+    },
+    "c9": {
+      "title": "Class 9",
+      "catalog": "catalog/c9.json",
+      "chapters": 21
+    },
+    "c8": {
+      "title": "Class 8",
+      "catalog": "catalog/c8.json",
+      "chapters": 19
+    }
+  }
+}

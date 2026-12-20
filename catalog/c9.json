@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "stream": "c9",
+  "title": "Class 9th Bihar Board / NCERT",
+  "subjects": [
+    {
+      "id": "hindi",
+      "icon": "🇮🇳",
+      "name": "हिंदी",
+      "name_hi": "हिंदी",
+      "name_en": "Hindi"
+    },
+    {
+      "id": "english",
+      "icon": "🇬🇧",
+      "name": "English",
+      "name_hi": "English",
+      "name_en": "English"
+    },
+    {
+      "id": "science",
+      "icon": "🔬",
+      "name": "Science",
+      "name_hi": "विज्ञान (Science)",
+      "name_en": "Science"
+    },
+    {
+      "id": "maths",
+      "icon": "📐",
+      "name": "Maths",
+      "name_hi": "गणित (Maths)",
+      "name_en": "Maths"
+    },
+    {
+      "id": "sst",
+      "icon": "🌍",
+      "name": "Social Science",
+      "name_hi": "सामाजिक विज्ञान",
+      "name_en": "Social Science"
+    },
+    {
+      "id": "sanskrit",
+      "icon": "📜",
+      "name": "Sanskrit",
+      "name_hi": "संस्कृत",
+      "name_en": "Sanskrit"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c9_hindi-1",
+      "sub": "hindi",
+      "grp": "Syllabus",
+      "no": 1,
+      "name": "Chapter 1 (Ready for AI Factory Packs)",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_english-1",
+      "sub": "english",
+      "grp": "Syllabus",
+      "no": 1,
+      "name": "Chapter 1 (Ready for AI Factory Packs)",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_science-1",
+      "sub": "science",
+      "grp": "NCERT Class 9 Science",
+      "no": 1,
+      "name": "Matter in Our Surroundings",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_science-2",
+      "sub": "science",
+      "grp": "NCERT Class 9 Science",
+      "no": 2,
+      "name": "Is Matter Around Us Pure?",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_science-3",
+      "sub": "science",
+      "grp": "NCERT Class 9 Science",
+      "no": 3,
+      "name": "Atoms and Molecules",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_science-4",
+      "sub": "science",
+      "grp": "NCERT Class 9 Science",
+      "no": 4,
+      "name": "The Fundamental Unit of Life",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_science-5",
+      "sub": "science",
+      "grp": "NCERT Class 9 Science",
+      "no": 5,
+      "name": "Tissues",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_science-6",
+      "sub": "science",
+      "grp": "NCERT Class 9 Science",
+      "no": 6,
+      "name": "Motion",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_science-7",
+      "sub": "science",
+      "grp": "NCERT Class 9 Science",
+      "no": 7,
+      "name": "Force and Laws of Motion",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_science-8",
+      "sub": "science",
+      "grp": "NCERT Class 9 Science",
+      "no": 8,
+      "name": "Gravitation",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_science-9",
+      "sub": "science",
+      "grp": "NCERT Class 9 Science",
+      "no": 9,
+      "name": "Work and Energy",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_maths-1",
+      "sub": "maths",
+      "grp": "NCERT Class 9 Maths",
+      "no": 1,
+      "name": "Number Systems",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_maths-2",
+      "sub": "maths",
+      "grp": "NCERT Class 9 Maths",
+      "no": 2,
+      "name": "Polynomials",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_maths-3",
+      "sub": "maths",
+      "grp": "NCERT Class 9 Maths",
+      "no": 3,
+      "name": "Coordinate Geometry",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_maths-4",
+      "sub": "maths",
+      "grp": "NCERT Class 9 Maths",
+      "no": 4,
+      "name": "Linear Equations in Two Variables",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_maths-5",
+      "sub": "maths",
+      "grp": "NCERT Class 9 Maths",
+      "no": 5,
+      "name": "Lines and Angles",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_maths-6",
+      "sub": "maths",
+      "grp": "NCERT Class 9 Maths",
+      "no": 6,
+      "name": "Triangles",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_maths-7",
+      "sub": "maths",
+      "grp": "NCERT Class 9 Maths",
+      "no": 7,
+      "name": "Circles",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_maths-8",
+      "sub": "maths",
+      "grp": "NCERT Class 9 Maths",
+      "no": 8,
+      "name": "Surface Areas and Volumes",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_sst-1",
+      "sub": "sst",
+      "grp": "Syllabus",
+      "no": 1,
+      "name": "Chapter 1 (Ready for AI Factory Packs)",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c9_sanskrit-1",
+      "sub": "sanskrit",
+      "grp": "Syllabus",
+      "no": 1,
+      "name": "Chapter 1 (Ready for AI Factory Packs)",
+      "by": "",
+      "alt": ""
+    }
+  ]
+}

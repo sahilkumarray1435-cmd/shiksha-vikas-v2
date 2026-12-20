@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "stream": "c11_science",
+  "title": "Class 11th Science",
+  "subjects": [
+    {
+      "id": "hindi",
+      "icon": "🇮🇳",
+      "name": "हिंदी",
+      "name_hi": "हिंदी",
+      "name_en": "Hindi"
+    },
+    {
+      "id": "english",
+      "icon": "🇬🇧",
+      "name": "English",
+      "name_hi": "English",
+      "name_en": "English"
+    },
+    {
+      "id": "biology",
+      "icon": "🧬",
+      "name": "Biology",
+      "name_hi": "जीव विज्ञान (Bio)",
+      "name_en": "Biology"
+    },
+    {
+      "id": "chemistry",
+      "icon": "⚗️",
+      "name": "Chemistry",
+      "name_hi": "रसायन (Chem)",
+      "name_en": "Chemistry"
+    },
+    {
+      "id": "physics",
+      "icon": "⚛️",
+      "name": "Physics",
+      "name_hi": "भौतिकी (Phy)",
+      "name_en": "Physics"
+    },
+    {
+      "id": "maths",
+      "icon": "📐",
+      "name": "Maths",
+      "name_hi": "गणित (Maths)",
+      "name_en": "Maths"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c11_science_hindi-1",
+      "sub": "hindi",
+      "grp": "दिगंत भाग-1",
+      "no": 1,
+      "name": "पूस की रात",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_hindi-2",
+      "sub": "hindi",
+      "grp": "दिगंत भाग-1",
+      "no": 2,
+      "name": "कविता की परख",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_hindi-3",
+      "sub": "hindi",
+      "grp": "दिगंत भाग-1",
+      "no": 3,
+      "name": "हिंदी व्याकरण",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_english-1",
+      "sub": "english",
+      "grp": "Rainbow Part-1",
+      "no": 1,
+      "name": "Animals in Prison",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_english-2",
+      "sub": "english",
+      "grp": "Rainbow Part-1",
+      "no": 2,
+      "name": "Nalanda: Ancient Seat of Learning",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_english-3",
+      "sub": "english",
+      "grp": "Rainbow Part-1",
+      "no": 3,
+      "name": "Grammar",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_biology-1",
+      "sub": "biology",
+      "grp": "NCERT Class 11 Biology",
+      "no": 1,
+      "name": "The Living World",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_biology-2",
+      "sub": "biology",
+      "grp": "NCERT Class 11 Biology",
+      "no": 2,
+      "name": "Biological Classification",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_biology-3",
+      "sub": "biology",
+      "grp": "NCERT Class 11 Biology",
+      "no": 3,
+      "name": "Plant Kingdom",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_biology-4",
+      "sub": "biology",
+      "grp": "NCERT Class 11 Biology",
+      "no": 4,
+      "name": "Animal Kingdom",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_biology-5",
+      "sub": "biology",
+      "grp": "NCERT Class 11 Biology",
+      "no": 5,
+      "name": "Cell: The Unit of Life",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_biology-6",
+      "sub": "biology",
+      "grp": "NCERT Class 11 Biology",
+      "no": 6,
+      "name": "Biomolecules",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_chemistry-1",
+      "sub": "chemistry",
+      "grp": "NCERT Class 11 Chemistry",
+      "no": 1,
+      "name": "Some Basic Concepts of Chemistry",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_chemistry-2",
+      "sub": "chemistry",
+      "grp": "NCERT Class 11 Chemistry",
+      "no": 2,
+      "name": "Structure of Atom",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_chemistry-3",
+      "sub": "chemistry",
+      "grp": "NCERT Class 11 Chemistry",
+      "no": 3,
+      "name": "Classification of Elements",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_chemistry-4",
+      "sub": "chemistry",
+      "grp": "NCERT Class 11 Chemistry",
+      "no": 4,
+      "name": "Chemical Bonding",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_chemistry-5",
+      "sub": "chemistry",
+      "grp": "NCERT Class 11 Chemistry",
+      "no": 5,
+      "name": "Thermodynamics",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_chemistry-6",
+      "sub": "chemistry",
+      "grp": "NCERT Class 11 Chemistry",
+      "no": 6,
+      "name": "Equilibrium",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_physics-1",
+      "sub": "physics",
+      "grp": "NCERT Class 11 Physics",
+      "no": 1,
+      "name": "Units and Measurements",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_physics-2",
+      "sub": "physics",
+      "grp": "NCERT Class 11 Physics",
+      "no": 2,
+      "name": "Motion in a Straight Line",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_physics-3",
+      "sub": "physics",
+      "grp": "NCERT Class 11 Physics",
+      "no": 3,
+      "name": "Motion in a Plane",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_physics-4",
+      "sub": "physics",
+      "grp": "NCERT Class 11 Physics",
+      "no": 4,
+      "name": "Laws of Motion",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_physics-5",
+      "sub": "physics",
+      "grp": "NCERT Class 11 Physics",
+      "no": 5,
+      "name": "Work, Energy and Power",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_physics-6",
+      "sub": "physics",
+      "grp": "NCERT Class 11 Physics",
+      "no": 6,
+      "name": "Gravitation",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_physics-7",
+      "sub": "physics",
+      "grp": "NCERT Class 11 Physics",
+      "no": 7,
+      "name": "Thermodynamics",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_maths-1",
+      "sub": "maths",
+      "grp": "NCERT Class 11 Maths",
+      "no": 1,
+      "name": "Sets",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_maths-2",
+      "sub": "maths",
+      "grp": "NCERT Class 11 Maths",
+      "no": 2,
+      "name": "Relations and Functions",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_maths-3",
+      "sub": "maths",
+      "grp": "NCERT Class 11 Maths",
+      "no": 3,
+      "name": "Trigonometric Functions",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_maths-4",
+      "sub": "maths",
+      "grp": "NCERT Class 11 Maths",
+      "no": 4,
+      "name": "Complex Numbers",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_maths-5",
+      "sub": "maths",
+      "grp": "NCERT Class 11 Maths",
+      "no": 5,
+      "name": "Permutations and Combinations",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_maths-6",
+      "sub": "maths",
+      "grp": "NCERT Class 11 Maths",
+      "no": 6,
+      "name": "Straight Lines",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c11_science_maths-7",
+      "sub": "maths",
+      "grp": "NCERT Class 11 Maths",
+      "no": 7,
+      "name": "Limits and Derivatives",
+      "by": "",
+      "alt": ""
+    }
+  ]
+}

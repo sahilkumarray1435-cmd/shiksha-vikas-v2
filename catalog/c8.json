@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "stream": "c8",
+  "title": "Class 8th Bihar Board / NCERT",
+  "subjects": [
+    {
+      "id": "hindi",
+      "icon": "🇮🇳",
+      "name": "हिंदी",
+      "name_hi": "हिंदी",
+      "name_en": "Hindi"
+    },
+    {
+      "id": "english",
+      "icon": "🇬🇧",
+      "name": "English",
+      "name_hi": "English",
+      "name_en": "English"
+    },
+    {
+      "id": "science",
+      "icon": "🔬",
+      "name": "Science",
+      "name_hi": "विज्ञान (Science)",
+      "name_en": "Science"
+    },
+    {
+      "id": "maths",
+      "icon": "📐",
+      "name": "Maths",
+      "name_hi": "गणित (Maths)",
+      "name_en": "Maths"
+    },
+    {
+      "id": "sst",
+      "icon": "🌍",
+      "name": "Social Science",
+      "name_hi": "सामाजिक विज्ञान",
+      "name_en": "Social Science"
+    },
+    {
+      "id": "sanskrit",
+      "icon": "📜",
+      "name": "Sanskrit",
+      "name_hi": "संस्कृत",
+      "name_en": "Sanskrit"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c8_hindi-1",
+      "sub": "hindi",
+      "grp": "Syllabus",
+      "no": 1,
+      "name": "Chapter 1 (Ready for AI Factory Packs)",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_english-1",
+      "sub": "english",
+      "grp": "Syllabus",
+      "no": 1,
+      "name": "Chapter 1 (Ready for AI Factory Packs)",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_science-1",
+      "sub": "science",
+      "grp": "NCERT Class 8 Science",
+      "no": 1,
+      "name": "Crop Production and Management",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_science-2",
+      "sub": "science",
+      "grp": "NCERT Class 8 Science",
+      "no": 2,
+      "name": "Microorganisms: Friend and Foe",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_science-3",
+      "sub": "science",
+      "grp": "NCERT Class 8 Science",
+      "no": 3,
+      "name": "Coal and Petroleum",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_science-4",
+      "sub": "science",
+      "grp": "NCERT Class 8 Science",
+      "no": 4,
+      "name": "Combustion and Flame",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_science-5",
+      "sub": "science",
+      "grp": "NCERT Class 8 Science",
+      "no": 5,
+      "name": "Force and Pressure",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_science-6",
+      "sub": "science",
+      "grp": "NCERT Class 8 Science",
+      "no": 6,
+      "name": "Friction",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_science-7",
+      "sub": "science",
+      "grp": "NCERT Class 8 Science",
+      "no": 7,
+      "name": "Sound",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_science-8",
+      "sub": "science",
+      "grp": "NCERT Class 8 Science",
+      "no": 8,
+      "name": "Light",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_maths-1",
+      "sub": "maths",
+      "grp": "NCERT Class 8 Maths",
+      "no": 1,
+      "name": "Rational Numbers",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_maths-2",
+      "sub": "maths",
+      "grp": "NCERT Class 8 Maths",
+      "no": 2,
+      "name": "Linear Equations in One Variable",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_maths-3",
+      "sub": "maths",
+      "grp": "NCERT Class 8 Maths",
+      "no": 3,
+      "name": "Understanding Quadrilaterals",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_maths-4",
+      "sub": "maths",
+      "grp": "NCERT Class 8 Maths",
+      "no": 4,
+      "name": "Squares and Square Roots",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_maths-5",
+      "sub": "maths",
+      "grp": "NCERT Class 8 Maths",
+      "no": 5,
+      "name": "Cubes and Cube Roots",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_maths-6",
+      "sub": "maths",
+      "grp": "NCERT Class 8 Maths",
+      "no": 6,
+      "name": "Comparing Quantities",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_maths-7",
+      "sub": "maths",
+      "grp": "NCERT Class 8 Maths",
+      "no": 7,
+      "name": "Mensuration",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_sst-1",
+      "sub": "sst",
+      "grp": "Syllabus",
+      "no": 1,
+      "name": "Chapter 1 (Ready for AI Factory Packs)",
+      "by": "",
+      "alt": ""
+    },
+    {
+      "id": "c8_sanskrit-1",
+      "sub": "sanskrit",
+      "grp": "Syllabus",
+      "no": 1,
+      "name": "Chapter 1 (Ready for AI Factory Packs)",
+      "by": "",
+      "alt": ""
+    }
+  ]
+}
