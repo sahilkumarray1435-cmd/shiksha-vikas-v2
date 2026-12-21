@@ -1,0 +1,2030 @@
+[
+  [
+    "Which of the following is an amorphous solid?",
+    [
+      "Quartz",
+      "Glass",
+      "Common salt",
+      "Sugar"
+    ],
+    1,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Amorphous solids lack long-range order and are considered supercooled liquids."
+  ],
+  [
+    "Which of the following exhibits anisotropy?",
+    [
+      "Glass",
+      "Plastic",
+      "Quartz",
+      "Rubber"
+    ],
+    2,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Crystalline solids show different physical properties in different directions."
+  ],
+  [
+    "The number of particles per unit cell in a simple cubic unit cell is:",
+    [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    0,
+    "Unit Cell Types",
+    "HIGH YIELD",
+    "Corner atoms are shared by 8 unit cells, so 8 x (1/8) = 1."
+  ],
+  [
+    "The coordination number of a body-centered cubic (BCC) arrangement is:",
+    [
+      "6",
+      "8",
+      "12",
+      "4"
+    ],
+    1,
+    "Coordination Number",
+    "HIGH YIELD",
+    "Each atom in BCC touches 8 other surrounding atoms."
+  ],
+  [
+    "Which crystal system has all sides equal and all angles equal to 90 degrees?",
+    [
+      "Triclinic",
+      "Monoclinic",
+      "Cubic",
+      "Hexagonal"
+    ],
+    2,
+    "Crystal Systems",
+    "HIGH YIELD",
+    "Cubic system has a = b = c and alpha = beta = gamma = 90 degrees."
+  ],
+  [
+    "The packing efficiency of a face-centered cubic (FCC) structure is:",
+    [
+      "52.4%",
+      "68.0%",
+      "74.0%",
+      "48.0%"
+    ],
+    2,
+    "Packing Efficiency",
+    "HIGH YIELD",
+    "FCC represents closest packing of spheres."
+  ],
+  [
+    "Schottky defect is generally observed in:",
+    [
+      "NaCl",
+      "CsCl",
+      "AgCl",
+      "All of these"
+    ],
+    3,
+    "Point Defects",
+    "HIGH YIELD",
+    "Schottky defect occurs in ionic solids where cation and anion sizes are similar."
+  ],
+  [
+    "Frenkel defect is caused due to:",
+    [
+      "Displacement of an ion to an interstitial site",
+      "Loss of an atom from the surface",
+      "Equal number of cations and anions missing",
+      "Presence of extra electrons"
+    ],
+    0,
+    "Point Defects",
+    "HIGH YIELD",
+    "Frenkel defect is a dislocation defect seen when ions differ much in size."
+  ],
+  [
+    "Which defect decreases the density of a crystal?",
+    [
+      "Frenkel defect",
+      "Schottky defect",
+      "Interstitial defect",
+      "F-center"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "Atoms completely leave the crystal lattice in Schottky defect."
+  ],
+  [
+    "Electrical conductivity of semiconductors increases with:",
+    [
+      "Decrease in temperature",
+      "Increase in temperature",
+      "Addition of impurities",
+      "Both increase in temperature and doping"
+    ],
+    3,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Thermal excitation and doping both help promote electrons to the conduction band."
+  ],
+  [
+    "Which substance shows antiferromagnetism?",
+    [
+      "MnO",
+      "Fe3O4",
+      "O2",
+      "NaCl"
+    ],
+    0,
+    "Magnetic Properties",
+    "HIGH YIELD",
+    "Antiferromagnetic substances have equal number of parallel and antiparallel magnetic moments."
+  ],
+  [
+    "The radius ratio (r+/r-) for tetrahedral coordination is:",
+    [
+      "0.155 - 0.225",
+      "0.225 - 0.414",
+      "0.414 - 0.732",
+      "0.732 - 1.000"
+    ],
+    1,
+    "Radius Ratio Rule",
+    "HIGH YIELD",
+    "Tetrahedral geometry corresponds to the 0.225 to 0.414 range."
+  ],
+  [
+    "Graphite is an example of which type of solid?",
+    [
+      "Ionic",
+      "Covalent",
+      "Molecular",
+      "Metallic"
+    ],
+    1,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Graphite consists of carbon atoms held by covalent bonds in layers."
+  ],
+  [
+    "The total number of crystal systems is:",
+    [
+      "4",
+      "7",
+      "14",
+      "32"
+    ],
+    1,
+    "Crystal Systems",
+    "HIGH YIELD",
+    "Bravais lattices are 14, but fundamental crystal systems are 7."
+  ],
+  [
+    "The formula of a compound formed by elements X and Y in ccp where X atoms occupy corners and Y atoms occupy face centers is:",
+    [
+      "XY",
+      "XY3",
+      "X3Y",
+      "XY4"
+    ],
+    1,
+    "Formula of Compounds",
+    "HIGH YIELD",
+    "X = 8 x (1/8) = 1; Y = 6 x (1/2) = 3."
+  ],
+  [
+    "F-centers are responsible for:",
+    [
+      "Density change",
+      "Color in ionic crystals",
+      "Magnetic properties",
+      "Electrical resistance"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "Trapped electrons in anion vacancies absorb visible light."
+  ],
+  [
+    "Which of the following is ferromagnetic?",
+    [
+      "Fe",
+      "NaCl",
+      "H2O",
+      "C6H6"
+    ],
+    0,
+    "Magnetic Properties",
+    "HIGH YIELD",
+    "Iron, cobalt, and nickel are classic ferromagnetic substances."
+  ],
+  [
+    "The packing efficiency of simple cubic lattice is:",
+    [
+      "52.4%",
+      "68%",
+      "74%",
+      "48%"
+    ],
+    0,
+    "Packing Efficiency",
+    "HIGH YIELD",
+    "Only a little more than half of the space is occupied in simple cubic."
+  ],
+  [
+    "Which of the following is a network solid?",
+    [
+      "SO2(s)",
+      "I2(s)",
+      "Diamond",
+      "H2O(ice)"
+    ],
+    2,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Diamond is a giant macromolecule held by covalent bonds."
+  ],
+  [
+    "Edge length of a unit cell is represented by:",
+    [
+      "a",
+      "d",
+      "r",
+      "z"
+    ],
+    0,
+    "Unit Cell Parameters",
+    "HIGH YIELD",
+    "Unit cell dimensions are specified by edge lengths a, b, c and angles."
+  ],
+  [
+    "The coordination number of Cs in CsCl crystal is:",
+    [
+      "6",
+      "8",
+      "4",
+      "12"
+    ],
+    1,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "CsCl adopts a body-centered type ionic packing with 8:8 coordination."
+  ],
+  [
+    "Silicon doped with boron is a:",
+    [
+      "n-type semiconductor",
+      "p-type semiconductor",
+      "Insulator",
+      "Metallic conductor"
+    ],
+    1,
+    "Semiconductors",
+    "HIGH YIELD",
+    "Boron is group 13, creating electron holes (p-type)."
+  ],
+  [
+    "Silicon doped with phosphorus is a:",
+    [
+      "n-type semiconductor",
+      "p-type semiconductor",
+      "Superconductor",
+      "Insulator"
+    ],
+    0,
+    "Semiconductors",
+    "HIGH YIELD",
+    "Phosphorus is group 15, providing extra electrons (n-type)."
+  ],
+  [
+    "What is the coordination number in a hexagonal close-packed (hcp) structure?",
+    [
+      "6",
+      "8",
+      "12",
+      "4"
+    ],
+    2,
+    "Close Packing",
+    "HIGH YIELD",
+    "In hcp and ccp, each sphere is touched by 12 others."
+  ],
+  [
+    "The density (d) of a unit cell can be expressed as:",
+    [
+      "d = (Z * M) / (a^3 * N_A)",
+      "d = (a^3 * M) / (Z * N_A)",
+      "d = (Z * N_A) / (M * a^3)",
+      "d = (M * N_A) / (Z * a^3)"
+    ],
+    0,
+    "Density Calculations",
+    "HIGH YIELD",
+    "Derived from mass of unit cell divided by volume."
+  ],
+  [
+    "Which ionic compound shows both Frenkel and Schottky defects?",
+    [
+      "NaCl",
+      "KCl",
+      "AgBr",
+      "CsCl"
+    ],
+    2,
+    "Point Defects",
+    "HIGH YIELD",
+    "Silver bromide is unique in showing both defect types."
+  ],
+  [
+    "Total number of Bravais lattices possible in crystal systems is:",
+    [
+      "7",
+      "14",
+      "32",
+      "230"
+    ],
+    1,
+    "Crystal Systems",
+    "HIGH YIELD",
+    "The 7 crystal systems expand into 14 distinct Bravais lattices."
+  ],
+  [
+    "Piezoelectric crystals develop electric charge on:",
+    [
+      "Heating",
+      "Cooling",
+      "Applying mechanical stress",
+      "Illumination"
+    ],
+    2,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Pressure produces electric polarization in piezoelectric substances."
+  ],
+  [
+    "Amorphous solids can also be called:",
+    [
+      "Pseudo solids or supercooled liquids",
+      "True solids",
+      "Crystalline solids",
+      "Ionic solids"
+    ],
+    0,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "They flow very slowly under gravity, hence called supercooled liquids."
+  ],
+  [
+    "Which of the following has a face-centered cubic structure?",
+    [
+      "NaCl",
+      "Cu",
+      "Both NaCl and Cu",
+      "Iron(alpha)"
+    ],
+    2,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "Both face-centered cubic ionic salts and many metals adopt FCC."
+  ],
+  [
+    "The void left by touching three spheres in one layer and one sphere in adjacent layer is:",
+    [
+      "Tetrahedral void",
+      "Octahedral void",
+      "Cubic void",
+      "None"
+    ],
+    0,
+    "Voids",
+    "HIGH YIELD",
+    "Surrounded by four spheres at the corners of a tetrahedron."
+  ],
+  [
+    "An octahedral void is formed by how many spheres?",
+    [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    2,
+    "Voids",
+    "HIGH YIELD",
+    "Formed by the combination of two triangular voids in adjacent layers."
+  ],
+  [
+    "If the radius of an octahedral void is r and radius of spheres in close packing is R, then r/R is:",
+    [
+      "0.225",
+      "0.414",
+      "0.732",
+      "1.000"
+    ],
+    1,
+    "Radius Ratio Rule",
+    "HIGH YIELD",
+    "Standard limiting radius ratio for octahedral coordination."
+  ],
+  [
+    "Ferrimagnetism is observed in:",
+    [
+      "Fe3O4",
+      "NaCl",
+      "TiO2",
+      "C6H6"
+    ],
+    0,
+    "Magnetic Properties",
+    "HIGH YIELD",
+    "Magnetic moments are aligned in parallel and antiparallel directions in unequal numbers."
+  ],
+  [
+    "Which metal crystallizes in a body-centered cubic lattice?",
+    [
+      "Sodium",
+      "Copper",
+      "Gold",
+      "Silver"
+    ],
+    0,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "Alkali metals like Na and K typically form BCC at room temperature."
+  ],
+  [
+    "What is the unit of edge length 'a' in calculations?",
+    [
+      "pm or cm",
+      "atm",
+      "Joule",
+      "mol/L"
+    ],
+    0,
+    "Unit Cell Calculations",
+    "HIGH YIELD",
+    "Picometers (pm) or centimeters (cm) are standard length units."
+  ],
+  [
+    "Amorphous solids are:",
+    [
+      "Isotropic",
+      "Anisotropic",
+      "Directional",
+      "None"
+    ],
+    0,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Physical properties are identical in all directions due to random arrangement."
+  ],
+  [
+    "Crystalline solids are:",
+    [
+      "Isotropic",
+      "Anisotropic",
+      "Amorphous",
+      "Supercooled"
+    ],
+    1,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Long-range order causes direction-dependent physical properties."
+  ],
+  [
+    "Which of the following is a molecular solid?",
+    [
+      "Dry ice (CO2)",
+      "Silicon carbide",
+      "Graphite",
+      "Magnesium oxide"
+    ],
+    0,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Solid carbon dioxide consists of discrete molecules held by weak forces."
+  ],
+  [
+    "What type of semiconductor is obtained by doping germanium with gallium?",
+    [
+      "n-type",
+      "p-type",
+      "Intrinsic",
+      "Superconductor"
+    ],
+    1,
+    "Semiconductors",
+    "HIGH YIELD",
+    "Gallium is group 13, creating holes."
+  ],
+  [
+    "In a face-centered cubic lattice, a unit cell is shared by how many neighboring unit cells?",
+    [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    0,
+    "Unit Cells",
+    "HIGH YIELD",
+    "A unit cell shares faces with 6 neighbors, corners with 8, edges with 12."
+  ],
+  [
+    "The percentage of empty space in a body-centered cubic unit cell is:",
+    [
+      "32%",
+      "68%",
+      "26%",
+      "48%"
+    ],
+    0,
+    "Packing Efficiency",
+    "HIGH YIELD",
+    "Packing efficiency is 68%, so empty space is 100 - 68 = 32%."
+  ],
+  [
+    "The percentage of empty space in an FCC unit cell is:",
+    [
+      "26%",
+      "32%",
+      "74%",
+      "48%"
+    ],
+    0,
+    "Packing Efficiency",
+    "HIGH YIELD",
+    "Packing efficiency is 74%, leaving 26% empty."
+  ],
+  [
+    "Transition metal oxides like VO, VO2, and ReO3 show electrical properties like:",
+    [
+      "Insulators",
+      "Metallic or superconducting",
+      "Semiconductors only",
+      "None"
+    ],
+    1,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Some transition metal oxides conduct electricity like metals."
+  ],
+  [
+    "Which substance becomes paramagnetic when magnetized?",
+    [
+      "Fe3O4",
+      "O2",
+      "NaCl",
+      "Benzene"
+    ],
+    1,
+    "Magnetic Properties",
+    "HIGH YIELD",
+    "Oxygen has unpaired electrons and is weakly attracted by magnetic fields."
+  ],
+  [
+    "The defect that arises due to missing of equal number of cations and anions from the lattice is:",
+    [
+      "Frenkel defect",
+      "Schottky defect",
+      "Metal excess defect",
+      "Impurity defect"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "Electrical neutrality is maintained by equal vacancy pairs."
+  ],
+  [
+    "Transition metal compounds can show metal excess defects due to:",
+    [
+      "Presence of extra cations",
+      "Anion vacancies",
+      "Extra electrons trapped in interstitial sites",
+      "All of these"
+    ],
+    3,
+    "Point Defects",
+    "HIGH YIELD",
+    "Metal excess can occur via extra cations/electrons or missing anions."
+  ],
+  [
+    "The number of formula units per unit cell of NaCl is:",
+    [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    2,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "NaCl has 4 Na+ and 4 Cl- ions per unit cell (FCC arrangement)."
+  ],
+  [
+    "Which solid conducts electricity in the solid-state?",
+    [
+      "NaCl",
+      "Diamond",
+      "Graphite",
+      "Ice"
+    ],
+    2,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Graphite has free delocalized electrons within its layers."
+  ],
+  [
+    "The coordination number of NaCl structure is:",
+    [
+      "4:4",
+      "6:6",
+      "8:8",
+      "12:12"
+    ],
+    1,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "Each Na+ is surrounded by 6 Cl- and vice versa."
+  ],
+  [
+    "What happens to the melting point of a crystalline solid?",
+    [
+      "Sharp and characteristic",
+      "Over a range of temperatures",
+      "Gradual softening",
+      "None"
+    ],
+    0,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Crystalline solids have sharp melting points due to uniform bond strengths."
+  ],
+  [
+    "Which crystal system has a != b != c and alpha = beta = gamma = 90 degrees?",
+    [
+      "Orthorhombic",
+      "Triclinic",
+      "Monoclinic",
+      "Hexagonal"
+    ],
+    0,
+    "Crystal Systems",
+    "HIGH YIELD",
+    "Orthorhombic system has unequal axes but all right angles."
+  ],
+  [
+    "Which among the following is a covalent solid?",
+    [
+      "Dry ice",
+      "Silicon dioxide (Quartz)",
+      "Sodium chloride",
+      "Brass"
+    ],
+    1,
+    "Types of Solids",
+    "HIGH YIELD",
+    "SiO2 has a three-dimensional covalent network structure."
+  ],
+  [
+    "In a cubic close-packed structure, if the number of close-packed spheres is N, then the number of tetrahedral voids is:",
+    [
+      "N",
+      "2N",
+      "N/2",
+      "4N"
+    ],
+    1,
+    "Voids",
+    "HIGH YIELD",
+    "There are two tetrahedral voids for every sphere in close packing."
+  ],
+  [
+    "In a cubic close-packed structure, if the number of close-packed spheres is N, then the number of octahedral voids is:",
+    [
+      "N",
+      "2N",
+      "N/2",
+      "3N"
+    ],
+    0,
+    "Voids",
+    "HIGH YIELD",
+    "The number of octahedral voids is equal to the number of closed-packed spheres."
+  ],
+  [
+    "Which of the following is a ferromagnetic substance that becomes paramagnetic on heating?",
+    [
+      "Fe",
+      "NaCl",
+      "CrO2",
+      "H2O"
+    ],
+    0,
+    "Magnetic Properties",
+    "HIGH YIELD",
+    "Ferromagnetism is lost above the Curie temperature, becoming paramagnetic."
+  ],
+  [
+    "Which defect introduces impurity in ionic solids?",
+    [
+      "Doping with CdCl2 in NaCl",
+      "Schottky defect",
+      "Frenkel defect",
+      "Metal deficiency"
+    ],
+    0,
+    "Point Defects",
+    "HIGH YIELD",
+    "Divalent cations like Cd2+ create cationic vacancies when added to NaCl."
+  ],
+  [
+    "What is the coordination number of Zn in Zinc Blende (ZnS) structure?",
+    [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    0,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "ZnS has 4:4 coordination where S2- forms FCC and Zn2+ occupies half the tetrahedral voids."
+  ],
+  [
+    "Which solid exhibits dipole-dipole interactions?",
+    [
+      "Solid SO2",
+      "Diamond",
+      "Argon",
+      "Sodium"
+    ],
+    0,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Polar molecular solids are held by dipole-dipole forces."
+  ],
+  [
+    "The unit cell with parameters a = b = c and alpha = beta = gamma != 90 degrees is:",
+    [
+      "Rhombohedral (Trigonal)",
+      "Hexagonal",
+      "Triclinic",
+      "Cubic"
+    ],
+    0,
+    "Crystal Systems",
+    "HIGH YIELD",
+    "Rhombohedral has equal edges but non-90 degree angles."
+  ],
+  [
+    "Pyrosilicates and quartz are examples of:",
+    [
+      "Covalent network solids",
+      "Molecular solids",
+      "Metallic solids",
+      "Ionic solids"
+    ],
+    0,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Silica and silicates are networked through strong Si-O covalent bonds."
+  ],
+  [
+    "What is the total contribution of an atom present at the edge center of a unit cell?",
+    [
+      "1/2",
+      "1/4",
+      "1/8",
+      "1"
+    ],
+    1,
+    "Unit Cell Contributions",
+    "HIGH YIELD",
+    "An edge is shared by 4 adjacent unit cells."
+  ],
+  [
+    "What is the total contribution of an atom present at the face center of a unit cell?",
+    [
+      "1/2",
+      "1/4",
+      "1/8",
+      "1"
+    ],
+    0,
+    "Unit Cell Contributions",
+    "HIGH YIELD",
+    "A face is shared by 2 adjacent unit cells."
+  ],
+  [
+    "Which of the following is a supercooled liquid?",
+    [
+      "Glass",
+      "NaCl",
+      "Copper",
+      "Diamond"
+    ],
+    0,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Glass flows imperceptibly over very long periods."
+  ],
+  [
+    "Which magnetic substance has domains aligned in opposite directions in unequal numbers?",
+    [
+      "Ferromagnetic",
+      "Antiferromagnetic",
+      "Ferrimagnetic",
+      "Diamagnetic"
+    ],
+    2,
+    "Magnetic Properties",
+    "HIGH YIELD",
+    "Ferrimagnetism shows net magnetic moment due to unequal parallel/antiparallel alignment."
+  ],
+  [
+    "The compound formed by elements A and B has cubic close-packing. A atoms are at the corners and B atoms are at face-centers. The formula is:",
+    [
+      "AB3",
+      "A3B",
+      "AB",
+      "A3B3"
+    ],
+    0,
+    "Formula of Compounds",
+    "HIGH YIELD",
+    "A = 8*(1/8) = 1, B = 6*(1/2) = 3."
+  ],
+  [
+    "Which element when added to silicon produces n-type semiconductor?",
+    [
+      "B",
+      "In",
+      "As",
+      "Ga"
+    ],
+    2,
+    "Semiconductors",
+    "HIGH YIELD",
+    "Arsenic is group 15, adding extra electrons."
+  ],
+  [
+    "Which defect creates color centers in alkali halides?",
+    [
+      "Schottky defect",
+      "Metal excess defect due to anionic vacancies",
+      "Frenkel defect",
+      "Impurity defect"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "Anion vacancies occupied by unpaired electrons form F-centers."
+  ],
+  [
+    "The packing fraction of body-centered cubic structure is approximately:",
+    [
+      "0.52",
+      "0.68",
+      "0.74",
+      "0.34"
+    ],
+    1,
+    "Packing Efficiency",
+    "HIGH YIELD",
+    "BCC packs 68% of space."
+  ],
+  [
+    "The packing fraction of simple cubic lattice is:",
+    [
+      "0.52",
+      "0.68",
+      "0.74",
+      "0.48"
+    ],
+    0,
+    "Packing Efficiency",
+    "HIGH YIELD",
+    "Simple cubic packs 52.4% of space."
+  ],
+  [
+    "The coordination number in a body-centered cubic (BCC) lattice is:",
+    [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    2,
+    "Coordination Number",
+    "HIGH YIELD",
+    "BCC coordination number is 8."
+  ],
+  [
+    "Which of the following has lowest melting point?",
+    [
+      "Ionic solids",
+      "Covalent solids",
+      "Molecular solids",
+      "Metallic solids"
+    ],
+    2,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Molecular solids are held by weak van der Waals forces."
+  ],
+  [
+    "The ability of certain metal oxides to behave as conductors or insulators depending on temperature is due to:",
+    [
+      "Band theory",
+      "Radius ratio",
+      "Bravais lattice",
+      "Amorphous nature"
+    ],
+    0,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Metallic and insulating behavior in oxides is explained by valence/conduction bands."
+  ],
+  [
+    "In stoichiometric defects, which defect does not change the stoichiometry of the solid?",
+    [
+      "Schottky and Frenkel",
+      "Metal excess",
+      "Metal deficiency",
+      "Impurity defect"
+    ],
+    0,
+    "Point Defects",
+    "HIGH YIELD",
+    "Schottky and Frenkel are intrinsic/thermodynamic/stoichiometric defects."
+  ],
+  [
+    "What is the formula of rust?",
+    [
+      "Fe2O3.xH2O",
+      "Fe3O4",
+      "FeO",
+      "FeSO4"
+    ],
+    0,
+    "Misc / General",
+    "HIGH YIELD",
+    "Hydrated ferric oxide represents rust."
+  ],
+  [
+    "The crystal system with parameters a != b != c and alpha = gamma = 90, beta != 90 is:",
+    [
+      "Monoclinic",
+      "Triclinic",
+      "Orthorhombic",
+      "Hexagonal"
+    ],
+    0,
+    "Crystal Systems",
+    "HIGH YIELD",
+    "Monoclinic system has one non-90 degree angle."
+  ],
+  [
+    "Which of the following does not shift the stoichiometry of the crystal?",
+    [
+      "Impurity defect",
+      "Frenkel defect",
+      "Metal excess defect",
+      "Metal deficiency defect"
+    ],
+    1,
+    "Point Defects",
+    "CHAPTER MCQ",
+    "Frenkel defect"
+  ],
+  [
+    "What is the radius of an atom (r) in terms of edge length (a) for a simple cubic unit cell?",
+    [
+      "r = a/2",
+      "r = sqrt(3)a/4",
+      "r = a/(2*sqrt(2))",
+      "r = a/4"
+    ],
+    0,
+    "Radius and Edge Length Relations",
+    "HIGH YIELD",
+    "Atoms touch along the edge: 2r = a."
+  ],
+  [
+    "What is the radius of an atom (r) in terms of edge length (a) for a BCC unit cell?",
+    [
+      "r = a/2",
+      "r = (sqrt(3)/4) * a",
+      "r = a / (2*sqrt(2))",
+      "r = sqrt(2) * a"
+    ],
+    1,
+    "Radius and Edge Length Relations",
+    "HIGH YIELD",
+    "Body diagonal is 4r = sqrt(3)a."
+  ],
+  [
+    "What is the radius of an atom (r) in terms of edge length (a) for an FCC unit cell?",
+    [
+      "r = a/2",
+      "r = (sqrt(3)/4) * a",
+      "r = a / (2*sqrt(2))",
+      "r = a/4"
+    ],
+    2,
+    "Radius and Edge Length Relations",
+    "HIGH YIELD",
+    "Face diagonal is 4r = sqrt(2)a."
+  ],
+  [
+    "Which type of solid is ice?",
+    [
+      "Ionic solid",
+      "Covalent solid",
+      "Hydrogen-bonded molecular solid",
+      "Metallic solid"
+    ],
+    2,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Water molecules in ice are held together by hydrogen bonds."
+  ],
+  [
+    "Which solid is a good conductor of electricity in molten state as well as in aqueous solution?",
+    [
+      "Molecular solid",
+      "Ionic solid",
+      "Covalent solid",
+      "Amorphous solid"
+    ],
+    1,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Ionic solids provide free mobile ions when melted or dissolved."
+  ],
+  [
+    "Total number of atoms in a face-centered cubic (FCC) unit cell is:",
+    [
+      "1",
+      "2",
+      "4",
+      "6"
+    ],
+    2,
+    "Unit Cell Calculations",
+    "HIGH YIELD",
+    "Corners: 8 x (1/8) = 1; Faces: 6 x (1/2) = 3; Total = 4."
+  ],
+  [
+    "Total number of atoms in a body-centered cubic (BCC) unit cell is:",
+    [
+      "1",
+      "2",
+      "4",
+      "6"
+    ],
+    1,
+    "Unit Cell Calculations",
+    "HIGH YIELD",
+    "Corners: 8 x (1/8) = 1; Center: 1 x 1 = 1; Total = 2."
+  ],
+  [
+    "Which of the following has the highest melting point?",
+    [
+      "Glass",
+      "Ice",
+      "Diamond",
+      "Dry ice"
+    ],
+    2,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Diamond has an extensive covalent network requiring immense energy to melt."
+  ],
+  [
+    "The property of a solid to show different values of physical properties when measured in different directions is called:",
+    [
+      "Isotropy",
+      "Anisotropy",
+      "Allotropy",
+      "Polymorphism"
+    ],
+    1,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Direction-dependent physical property is anisotropy."
+  ],
+  [
+    "Property of a solid having identical physical values in all directions is called:",
+    [
+      "Anisotropy",
+      "Isotropy",
+      "Amorphousness",
+      "Symmetry"
+    ],
+    1,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Uniform random distribution gives isotropic behavior."
+  ],
+  [
+    "What is the coordination number in a primitive cubic unit cell?",
+    [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    1,
+    "Coordination Number",
+    "HIGH YIELD",
+    "Each corner atom is touched by 6 other atoms in simple cubic."
+  ],
+  [
+    "In NaCl crystal, the Cl- ions are arranged in:",
+    [
+      "Simple cubic",
+      "Face-centered cubic (ccp)",
+      "Body-centered cubic",
+      "Hexagonal close-packing"
+    ],
+    1,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "Chloride ions form the FCC lattice while sodium fills octahedral voids."
+  ],
+  [
+    "In CsCl crystal, chloride ions are located at:",
+    [
+      "Corners of the cube",
+      "Face-centers",
+      "Body-center",
+      "Edge centers"
+    ],
+    0,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "Cs+ is at the body-center and Cl- are at the 8 corners."
+  ],
+  [
+    "What is the formula of Zinc Blende?",
+    [
+      "ZnO",
+      "ZnS",
+      "ZnSO4",
+      "ZnCl2"
+    ],
+    1,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "Zinc Blende is the common mineral form of zinc sulfide."
+  ],
+  [
+    "Which defect is also known as dislocation defect?",
+    [
+      "Schottky defect",
+      "Frenkel defect",
+      "Metal excess defect",
+      "Impurity defect"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "Frenkel defect dislocates an ion into an interstitial space."
+  ],
+  [
+    "Which defect is a vacancy defect in stoichiometric ionic solids?",
+    [
+      "Frenkel defect",
+      "Schottky defect",
+      "Interstitials",
+      "Doping"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "Schottky defect creates complete vacancies of cations and anions."
+  ],
+  [
+    "Which of the following substances shows ferromagnetism?",
+    [
+      "Ni",
+      "Fe",
+      "Co",
+      "All of these"
+    ],
+    3,
+    "Magnetic Properties",
+    "HIGH YIELD",
+    "Iron, cobalt, and nickel are the three principal ferromagnetic elements."
+  ],
+  [
+    "What type of semiconductor is formed when group 14 element is doped with group 13 element?",
+    [
+      "n-type",
+      "p-type",
+      "Intrinsic",
+      "Insulator"
+    ],
+    1,
+    "Semiconductors",
+    "HIGH YIELD",
+    "Group 13 leaves a deficiency of electrons, forming electron holes."
+  ],
+  [
+    "What type of semiconductor is formed when group 14 element is doped with group 15 element?",
+    [
+      "n-type",
+      "p-type",
+      "Intrinsic",
+      "Superconductor"
+    ],
+    0,
+    "Semiconductors",
+    "HIGH YIELD",
+    "Group 15 provides extra electrons."
+  ],
+  [
+    "In a hexagonal close-packing arrangement, the pattern of layers is written as:",
+    [
+      "ABAB...",
+      "ABCABC...",
+      "ABBACC...",
+      "AAAA..."
+    ],
+    0,
+    "Close Packing",
+    "HIGH YIELD",
+    "HCP alternates spheres in an ABAB sequence."
+  ],
+  [
+    "In a cubic close-packing (ccp) arrangement, the pattern of layers is written as:",
+    [
+      "ABAB...",
+      "ABCABC...",
+      "AABB...",
+      "ABCDABCD..."
+    ],
+    1,
+    "Close Packing",
+    "HIGH YIELD",
+    "CCP or FCC repeats layers every third layer in an ABCABC sequence."
+  ],
+  [
+    "What is the packing fraction of a hexagonal close-packed (hcp) structure?",
+    [
+      "52.4%",
+      "68%",
+      "74%",
+      "34%"
+    ],
+    2,
+    "Packing Efficiency",
+    "HIGH YIELD",
+    "HCP and CCP/FCC both have maximum possible packing efficiency of 74%."
+  ],
+  [
+    "The number of Bravais lattices for a cubic crystal system is:",
+    [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    2,
+    "Crystal Systems",
+    "HIGH YIELD",
+    "Cubic has primitive (simple), body-centered, and face-centered (3 lattices)."
+  ],
+  [
+    "Which crystal system has the maximum number of Bravais lattices?",
+    [
+      "Cubic",
+      "Orthorhombic",
+      "Tetragonal",
+      "Monoclinic"
+    ],
+    1,
+    "Crystal Systems",
+    "HIGH YIELD",
+    "Orthorhombic system has 4 Bravais lattices (primitive, body, face, end-centered)."
+  ],
+  [
+    "Which crystal system has the minimum number of Bravais lattices (only 1)?",
+    [
+      "Triclinic",
+      "Monoclinic",
+      "Cubic",
+      "Hexagonal"
+    ],
+    0,
+    "Crystal Systems",
+    "HIGH YIELD",
+    "Triclinic has only primitive lattice."
+  ],
+  [
+    "Which of the following is an example of polar molecular solid?",
+    [
+      "HCl(s)",
+      "H2(s)",
+      "CO2(s)",
+      "C6H6(s)"
+    ],
+    0,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Hydrogen chloride has a permanent dipole moment."
+  ],
+  [
+    "Which of the following is non-polar molecular solid?",
+    [
+      "Solid SO2",
+      "Solid CO2",
+      "Ice",
+      "Ammonia"
+    ],
+    1,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Solid carbon dioxide is symmetrical and non-polar."
+  ],
+  [
+    "What is the total number of atoms per unit cell in an end-centered orthorhombic unit cell?",
+    [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    1,
+    "Unit Cell Calculations",
+    "HIGH YIELD",
+    "Corners: 8 x (1/8) = 1; One pair of opposite faces: 2 x (1/2) = 1; Total = 2."
+  ],
+  [
+    "Which property is shown by substances that lose their magnetism upon heating?",
+    [
+      "Ferromagnetism",
+      "Diamagnetism",
+      "Superconductivity",
+      "Piezoelectricity"
+    ],
+    0,
+    "Magnetic Properties",
+    "HIGH YIELD",
+    "Ferromagnetic alignment breaks down into random thermal motion above Curie point."
+  ],
+  [
+    "Which of the following is a diamagnetic substance?",
+    [
+      "NaCl",
+      "O2",
+      "Cu",
+      "Both NaCl and Cu"
+    ],
+    3,
+    "Magnetic Properties",
+    "HIGH YIELD",
+    "Substances with all paired electrons are diamagnetic."
+  ],
+  [
+    "What is the coordination number of carbon in diamond?",
+    [
+      "4",
+      "6",
+      "8",
+      "3"
+    ],
+    0,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "Each carbon is tetrahedrally bonded to 4 other carbons."
+  ],
+  [
+    "What is the coordination number of carbon in graphite?",
+    [
+      "4",
+      "3",
+      "6",
+      "12"
+    ],
+    1,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "Each carbon in graphite layers is bonded to 3 other carbons (sp2 hybridized)."
+  ],
+  [
+    "What type of force holds atoms together in metallic solids?",
+    [
+      "Covalent bond",
+      "Ionic bond",
+      "Metallic bond (sea of electrons)",
+      "Hydrogen bond"
+    ],
+    2,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Positive kernel ions immersed in a sea of delocalized mobile electrons."
+  ],
+  [
+    "Which of the following does not affect the density of a crystal?",
+    [
+      "Schottky defect",
+      "Frenkel defect",
+      "Metal excess defect",
+      "Impurity defect"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "Ions stay inside the crystal in Frenkel defect, keeping overall mass/volume ratio constant."
+  ],
+  [
+    "Which defect arises in crystals when an extra positive ion occupies an interstitial site along with an electron?",
+    [
+      "Schottky defect",
+      "Frenkel defect",
+      "Metal excess defect",
+      "Metal deficiency defect"
+    ],
+    2,
+    "Point Defects",
+    "HIGH YIELD",
+    "Metal excess due to interstitial cations and electrons."
+  ],
+  [
+    "FeO is often found with composition like Fe0.95O due to:",
+    [
+      "Schottky defect",
+      "Frenkel defect",
+      "Metal deficiency defect",
+      "Metal excess defect"
+    ],
+    2,
+    "Point Defects",
+    "HIGH YIELD",
+    "Missing Fe2+ ions compensated by Fe3+ ions create metal deficiency."
+  ],
+  [
+    "What is the general formula for radius ratio (r+/r-) for octahedral coordination?",
+    [
+      "0.155 - 0.225",
+      "0.225 - 0.414",
+      "0.414 - 0.732",
+      "0.732 - 1.000"
+    ],
+    2,
+    "Radius Ratio Rule",
+    "HIGH YIELD",
+    "Octahedral range spans from 0.414 to 0.732."
+  ],
+  [
+    "What is the coordination number for radius ratio in the range 0.732 to 1.000?",
+    [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    2,
+    "Radius Ratio Rule",
+    "HIGH YIELD",
+    "Cubic coordination (like CsCl) corresponds to the highest radius ratio range."
+  ],
+  [
+    "Which crystal lattice has the highest symmetry?",
+    [
+      "Cubic",
+      "Triclinic",
+      "Monoclinic",
+      "Hexagonal"
+    ],
+    0,
+    "Crystal Systems",
+    "HIGH YIELD",
+    "Cubic is the most symmetrical among the 7 crystal systems."
+  ],
+  [
+    "Which crystal lattice has the lowest symmetry?",
+    [
+      "Cubic",
+      "Triclinic",
+      "Orthorhombic",
+      "Tetragonal"
+    ],
+    1,
+    "Crystal Systems",
+    "HIGH YIELD",
+    "Triclinic system has no axes equal and no 90-degree angles."
+  ],
+  [
+    "Solid iodine is an example of:",
+    [
+      "Ionic solid",
+      "Covalent solid",
+      "Molecular solid",
+      "Metallic solid"
+    ],
+    2,
+    "Types of Solids",
+    "HIGH YIELD",
+    "I2 molecules are held by weak London dispersion forces."
+  ],
+  [
+    "What are the constituent particles of molecular solids?",
+    [
+      "Ions",
+      "Atoms",
+      "Molecules",
+      "Electrons"
+    ],
+    2,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Molecules constitute molecular solids."
+  ],
+  [
+    "What are the constituent particles of ionic solids?",
+    [
+      "Atoms",
+      "Molecules",
+      "Positive and negative ions",
+      "Free electrons"
+    ],
+    2,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Alternating cations and anions form ionic crystals."
+  ],
+  [
+    "Which equation represents Bragg's Law of X-ray diffraction?",
+    [
+      "n*lambda = 2*d*sin(theta)",
+      "lambda = d*sin(theta)",
+      "n*lambda = d*cos(theta)",
+      "2*n*lambda = d*sin(theta)"
+    ],
+    0,
+    "X-ray Diffraction",
+    "HIGH YIELD",
+    "Fundamental equation relating X-ray wavelength, interplanar spacing, and diffraction angle."
+  ],
+  [
+    "What happens to electrical conductivity of metals with increase in temperature?",
+    [
+      "Increases",
+      "Decreases",
+      "Remains constant",
+      "Becomes zero"
+    ],
+    1,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Thermal vibrations of metal ions hinder electron flow in metals."
+  ],
+  [
+    "What happens to electrical conductivity of semiconductors with increase in temperature?",
+    [
+      "Decreases",
+      "Increases",
+      "Remains constant",
+      "Drops to zero"
+    ],
+    1,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "More electrons gain thermal energy to cross the band gap."
+  ],
+  [
+    "The number of atoms per unit cell in Face Centered Cubic (FCC) is:",
+    [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    3,
+    "Unit Cell Calculations",
+    "HIGH YIELD",
+    "FCC contains 4 atoms per unit cell."
+  ],
+  [
+    "The void created by four spheres in contact in the same plane is called:",
+    [
+      "Tetrahedral void",
+      "Octahedral void",
+      "Cubic void",
+      "Trigonal void"
+    ],
+    2,
+    "Voids",
+    "HIGH YIELD",
+    "Square planar or cubic voids involve 4 or 8 spheres."
+  ],
+  [
+    "Which of the following compounds exhibits Frenkel defect?",
+    [
+      "NaCl",
+      "KCl",
+      "AgCl",
+      "CsCl"
+    ],
+    2,
+    "Point Defects",
+    "HIGH YIELD",
+    "Silver halides like AgCl and AgBr commonly show Frenkel defects."
+  ],
+  [
+    "In a solid lattice, the site where an atom is missing is called:",
+    [
+      "Interstitial site",
+      "Vacancy site",
+      "F-center",
+      "Dopant"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "A vacant lattice site is simply called a vacancy."
+  ],
+  [
+    "Which of the following solid types is soft and has low melting point?",
+    [
+      "Ionic",
+      "Covalent",
+      "Molecular",
+      "Metallic"
+    ],
+    2,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Molecular solids have weak intermolecular forces."
+  ],
+  [
+    "The maximum percentage of available volume occupied in a body-centered cubic structure is:",
+    [
+      "52%",
+      "68%",
+      "74%",
+      "32%"
+    ],
+    1,
+    "Packing Efficiency",
+    "HIGH YIELD",
+    "Packing efficiency of BCC is 68%."
+  ],
+  [
+    "The maximum percentage of available volume occupied in a face-centered cubic structure is:",
+    [
+      "52%",
+      "68%",
+      "74%",
+      "26%"
+    ],
+    2,
+    "Packing Efficiency",
+    "HIGH YIELD",
+    "Closest packing achieves 74% efficiency."
+  ],
+  [
+    "Which of the following is a non-crystalline solid?",
+    [
+      "Diamond",
+      "Graphite",
+      "Glass",
+      "Common salt"
+    ],
+    2,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Glass is an amorphous solid."
+  ],
+  [
+    "The coordination number of an atom in a simple cubic lattice is:",
+    [
+      "6",
+      "8",
+      "4",
+      "12"
+    ],
+    0,
+    "Coordination Number",
+    "HIGH YIELD",
+    "Simple cubic coordination number is 6."
+  ],
+  [
+    "Schottky defect is more likely in ionic solids where:",
+    [
+      "Cations and anions are of similar size",
+      "Cations are much smaller than anions",
+      "Anions are absent",
+      "High impurities are present"
+    ],
+    0,
+    "Point Defects",
+    "HIGH YIELD",
+    "Similar ionic radii facilitate equal loss of both ions without lattice collapse."
+  ],
+  [
+    "Frenkel defect is more likely in ionic solids where:",
+    [
+      "Cations and anions are of similar size",
+      "Cations are much smaller than anions",
+      "Coordination number is high",
+      "No vacancies exist"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "Small cations can easily slip into interstitial voids."
+  ],
+  [
+    "Which of the following possesses high electrical resistance?",
+    [
+      "Metal",
+      "Semiconductor",
+      "Insulator",
+      "Superconductor"
+    ],
+    2,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Insulators have extremely high resistance and large band gaps."
+  ],
+  [
+    "What is the forbidden energy gap in insulators?",
+    [
+      "Very small",
+      "Zero",
+      "Very large",
+      "Moderate"
+    ],
+    2,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Large band gaps prevent electron promotion to conduction bands."
+  ],
+  [
+    "What is the forbidden energy gap in metals?",
+    [
+      "Very large",
+      "Zero or negligible",
+      "Moderate",
+      "Infinite"
+    ],
+    1,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Overlap of valence and conduction bands gives zero gap."
+  ],
+  [
+    "The process of introducing an impurity into a crystalline solid to modify its properties is called:",
+    [
+      "Annealing",
+      "Doping",
+      "Quenching",
+      "Sublimation"
+    ],
+    1,
+    "Semiconductors",
+    "HIGH YIELD",
+    "Doping alters electrical behavior of semiconductors."
+  ],
+  [
+    "Which substance shows pyroelectricity?",
+    [
+      "Some polar crystals upon heating",
+      "All metals",
+      "Glass",
+      "Argon solid"
+    ],
+    0,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Polar crystals generate electric current upon temperature change."
+  ],
+  [
+    "Which defect causes decrease in density?",
+    [
+      "Frenkel defect",
+      "Schottky defect",
+      "Interstitial defect",
+      "Impurity defect"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "Mass decreases while volume remains same in Schottky defect."
+  ],
+  [
+    "Which defect does not alter the density of the solid?",
+    [
+      "Schottky defect",
+      "Frenkel defect",
+      "Metal excess defect",
+      "Metal deficiency defect"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "Dislocation inside lattice preserves total mass and volume."
+  ],
+  [
+    "What is the mass of a unit cell equal to?",
+    [
+      "Product of number of atoms (Z) and mass of each atom (m)",
+      "Volume of unit cell",
+      "Density times volume",
+      "Both Product of Z and m & Density times volume"
+    ],
+    3,
+    "Density Calculations",
+    "HIGH YIELD",
+    "Mass = Z * M / N_A, which matches density * volume."
+  ],
+  [
+    "The edge length of unit cell 'a' and radius 'r' for FCC are related as:",
+    [
+      "a = 2r",
+      "a = 4r / sqrt(2)",
+      "a = 4r / sqrt(3)",
+      "a = r"
+    ],
+    1,
+    "Radius and Edge Length Relations",
+    "HIGH YIELD",
+    "Rearranging 4r = sqrt(2)a gives a = 4r / sqrt(2) = 2*sqrt(2)r."
+  ],
+  [
+    "What is the ratio of tetrahedral voids to octahedral voids in a close-packed structure?",
+    [
+      "1:1",
+      "2:1",
+      "1:2",
+      "4:1"
+    ],
+    1,
+    "Voids",
+    "HIGH YIELD",
+    "Tetrahedral voids are 2N while octahedral voids are N, giving 2:1."
+  ],
+  [
+    "Which of the following represents a metallic solid?",
+    [
+      "Silicon",
+      "Brass",
+      "Quartz",
+      "Dry ice"
+    ],
+    1,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Brass is an alloy, classified as a metallic solid."
+  ],
+  [
+    "What causes the yellow color of heated ZnO?",
+    [
+      "Metal excess defect due to trapped electrons",
+      "Frenkel defect",
+      "Schottky defect",
+      "Impurity defect"
+    ],
+    0,
+    "Point Defects",
+    "HIGH YIELD",
+    "Loss of oxygen on heating creates Zn2+ and electrons in interstitial sites."
+  ],
+  [
+    "Which of the following is an example of an antiferromagnetic substance?",
+    [
+      "MnO",
+      "Fe3O4",
+      "TiO2",
+      "O2"
+    ],
+    0,
+    "Magnetic Properties",
+    "HIGH YIELD",
+    "Manganese oxide exhibits antiparallel magnetic moment alignment."
+  ],
+  [
+    "Ferroelectric substances show:",
+    [
+      "Permanent electric polarization even without electric field",
+      "No polarization",
+      "Magnetic properties only",
+      "Superconductivity"
+    ],
+    0,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Analogous to ferromagnetism, ferroelectrics maintain spontaneous electrical polarization."
+  ],
+  [
+    "Which of the following is a ferroelectric compound?",
+    [
+      "BaTiO3",
+      "NaCl",
+      "Quartz",
+      "Copper"
+    ],
+    0,
+    "Electrical Properties",
+    "HIGH YIELD",
+    "Barium titanate is a classic ferroelectric material used in transducers."
+  ],
+  [
+    "Which solid does not possess a regular periodic arrangement of atoms?",
+    [
+      "Crystalline solid",
+      "Amorphous solid",
+      "Ionic solid",
+      "Metallic solid"
+    ],
+    1,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Amorphous solids lack long-range structural periodicity."
+  ],
+  [
+    "What type of intermolecular force is present in solid iodine?",
+    [
+      "Hydrogen bonding",
+      "London dispersion forces",
+      "Covalent bonding",
+      "Ionic bonding"
+    ],
+    1,
+    "Types of Solids",
+    "HIGH YIELD",
+    "Non-polar iodine molecules interact via weak dispersion/London forces."
+  ],
+  [
+    "What is the coordination number of Cl- in NaCl crystal?",
+    [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    1,
+    "Crystal Structures",
+    "HIGH YIELD",
+    "NaCl has 6:6 coordination."
+  ],
+  [
+    "The number of atoms per unit cell in a face-centered cubic lattice is:",
+    [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    3,
+    "Unit Cell Calculations",
+    "HIGH YIELD",
+    "Calculated as 8*(1/8) + 6*(1/2) = 4."
+  ],
+  [
+    "Which of the following is true for crystalline solids?",
+    [
+      "They have anisotropic properties",
+      "They are isotropic",
+      "They melt over a wide temperature range",
+      "They are supercooled liquids"
+    ],
+    0,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Anisotropy is a hallmark of single-crystal solids."
+  ],
+  [
+    "Which defect is caused by the migration of an ion to an interstitial site?",
+    [
+      "Schottky defect",
+      "Frenkel defect",
+      "Metal excess defect",
+      "Vacancy defect"
+    ],
+    1,
+    "Point Defects",
+    "HIGH YIELD",
+    "Frenkel defect involves dislocation into interstitial space."
+  ],
+  [
+    "Which of the following statements is incorrect about amorphous solids?",
+    [
+      "They have sharp melting points",
+      "They are isotropic",
+      "They are pseudo solids",
+      "They have short-range order"
+    ],
+    0,
+    "Amorphous and Crystalline Solids",
+    "HIGH YIELD",
+    "Amorphous solids melt over a range of temperatures, not sharply."
+  ]
+]

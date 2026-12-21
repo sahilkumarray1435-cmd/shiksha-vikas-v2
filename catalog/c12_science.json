@@ -1005,7 +1005,9 @@
       "no": 1,
       "name": "The Solid State",
       "by": "04 Marks",
-      "alt": ""
+      "alt": "",
+      "mcqPack": "c12/science/chemistry/chemistry-1_mcq.json",
+      "mcqCount": 156
     },
     {
       "id": "chemistry-2",
