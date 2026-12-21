@@ -1948,5 +1948,668 @@
     "Vedic Texts",
     "HIGH YIELD",
     "Melodic recitation of hymns"
+  ],
+  [
+    "Who is considered the father of Indian Civilization and Culture?",
+    [
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Swami Vivekananda",
+      "Rabindranath Tagore"
+    ],
+    0,
+    "Historical Figures",
+    "HIGH YIELD",
+    "Focus on the key figure who emphasized Indian civilization's uniqueness."
+  ],
+  [
+    "Which ancient text is a primary source for understanding Indian Civilization and Culture?",
+    [
+      "The Vedas",
+      "The Mahabharata",
+      "The Ramayana",
+      "The Upanishads"
+    ],
+    0,
+    "Ancient Texts",
+    "HIGH YIELD",
+    "Identify the oldest scripture that forms the foundation of Indian culture."
+  ],
+  [
+    "What is the primary language of the Vedas?",
+    [
+      "Sanskrit",
+      "Pali",
+      "Tamil",
+      "Hindi"
+    ],
+    0,
+    "Language",
+    "HIGH YIELD",
+    "Consider the classical language used in ancient Indian scriptures."
+  ],
+  [
+    "Which river is often referred to as the cradle of Indian Civilization?",
+    [
+      "Ganges",
+      "Yamuna",
+      "Indus",
+      "Brahmaputra"
+    ],
+    2,
+    "Geography",
+    "HIGH YIELD",
+    "Think about the river associated with the earliest Indian settlements."
+  ],
+  [
+    "What is the traditional Indian system of medicine called?",
+    [
+      "Ayurveda",
+      "Homeopathy",
+      "Allopathy",
+      "Unani"
+    ],
+    0,
+    "Medicine",
+    "HIGH YIELD",
+    "Focus on the ancient Indian medical system."
+  ],
+  [
+    "Which festival is known as the festival of lights in India?",
+    [
+      "Diwali",
+      "Holi",
+      "Eid",
+      "Christmas"
+    ],
+    0,
+    "Festivals",
+    "HIGH YIELD",
+    "Identify the festival celebrated with lamps and fireworks."
+  ],
+  [
+    "Who wrote the book 'Discovery of India'?",
+    [
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Rabindranath Tagore",
+      "Swami Vivekananda"
+    ],
+    0,
+    "Literature",
+    "HIGH YIELD",
+    "Consider the author who documented India's history and culture."
+  ],
+  [
+    "Which Indian leader emphasized 'Satyagraha' as a means of protest?",
+    [
+      "Mahatma Gandhi",
+      "Subhas Chandra Bose",
+      "Bhagat Singh",
+      "Bal Gangadhar Tilak"
+    ],
+    0,
+    "Philosophy",
+    "HIGH YIELD",
+    "Think about the leader known for non-violent resistance."
+  ],
+  [
+    "What is the traditional Indian attire for women?",
+    [
+      "Sari",
+      "Salwar Kameez",
+      "Lehenga",
+      "Jeans"
+    ],
+    0,
+    "Clothing",
+    "HIGH YIELD",
+    "Identify the most iconic Indian women's garment."
+  ],
+  [
+    "Which Indian city is known as the cultural capital of India?",
+    [
+      "Kolkata",
+      "Mumbai",
+      "Delhi",
+      "Chennai"
+    ],
+    0,
+    "Cities",
+    "HIGH YIELD",
+    "Consider the city famous for its artistic and literary heritage."
+  ],
+  [
+    "What is the traditional Indian system of music called?",
+    [
+      "Hindustani Music",
+      "Carnatic Music",
+      "Folk Music",
+      "Pop Music"
+    ],
+    1,
+    "Music",
+    "HIGH YIELD",
+    "Focus on the classical music system from South India."
+  ],
+  [
+    "Which Indian philosopher introduced the concept of 'Advaita'?",
+    [
+      "Adi Shankaracharya",
+      "Ramanuja",
+      "Madhvacharya",
+      "Swami Vivekananda"
+    ],
+    0,
+    "Philosophy",
+    "HIGH YIELD",
+    "Think about the philosopher known for non-dualism."
+  ],
+  [
+    "What is the traditional Indian art of storytelling through dance called?",
+    [
+      "Kathak",
+      "Bharatanatyam",
+      "Kuchipudi",
+      "Odissi"
+    ],
+    0,
+    "Dance",
+    "HIGH YIELD",
+    "Identify the dance form that originated in North India."
+  ],
+  [
+    "Which Indian emperor is known for spreading Buddhism?",
+    [
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Harsha",
+      "Akbar"
+    ],
+    0,
+    "History",
+    "HIGH YIELD",
+    "Consider the emperor who promoted Buddhism after the Kalinga War."
+  ],
+  [
+    "What is the traditional Indian system of yoga called?",
+    [
+      "Hatha Yoga",
+      "Raja Yoga",
+      "Karma Yoga",
+      "Bhakti Yoga"
+    ],
+    0,
+    "Yoga",
+    "HIGH YIELD",
+    "Focus on the most widely practiced form of yoga."
+  ],
+  [
+    "Which Indian state is known for its classical dance form Bharatanatyam?",
+    [
+      "Tamil Nadu",
+      "Kerala",
+      "Karnataka",
+      "Andhra Pradesh"
+    ],
+    0,
+    "Dance",
+    "HIGH YIELD",
+    "Identify the state where Bharatanatyam originated."
+  ],
+  [
+    "What is the traditional Indian system of astrology called?",
+    [
+      "Vedic Astrology",
+      "Western Astrology",
+      "Chinese Astrology",
+      "Egyptian Astrology"
+    ],
+    0,
+    "Astrology",
+    "HIGH YIELD",
+    "Consider the ancient Indian system of predicting celestial influences."
+  ],
+  [
+    "Which Indian festival marks the victory of good over evil?",
+    [
+      "Dussehra",
+      "Holi",
+      "Diwali",
+      "Eid"
+    ],
+    0,
+    "Festivals",
+    "HIGH YIELD",
+    "Think about the festival celebrated with the burning of effigies."
+  ],
+  [
+    "What is the traditional Indian system of martial arts called?",
+    [
+      "Kalaripayattu",
+      "Kung Fu",
+      "Karate",
+      "Taekwondo"
+    ],
+    0,
+    "Martial Arts",
+    "HIGH YIELD",
+    "Identify the ancient martial art form from Kerala."
+  ],
+  [
+    "Which Indian river is considered sacred in Hinduism?",
+    [
+      "Ganges",
+      "Yamuna",
+      "Godavari",
+      "Krishna"
+    ],
+    0,
+    "Geography",
+    "HIGH YIELD",
+    "Consider the river that is central to Hindu rituals."
+  ],
+  [
+    "What is the traditional Indian system of architecture called?",
+    [
+      "Vastu Shastra",
+      "Feng Shui",
+      "Modern Architecture",
+      "Gothic Architecture"
+    ],
+    0,
+    "Architecture",
+    "HIGH YIELD",
+    "Focus on the ancient Indian architectural principles."
+  ],
+  [
+    "Which Indian city is known for its Mughal architecture?",
+    [
+      "Agra",
+      "Delhi",
+      "Jaipur",
+      "Mumbai"
+    ],
+    0,
+    "Cities",
+    "HIGH YIELD",
+    "Identify the city home to the Taj Mahal."
+  ],
+  [
+    "What is the traditional Indian system of painting called?",
+    [
+      "Miniature Painting",
+      "Madhubani Painting",
+      "Warli Painting",
+      "Pattachitra"
+    ],
+    0,
+    "Art",
+    "HIGH YIELD",
+    "Consider the intricate and detailed painting style."
+  ],
+  [
+    "Which Indian festival is known as the festival of colors?",
+    [
+      "Holi",
+      "Diwali",
+      "Eid",
+      "Christmas"
+    ],
+    0,
+    "Festivals",
+    "HIGH YIELD",
+    "Think about the festival celebrated with colored powders."
+  ],
+  [
+    "What is the traditional Indian system of drama called?",
+    [
+      "Natya Shastra",
+      "Kathakali",
+      "Yakshagana",
+      "Ramleela"
+    ],
+    0,
+    "Drama",
+    "HIGH YIELD",
+    "Identify the ancient treatise on performing arts."
+  ],
+  [
+    "Which Indian state is known for its classical dance form Kathakali?",
+    [
+      "Kerala",
+      "Tamil Nadu",
+      "Karnataka",
+      "Andhra Pradesh"
+    ],
+    0,
+    "Dance",
+    "HIGH YIELD",
+    "Consider the state where Kathakali originated."
+  ],
+  [
+    "What is the traditional Indian system of philosophy called?",
+    [
+      "Nyaya",
+      "Vaisheshika",
+      "Samkhya",
+      "Yoga"
+    ],
+    0,
+    "Philosophy",
+    "HIGH YIELD",
+    "Focus on the school of logic and epistemology."
+  ],
+  [
+    "Which Indian festival is known as the harvest festival?",
+    [
+      "Pongal",
+      "Diwali",
+      "Holi",
+      "Eid"
+    ],
+    0,
+    "Festivals",
+    "HIGH YIELD",
+    "Identify the festival celebrated in Tamil Nadu."
+  ],
+  [
+    "What is the traditional Indian system of mathematics called?",
+    [
+      "Vedic Mathematics",
+      "Greek Mathematics",
+      "Chinese Mathematics",
+      "Egyptian Mathematics"
+    ],
+    0,
+    "Mathematics",
+    "HIGH YIELD",
+    "Consider the ancient Indian mathematical techniques."
+  ],
+  [
+    "Which Indian city is known for its IT industry?",
+    [
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Chennai"
+    ],
+    0,
+    "Cities",
+    "HIGH YIELD",
+    "Identify the city often referred to as the Silicon Valley of India."
+  ],
+  [
+    "What is the traditional Indian system of astronomy called?",
+    [
+      "Jyotisha",
+      "Western Astronomy",
+      "Chinese Astronomy",
+      "Egyptian Astronomy"
+    ],
+    0,
+    "Astronomy",
+    "HIGH YIELD",
+    "Focus on the ancient Indian study of celestial objects."
+  ],
+  [
+    "Which Indian state is known for its classical dance form Odissi?",
+    [
+      "Odisha",
+      "Tamil Nadu",
+      "Kerala",
+      "Karnataka"
+    ],
+    0,
+    "Dance",
+    "HIGH YIELD",
+    "Consider the state where Odissi originated."
+  ],
+  [
+    "What is the traditional Indian system of ethics called?",
+    [
+      "Dharma",
+      "Karma",
+      "Moksha",
+      "Artha"
+    ],
+    0,
+    "Ethics",
+    "HIGH YIELD",
+    "Identify the concept of duty and righteousness."
+  ],
+  [
+    "Which Indian festival is known as the festival of love?",
+    [
+      "Karva Chauth",
+      "Holi",
+      "Diwali",
+      "Eid"
+    ],
+    0,
+    "Festivals",
+    "HIGH YIELD",
+    "Think about the festival observed by married women."
+  ],
+  [
+    "What is the traditional Indian system of law called?",
+    [
+      "Manusmriti",
+      "Arthashastra",
+      "Dharma Shastra",
+      "Kamasutra"
+    ],
+    0,
+    "Law",
+    "HIGH YIELD",
+    "Consider the ancient legal text."
+  ],
+  [
+    "Which Indian city is known for its film industry?",
+    [
+      "Mumbai",
+      "Delhi",
+      "Chennai",
+      "Kolkata"
+    ],
+    0,
+    "Cities",
+    "HIGH YIELD",
+    "Identify the city often referred to as Bollywood."
+  ],
+  [
+    "What is the traditional Indian system of poetry called?",
+    [
+      "Kavya",
+      "Shloka",
+      "Doha",
+      "Ghazal"
+    ],
+    0,
+    "Poetry",
+    "HIGH YIELD",
+    "Focus on the classical form of Indian poetry."
+  ],
+  [
+    "Which Indian state is known for its classical dance form Kuchipudi?",
+    [
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Kerala",
+      "Karnataka"
+    ],
+    0,
+    "Dance",
+    "HIGH YIELD",
+    "Consider the state where Kuchipudi originated."
+  ],
+  [
+    "What is the traditional Indian system of literature called?",
+    [
+      "Sahitya",
+      "Katha",
+      "Natya",
+      "Shastra"
+    ],
+    0,
+    "Literature",
+    "HIGH YIELD",
+    "Identify the term for Indian literary works."
+  ],
+  [
+    "Which Indian festival is known as the festival of spring?",
+    [
+      "Vasant Panchami",
+      "Holi",
+      "Diwali",
+      "Eid"
+    ],
+    0,
+    "Festivals",
+    "HIGH YIELD",
+    "Think about the festival marking the arrival of spring."
+  ],
+  [
+    "What is the traditional Indian system of sculpture called?",
+    [
+      "Shilpa Shastra",
+      "Vastu Shastra",
+      "Natya Shastra",
+      "Jyotisha"
+    ],
+    0,
+    "Sculpture",
+    "HIGH YIELD",
+    "Focus on the ancient Indian art of sculpting."
+  ],
+  [
+    "Which Indian city is known for its historical monuments?",
+    [
+      "Delhi",
+      "Mumbai",
+      "Chennai",
+      "Kolkata"
+    ],
+    0,
+    "Cities",
+    "HIGH YIELD",
+    "Identify the city with landmarks like the Red Fort."
+  ],
+  [
+    "What is the traditional Indian system of theater called?",
+    [
+      "Natya",
+      "Kathakali",
+      "Yakshagana",
+      "Ramleela"
+    ],
+    0,
+    "Theater",
+    "HIGH YIELD",
+    "Consider the ancient Indian dramatic performance."
+  ],
+  [
+    "Which Indian state is known for its classical dance form Manipuri?",
+    [
+      "Manipur",
+      "Tamil Nadu",
+      "Kerala",
+      "Karnataka"
+    ],
+    0,
+    "Dance",
+    "HIGH YIELD",
+    "Identify the state where Manipuri originated."
+  ],
+  [
+    "What is the traditional Indian system of storytelling called?",
+    [
+      "Kathak",
+      "Kathakali",
+      "Yakshagana",
+      "Ramleela"
+    ],
+    0,
+    "Storytelling",
+    "HIGH YIELD",
+    "Focus on the narrative dance form."
+  ],
+  [
+    "Which Indian festival is known as the festival of knowledge?",
+    [
+      "Saraswati Puja",
+      "Holi",
+      "Diwali",
+      "Eid"
+    ],
+    0,
+    "Festivals",
+    "HIGH YIELD",
+    "Think about the festival dedicated to the goddess of learning."
+  ],
+  [
+    "What is the traditional Indian system of pottery called?",
+    [
+      "Terracotta",
+      "Blue Pottery",
+      "Black Pottery",
+      "Red Pottery"
+    ],
+    0,
+    "Pottery",
+    "HIGH YIELD",
+    "Identify the ancient Indian pottery style."
+  ],
+  [
+    "Which Indian city is known for its silk sarees?",
+    [
+      "Varanasi",
+      "Mumbai",
+      "Delhi",
+      "Chennai"
+    ],
+    0,
+    "Cities",
+    "HIGH YIELD",
+    "Consider the city famous for Banarasi sarees."
+  ],
+  [
+    "What is the traditional Indian system of weaving called?",
+    [
+      "Handloom",
+      "Powerloom",
+      "Machine Weaving",
+      "Digital Weaving"
+    ],
+    0,
+    "Weaving",
+    "HIGH YIELD",
+    "Focus on the traditional method of fabric production."
+  ],
+  [
+    "Which Indian state is known for its classical dance form Sattriya?",
+    [
+      "Assam",
+      "Tamil Nadu",
+      "Kerala",
+      "Karnataka"
+    ],
+    0,
+    "Dance",
+    "HIGH YIELD",
+    "Identify the state where Sattriya originated."
+  ],
+  [
+    "What is the traditional Indian system of embroidery called?",
+    [
+      "Zardozi",
+      "Phulkari",
+      "Chikankari",
+      "Kantha"
+    ],
+    0,
+    "Embroidery",
+    "HIGH YIELD",
+    "Consider the intricate and luxurious embroidery style."
   ]
 ]
