@@ -495,7 +495,9 @@
       "no": 1,
       "name": "Indian Civilization and Culture",
       "by": "M. Gandhi",
-      "alt": ""
+      "alt": "",
+      "mcqPack": "c12/science/english/english-1_mcq.json",
+      "mcqCount": 20
     },
     {
       "id": "english-2",
