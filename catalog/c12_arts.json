@@ -44,8 +44,8 @@
       "alt": "Baatcheet",
       "ncert": "bseb",
       "mcqPack": "packs/c12/common/hindi/hindi-1_mcq.json",
-      "mcqCount": 15,
-      "mcqRev": 1
+      "mcqCount": 30,
+      "mcqRev": 2
     },
     {
       "sub": "hindi",
@@ -1712,6 +1712,6 @@
     }
   ],
   "source": "builtin-master",
-  "rev": 3,
-  "updatedAt": 1797858413877
+  "rev": 4,
+  "updatedAt": 1797859082566
 }
