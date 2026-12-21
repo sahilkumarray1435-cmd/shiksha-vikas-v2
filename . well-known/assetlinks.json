@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.workers.sahilkumarray1435.shiksha_vikas_v2.twa",
+        "sha256_cert_fingerprints": ["2F:43:F6:4E:68:DB:74:5E:C0:6C:E9:48:B3:32:61:AA:7A:06:01:6F:00:63:07:B9:1A:AA:7F:F6:8C:61:0C:EA"]
+      }
+    }]
 
