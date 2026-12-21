@@ -506,7 +506,9 @@
       "no": 2,
       "name": "Bharat is My Home",
       "by": "Dr. Zakir Hussain",
-      "alt": ""
+      "alt": "",
+      "mcqPack": "c12/science/english/english-2_mcq.json",
+      "mcqCount": 15
     },
     {
       "id": "english-3",
