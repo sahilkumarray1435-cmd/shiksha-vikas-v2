@@ -1,240 +1,1047 @@
 {
-  "version": 1,
   "stream": "c9",
-  "title": "Class 9th Bihar Board / NCERT",
   "subjects": [
-    {
-      "id": "hindi",
-      "icon": "🇮🇳",
-      "name": "हिंदी",
-      "name_hi": "हिंदी",
-      "name_en": "Hindi"
-    },
-    {
-      "id": "english",
-      "icon": "🇬🇧",
-      "name": "English",
-      "name_hi": "English",
-      "name_en": "English"
-    },
-    {
-      "id": "science",
-      "icon": "🔬",
-      "name": "Science",
-      "name_hi": "विज्ञान (Science)",
-      "name_en": "Science"
-    },
-    {
-      "id": "maths",
-      "icon": "📐",
-      "name": "Maths",
-      "name_hi": "गणित (Maths)",
-      "name_en": "Maths"
-    },
-    {
-      "id": "sst",
-      "icon": "🌍",
-      "name": "Social Science",
-      "name_hi": "सामाजिक विज्ञान",
-      "name_en": "Social Science"
-    },
-    {
-      "id": "sanskrit",
-      "icon": "📜",
-      "name": "Sanskrit",
-      "name_hi": "संस्कृत",
-      "name_en": "Sanskrit"
-    }
+    [
+      "hindi",
+      "🇮🇳",
+      "हिंदी"
+    ],
+    [
+      "english",
+      "🇬🇧",
+      "English"
+    ],
+    [
+      "science",
+      "🔬",
+      "Science"
+    ],
+    [
+      "maths",
+      "📐",
+      "Maths"
+    ],
+    [
+      "sst",
+      "🌍",
+      "Social Science"
+    ],
+    [
+      "sanskrit",
+      "📜",
+      "Sanskrit"
+    ]
   ],
   "chapters": [
     {
-      "id": "c9_hindi-1",
       "sub": "hindi",
-      "grp": "Syllabus",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
       "no": 1,
-      "name": "Chapter 1 (Ready for AI Factory Packs)",
-      "by": "",
-      "alt": ""
+      "id": "c9_hindi-1",
+      "name": "कहानी का प्लॉट",
+      "by": "शिवपूजन सहाय",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_english-1",
-      "sub": "english",
-      "grp": "Syllabus",
-      "no": 1,
-      "name": "Chapter 1 (Ready for AI Factory Packs)",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c9_science-1",
-      "sub": "science",
-      "grp": "NCERT Class 9 Science",
-      "no": 1,
-      "name": "Matter in Our Surroundings",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c9_science-2",
-      "sub": "science",
-      "grp": "NCERT Class 9 Science",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
       "no": 2,
-      "name": "Is Matter Around Us Pure?",
-      "by": "",
-      "alt": ""
+      "id": "c9_hindi-2",
+      "name": "भारत का पुरातन विद्यापीठ: नालंदा",
+      "by": "राजेंद्र प्रसाद",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_science-3",
-      "sub": "science",
-      "grp": "NCERT Class 9 Science",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
       "no": 3,
-      "name": "Atoms and Molecules",
-      "by": "",
-      "alt": ""
+      "id": "c9_hindi-3",
+      "name": "ग्राम गीत का मर्म",
+      "by": "लक्ष्मीनारायण सुधांशु",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_science-4",
-      "sub": "science",
-      "grp": "NCERT Class 9 Science",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
       "no": 4,
-      "name": "The Fundamental Unit of Life",
-      "by": "",
-      "alt": ""
+      "id": "c9_hindi-4",
+      "name": "लाल पान की बेगम",
+      "by": "फणीश्वरनाथ रेणु",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_science-5",
-      "sub": "science",
-      "grp": "NCERT Class 9 Science",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
       "no": 5,
-      "name": "Tissues",
-      "by": "",
-      "alt": ""
+      "id": "c9_hindi-5",
+      "name": "भारतीय चित्रपट: मूक से सवाक् तक",
+      "by": "अमृतलाल नागर",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_science-6",
-      "sub": "science",
-      "grp": "NCERT Class 9 Science",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
       "no": 6,
-      "name": "Motion",
-      "by": "",
-      "alt": ""
+      "id": "c9_hindi-6",
+      "name": "अष्टावक्र",
+      "by": "विष्णु प्रभाकर",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_science-7",
-      "sub": "science",
-      "grp": "NCERT Class 9 Science",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
       "no": 7,
-      "name": "Force and Laws of Motion",
-      "by": "",
-      "alt": ""
+      "id": "c9_hindi-7",
+      "name": "टॉलस्टॉय के घर में",
+      "by": "रामकुमार",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_science-8",
-      "sub": "science",
-      "grp": "NCERT Class 9 Science",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
       "no": 8,
-      "name": "Gravitation",
-      "by": "",
-      "alt": ""
+      "id": "c9_hindi-8",
+      "name": "पधारो म्हारे देश",
+      "by": "अनुपम मिश्र",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_science-9",
-      "sub": "science",
-      "grp": "NCERT Class 9 Science",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
       "no": 9,
-      "name": "Work and Energy",
-      "by": "",
-      "alt": ""
+      "id": "c9_hindi-9",
+      "name": "रेल यात्रा",
+      "by": "शरद जोशी",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_maths-1",
-      "sub": "maths",
-      "grp": "NCERT Class 9 Maths",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
+      "no": 10,
+      "id": "c9_hindi-10",
+      "name": "निबंध",
+      "by": "जगदीश नारायण चौबे",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
+      "no": 11,
+      "id": "c9_hindi-11",
+      "name": "रैदास के पद & मंजन के कड़बक",
+      "by": "रैदास / मंजन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
+      "no": 12,
+      "id": "c9_hindi-12",
+      "name": "गुरु गोविन्द सिंह के पद & पलक पावड़े",
+      "by": "गुरु गोविन्द सिंह / हरिऔध",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
+      "no": 13,
+      "id": "c9_hindi-13",
+      "name": "मैं नीर भरी दुख की बदली",
+      "by": "महादेवी वर्मा",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
+      "no": 14,
+      "id": "c9_hindi-14",
+      "name": "आ रही रवि की सवारी",
+      "by": "हरिवंश राय बच्चन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
+      "no": 15,
+      "id": "c9_hindi-15",
+      "name": "पूरा हिन्दुस्तान मिलेगा",
+      "by": "केदारनाथ अग्रवाल",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
+      "no": 16,
+      "id": "c9_hindi-16",
+      "name": "मेरा ईश्वर & रुको बच्चों",
+      "by": "लीलाधर जगूड़ी / राजेश जोशी",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
+      "no": 17,
+      "id": "c9_hindi-17",
+      "name": "निमो की मौत पर & समुद्र",
+      "by": "विजय कुमार / सीताकांत महापात्र",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
+      "no": 18,
+      "id": "c9_hindi-18",
+      "name": "वर्णिका भाग-1 (लोकगीत, नृत्य एवं चित्रकला)",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-1 एवं वर्णिका भाग-1",
+      "no": 19,
+      "id": "c9_hindi-19",
+      "name": "हिंदी व्याकरण (कक्षा 9)",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
       "no": 1,
-      "name": "Number Systems",
-      "by": "",
-      "alt": ""
+      "id": "c9_english-1",
+      "name": "Dharam Juddha",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "Arjun Dev Charan",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_maths-2",
-      "sub": "maths",
-      "grp": "NCERT Class 9 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
       "no": 2,
-      "name": "Polynomials",
-      "by": "",
-      "alt": ""
+      "id": "c9_english-2",
+      "name": "Yayati",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "C. Rajagopalachari",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_maths-3",
-      "sub": "maths",
-      "grp": "NCERT Class 9 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
       "no": 3,
-      "name": "Coordinate Geometry",
-      "by": "",
-      "alt": ""
+      "id": "c9_english-3",
+      "name": "A Silent Revolution",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "Kunal Verma",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_maths-4",
-      "sub": "maths",
-      "grp": "NCERT Class 9 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
       "no": 4,
-      "name": "Linear Equations in Two Variables",
-      "by": "",
-      "alt": ""
+      "id": "c9_english-4",
+      "name": "Too Many People, Too Few Trees",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "Moti Nissani",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_maths-5",
-      "sub": "maths",
-      "grp": "NCERT Class 9 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
       "no": 5,
-      "name": "Lines and Angles",
-      "by": "",
-      "alt": ""
+      "id": "c9_english-5",
+      "name": "Echo and Narcissus",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "Greek Myth",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_maths-6",
-      "sub": "maths",
-      "grp": "NCERT Class 9 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
       "no": 6,
-      "name": "Triangles",
-      "by": "",
-      "alt": ""
+      "id": "c9_english-6",
+      "name": "The Shehnai of Bismillah Khan",
+      "grpHi": "पैनोरमा भाग-1",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_maths-7",
-      "sub": "maths",
-      "grp": "NCERT Class 9 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
       "no": 7,
-      "name": "Circles",
-      "by": "",
-      "alt": ""
+      "id": "c9_english-7",
+      "name": "Kathmandu",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "Vikram Seth",
+      "ncert": "bseb"
     },
     {
-      "id": "c9_maths-8",
-      "sub": "maths",
-      "grp": "NCERT Class 9 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
       "no": 8,
+      "id": "c9_english-8",
+      "name": "My Childhood",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "A. P. J. Abdul Kalam",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
+      "no": 9,
+      "id": "c9_english-9",
+      "name": "The Grandmother",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "Ray Young Bear",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
+      "no": 10,
+      "id": "c9_english-10",
+      "name": "On His Blindness",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "John Milton",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
+      "no": 11,
+      "id": "c9_english-11",
+      "name": "Blow, Blow, Thou Winter Wind",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "William Shakespeare",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
+      "no": 12,
+      "id": "c9_english-12",
+      "name": "To Daffodils",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "Robert Herrick",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
+      "no": 13,
+      "id": "c9_english-13",
+      "name": "Sound",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "Rajani Parulekar",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
+      "no": 14,
+      "id": "c9_english-14",
+      "name": "Self Introduction",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "Nirad C. Chaudhuri",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
+      "no": 15,
+      "id": "c9_english-15",
+      "name": "I Am Like Grass",
+      "grpHi": "पैनोरमा भाग-1",
+      "by": "Pash",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
+      "no": 16,
+      "id": "c9_english-16",
+      "name": "Abraham Lincoln's Letter to His Son's Teacher",
+      "grpHi": "पैनोरमा भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-1 — Prose, Poetry & Grammar",
+      "no": 17,
+      "id": "c9_english-17",
+      "name": "English Grammar & Writing (Class 9)",
+      "grpHi": "पैनोरमा भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 1,
+      "id": "c9_science-1",
+      "name": "Matter in Our Surroundings",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "हमारे आस-पास के पदार्थ",
+      "ncert": [
+        "iesc101",
+        "ihsc101"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 2,
+      "id": "c9_science-2",
+      "name": "Is Matter Around Us Pure?",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "क्या हमारे आस-पास के पदार्थ शुद्ध हैं?",
+      "ncert": [
+        "iesc102",
+        "ihsc102"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 3,
+      "id": "c9_science-3",
+      "name": "Atoms and Molecules",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "परमाणु एवं अणु",
+      "ncert": [
+        "iesc103",
+        "ihsc103"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 4,
+      "id": "c9_science-4",
+      "name": "Structure of the Atom",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "परमाणु की संरचना",
+      "ncert": [
+        "iesc104",
+        "ihsc104"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 5,
+      "id": "c9_science-5",
+      "name": "The Fundamental Unit of Life",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "जीवन की मौलिक इकाई",
+      "ncert": [
+        "iesc105",
+        "ihsc105"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 6,
+      "id": "c9_science-6",
+      "name": "Tissues",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "ऊतक",
+      "ncert": [
+        "iesc106",
+        "ihsc106"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 7,
+      "id": "c9_science-7",
+      "name": "Diversity in Living Organisms",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "जीवों में विविधता",
+      "ncert": "ncert"
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 8,
+      "id": "c9_science-8",
+      "name": "Motion",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "गति",
+      "ncert": [
+        "iesc107",
+        "ihsc107"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 9,
+      "id": "c9_science-9",
+      "name": "Force and Laws of Motion",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "बल तथा गति के नियम",
+      "ncert": [
+        "iesc108",
+        "ihsc108"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 10,
+      "id": "c9_science-10",
+      "name": "Gravitation",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "गुरुत्वाकर्षण",
+      "ncert": [
+        "iesc109",
+        "ihsc109"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 11,
+      "id": "c9_science-11",
+      "name": "Work and Energy",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "कार्य तथा ऊर्जा",
+      "ncert": [
+        "iesc110",
+        "ihsc110"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 12,
+      "id": "c9_science-12",
+      "name": "Sound",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "ध्वनि",
+      "ncert": [
+        "iesc111",
+        "ihsc111"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 13,
+      "id": "c9_science-13",
+      "name": "Why Do We Fall Ill?",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "हम बीमार क्यों होते हैं?",
+      "ncert": "ncert"
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 14,
+      "id": "c9_science-14",
+      "name": "Natural Resources",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "प्राकृतिक संपदा",
+      "ncert": "ncert"
+    },
+    {
+      "sub": "science",
+      "grp": "Class 9 Science (Physics, Chemistry & Biology)",
+      "no": 15,
+      "id": "c9_science-15",
+      "name": "Improvement in Food Resources",
+      "grpHi": "कक्षा 9 विज्ञान",
+      "nameHi": "खाद्य संसाधनों में सुधार",
+      "ncert": [
+        "iesc112",
+        "ihsc112"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 1,
+      "id": "c9_maths-1",
+      "name": "Number Systems",
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "संख्या पद्धति",
+      "ncert": [
+        "iemh101",
+        "ihmh101"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 2,
+      "id": "c9_maths-2",
+      "name": "Polynomials",
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "बहुपद",
+      "ncert": [
+        "iemh102",
+        "ihmh102"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 3,
+      "id": "c9_maths-3",
+      "name": "Coordinate Geometry",
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "निर्देशांक ज्यामिति",
+      "ncert": [
+        "iemh103",
+        "ihmh103"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 4,
+      "id": "c9_maths-4",
+      "name": "Linear Equations in Two Variables",
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "दो चरों वाले रैखिक समीकरण",
+      "ncert": [
+        "iemh104",
+        "ihmh104"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 5,
+      "id": "c9_maths-5",
+      "name": "Introduction to Euclid's Geometry",
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "यूक्लिड की ज्यामिति का परिचय",
+      "ncert": [
+        "iemh105",
+        "ihmh105"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 6,
+      "id": "c9_maths-6",
+      "name": "Lines and Angles",
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "रेखाएँ और कोण",
+      "ncert": [
+        "iemh106",
+        "ihmh106"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 7,
+      "id": "c9_maths-7",
+      "name": "Triangles",
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "त्रिभुज",
+      "ncert": [
+        "iemh107",
+        "ihmh107"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 8,
+      "id": "c9_maths-8",
+      "name": "Quadrilaterals",
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "चतुर्भुज",
+      "ncert": [
+        "iemh108",
+        "ihmh108"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 9,
+      "id": "c9_maths-9",
+      "name": "Circles",
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "वृत्त",
+      "ncert": [
+        "iemh109",
+        "ihmh109"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 10,
+      "id": "c9_maths-10",
+      "name": "Heron's Formula",
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "हीरोन का सूत्र",
+      "ncert": [
+        "iemh110",
+        "ihmh110"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 11,
+      "id": "c9_maths-11",
       "name": "Surface Areas and Volumes",
-      "by": "",
-      "alt": ""
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "पृष्ठीय क्षेत्रफल और आयतन",
+      "ncert": [
+        "iemh111",
+        "ihmh111"
+      ]
     },
     {
-      "id": "c9_sst-1",
+      "sub": "maths",
+      "grp": "Class 9 Mathematics",
+      "no": 12,
+      "id": "c9_maths-12",
+      "name": "Statistics",
+      "grpHi": "कक्षा 9 गणित",
+      "nameHi": "सांख्यिकी",
+      "ncert": [
+        "iemh112",
+        "ihmh112"
+      ]
+    },
+    {
       "sub": "sst",
-      "grp": "Syllabus",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
       "no": 1,
-      "name": "Chapter 1 (Ready for AI Factory Packs)",
-      "by": "",
-      "alt": ""
+      "id": "c9_sst-1",
+      "name": "The French Revolution",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "फ़्रांसीसी क्रांति",
+      "ncert": [
+        "iess301",
+        "ihss301"
+      ]
     },
     {
-      "id": "c9_sanskrit-1",
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 2,
+      "id": "c9_sst-2",
+      "name": "Socialism in Europe and the Russian Revolution",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "यूरोप में समाजवाद एवं रूसी क्रांति",
+      "ncert": [
+        "iess302",
+        "ihss302"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 3,
+      "id": "c9_sst-3",
+      "name": "Nazism and the Rise of Hitler",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "नात्सीवाद और हिटलर का उदय",
+      "ncert": [
+        "iess303",
+        "ihss303"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 4,
+      "id": "c9_sst-4",
+      "name": "Forest Society and Colonialism",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "वन्य समाज और उपनिवेशवाद",
+      "ncert": [
+        "iess304",
+        "ihss304"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 5,
+      "id": "c9_sst-5",
+      "name": "Pastoralists in the Modern World",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "आधुनिक विश्व में चरवाहे",
+      "ncert": [
+        "iess305",
+        "ihss305"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 6,
+      "id": "c9_sst-6",
+      "name": "India — Size and Location",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "भारत — आकार और स्थिति",
+      "ncert": [
+        "iess101",
+        "ihss101"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 7,
+      "id": "c9_sst-7",
+      "name": "Physical Features of India",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "भारत का भौतिक स्वरूप",
+      "ncert": [
+        "iess102",
+        "ihss102"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 8,
+      "id": "c9_sst-8",
+      "name": "Drainage",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "अपवाह",
+      "ncert": [
+        "iess103",
+        "ihss103"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 9,
+      "id": "c9_sst-9",
+      "name": "Climate",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "जलवायु",
+      "ncert": [
+        "iess104",
+        "ihss104"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 10,
+      "id": "c9_sst-10",
+      "name": "Natural Vegetation and Wildlife",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "प्राकृतिक वनस्पति तथा वन्य प्राणी",
+      "ncert": [
+        "iess105",
+        "ihss105"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 11,
+      "id": "c9_sst-11",
+      "name": "Population",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "जनसंख्या",
+      "ncert": [
+        "iess106",
+        "ihss106"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 12,
+      "id": "c9_sst-12",
+      "name": "What is Democracy? Why Democracy?",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "लोकतंत्र क्या? लोकतंत्र क्यों?",
+      "ncert": [
+        "iess401",
+        "ihss401"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 13,
+      "id": "c9_sst-13",
+      "name": "Constitutional Design",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "संविधान निर्माण",
+      "ncert": [
+        "iess402",
+        "ihss402"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 14,
+      "id": "c9_sst-14",
+      "name": "Electoral Politics",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "चुनावी राजनीति",
+      "ncert": [
+        "iess403",
+        "ihss403"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 15,
+      "id": "c9_sst-15",
+      "name": "Working of Institutions & Democratic Rights",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "संस्थाओं का कामकाज एवं लोकतांत्रिक अधिकार",
+      "ncert": [
+        "iess404",
+        "ihss404"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 16,
+      "id": "c9_sst-16",
+      "name": "The Story of Village Palampur & People as Resource",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "पालमपुर गाँव की कहानी एवं संसाधन के रूप में लोग",
+      "ncert": [
+        "iess201",
+        "ihss201"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography, Civics & Economics (Class 9)",
+      "no": 17,
+      "id": "c9_sst-17",
+      "name": "Poverty as a Challenge & Food Security in India",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 9)",
+      "nameHi": "निर्धनता: एक चुनौती एवं भारत में खाद्य सुरक्षा",
+      "ncert": [
+        "iess203",
+        "ihss203"
+      ]
+    },
+    {
       "sub": "sanskrit",
-      "grp": "Syllabus",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
       "no": 1,
-      "name": "Chapter 1 (Ready for AI Factory Packs)",
-      "by": "",
-      "alt": ""
+      "id": "c9_sanskrit-1",
+      "name": "ईशस्तुतिः",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
+      "no": 2,
+      "id": "c9_sanskrit-2",
+      "name": "लोभाविष्टः चक्रधरः",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
+      "no": 3,
+      "id": "c9_sanskrit-3",
+      "name": "यक्ष-युधिष्ठिर संवादः",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
+      "no": 4,
+      "id": "c9_sanskrit-4",
+      "name": "चत्वारो वेदाः",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
+      "no": 5,
+      "id": "c9_sanskrit-5",
+      "name": "संस्कृतस्य महिमा",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
+      "no": 6,
+      "id": "c9_sanskrit-6",
+      "name": "गंगा",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
+      "no": 7,
+      "id": "c9_sanskrit-7",
+      "name": "ग्राम्यजीवनम्",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
+      "no": 8,
+      "id": "c9_sanskrit-8",
+      "name": "नीतिपद्यानि",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
+      "no": 9,
+      "id": "c9_sanskrit-9",
+      "name": "आचार्यः चरकः",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
+      "no": 10,
+      "id": "c9_sanskrit-10",
+      "name": "ईद-महोत्सवः",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
+      "no": 11,
+      "id": "c9_sanskrit-11",
+      "name": "पर्यावरणम्",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-1 (कक्षा 9)",
+      "no": 12,
+      "id": "c9_sanskrit-12",
+      "name": "संस्कृत व्याकरण (कक्षा 9)",
+      "grpHi": "पीयूषम् भाग-1",
+      "ncert": "bseb"
     }
-  ]
+  ],
+  "source": "builtin-master",
+  "rev": 1,
+  "updatedAt": 1797852907703
 }

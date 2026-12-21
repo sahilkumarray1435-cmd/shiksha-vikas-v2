@@ -1,222 +1,1087 @@
 {
-  "version": 1,
   "stream": "c8",
-  "title": "Class 8th Bihar Board / NCERT",
   "subjects": [
-    {
-      "id": "hindi",
-      "icon": "🇮🇳",
-      "name": "हिंदी",
-      "name_hi": "हिंदी",
-      "name_en": "Hindi"
-    },
-    {
-      "id": "english",
-      "icon": "🇬🇧",
-      "name": "English",
-      "name_hi": "English",
-      "name_en": "English"
-    },
-    {
-      "id": "science",
-      "icon": "🔬",
-      "name": "Science",
-      "name_hi": "विज्ञान (Science)",
-      "name_en": "Science"
-    },
-    {
-      "id": "maths",
-      "icon": "📐",
-      "name": "Maths",
-      "name_hi": "गणित (Maths)",
-      "name_en": "Maths"
-    },
-    {
-      "id": "sst",
-      "icon": "🌍",
-      "name": "Social Science",
-      "name_hi": "सामाजिक विज्ञान",
-      "name_en": "Social Science"
-    },
-    {
-      "id": "sanskrit",
-      "icon": "📜",
-      "name": "Sanskrit",
-      "name_hi": "संस्कृत",
-      "name_en": "Sanskrit"
-    }
+    [
+      "hindi",
+      "🇮🇳",
+      "हिंदी"
+    ],
+    [
+      "english",
+      "🇬🇧",
+      "English"
+    ],
+    [
+      "science",
+      "🔬",
+      "Science"
+    ],
+    [
+      "maths",
+      "📐",
+      "Maths"
+    ],
+    [
+      "sst",
+      "🌍",
+      "Social Science"
+    ],
+    [
+      "sanskrit",
+      "📜",
+      "Sanskrit"
+    ]
   ],
   "chapters": [
     {
-      "id": "c8_hindi-1",
       "sub": "hindi",
-      "grp": "Syllabus",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
       "no": 1,
-      "name": "Chapter 1 (Ready for AI Factory Packs)",
-      "by": "",
-      "alt": ""
+      "id": "c8_hindi-1",
+      "name": "तू ज़िंदा है तो...",
+      "grpHi": "किसलय भाग-3",
+      "by": "शंकर शैलेंद्र",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_english-1",
-      "sub": "english",
-      "grp": "Syllabus",
-      "no": 1,
-      "name": "Chapter 1 (Ready for AI Factory Packs)",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c8_science-1",
-      "sub": "science",
-      "grp": "NCERT Class 8 Science",
-      "no": 1,
-      "name": "Crop Production and Management",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c8_science-2",
-      "sub": "science",
-      "grp": "NCERT Class 8 Science",
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
       "no": 2,
-      "name": "Microorganisms: Friend and Foe",
-      "by": "",
-      "alt": ""
+      "id": "c8_hindi-2",
+      "name": "ईदगाह",
+      "grpHi": "किसलय भाग-3",
+      "by": "प्रेमचंद",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_science-3",
-      "sub": "science",
-      "grp": "NCERT Class 8 Science",
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
       "no": 3,
-      "name": "Coal and Petroleum",
-      "by": "",
-      "alt": ""
+      "id": "c8_hindi-3",
+      "name": "कर्मवीर",
+      "grpHi": "किसलय भाग-3",
+      "by": "अयोध्या सिंह उपाध्याय 'हरिऔध'",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_science-4",
-      "sub": "science",
-      "grp": "NCERT Class 8 Science",
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
       "no": 4,
-      "name": "Combustion and Flame",
-      "by": "",
-      "alt": ""
+      "id": "c8_hindi-4",
+      "name": "बालगोबिन भगत",
+      "grpHi": "किसलय भाग-3",
+      "by": "रामवृक्ष बेनीपुरी",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_science-5",
-      "sub": "science",
-      "grp": "NCERT Class 8 Science",
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
       "no": 5,
-      "name": "Force and Pressure",
-      "by": "",
-      "alt": ""
+      "id": "c8_hindi-5",
+      "name": "हुंडरू का जलप्रपात",
+      "grpHi": "किसलय भाग-3",
+      "by": "कामता प्रसाद सिंह 'काम'",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_science-6",
-      "sub": "science",
-      "grp": "NCERT Class 8 Science",
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
       "no": 6,
-      "name": "Friction",
-      "by": "",
-      "alt": ""
+      "id": "c8_hindi-6",
+      "name": "बिहारी के दोहे",
+      "grpHi": "किसलय भाग-3",
+      "by": "बिहारी",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_science-7",
-      "sub": "science",
-      "grp": "NCERT Class 8 Science",
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
       "no": 7,
-      "name": "Sound",
-      "by": "",
-      "alt": ""
+      "id": "c8_hindi-7",
+      "name": "ठेस",
+      "grpHi": "किसलय भाग-3",
+      "by": "फणीश्वरनाथ रेणु",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_science-8",
-      "sub": "science",
-      "grp": "NCERT Class 8 Science",
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
       "no": 8,
-      "name": "Light",
-      "by": "",
-      "alt": ""
+      "id": "c8_hindi-8",
+      "name": "बच्चे की दुआ",
+      "grpHi": "किसलय भाग-3",
+      "by": "मुहम्मद इकबाल",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_maths-1",
-      "sub": "maths",
-      "grp": "NCERT Class 8 Maths",
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 9,
+      "id": "c8_hindi-9",
+      "name": "अशोक का शस्त्र-त्याग",
+      "grpHi": "किसलय भाग-3",
+      "by": "वंशीधर श्रीवास्तव",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 10,
+      "id": "c8_hindi-10",
+      "name": "ईर्ष्या: तू न गई मेरे मन से",
+      "grpHi": "किसलय भाग-3",
+      "by": "रामधारी सिंह दिनकर",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 11,
+      "id": "c8_hindi-11",
+      "name": "कबीर के पद",
+      "grpHi": "किसलय भाग-3",
+      "by": "कबीरदास",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 12,
+      "id": "c8_hindi-12",
+      "name": "विक्रमशिला",
+      "grpHi": "किसलय भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 13,
+      "id": "c8_hindi-13",
+      "name": "दीदी की डायरी",
+      "grpHi": "किसलय भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 14,
+      "id": "c8_hindi-14",
+      "name": "पीपल",
+      "grpHi": "किसलय भाग-3",
+      "by": "गोपाल सिंह नेपाली",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 15,
+      "id": "c8_hindi-15",
+      "name": "दीनबंधु निराला",
+      "grpHi": "किसलय भाग-3",
+      "by": "आचार्य शिवपूजन सहाय",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 16,
+      "id": "c8_hindi-16",
+      "name": "खेमा",
+      "grpHi": "किसलय भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 17,
+      "id": "c8_hindi-17",
+      "name": "खुशबू रचते हैं हाथ",
+      "grpHi": "किसलय भाग-3",
+      "by": "अरुण कमल",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 18,
+      "id": "c8_hindi-18",
+      "name": "हौसले की उड़ान",
+      "grpHi": "किसलय भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 19,
+      "id": "c8_hindi-19",
+      "name": "जननायक कर्पूरी ठाकुर",
+      "grpHi": "किसलय भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 20,
+      "id": "c8_hindi-20",
+      "name": "झाँसी की रानी",
+      "grpHi": "किसलय भाग-3",
+      "by": "सुभद्रा कुमारी चौहान",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 21,
+      "id": "c8_hindi-21",
+      "name": "चिकित्सा का चक्कर",
+      "grpHi": "किसलय भाग-3",
+      "by": "बेढब बनारसी",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 22,
+      "id": "c8_hindi-22",
+      "name": "सुदामा चरित",
+      "grpHi": "किसलय भाग-3",
+      "by": "नरोत्तम दास",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 23,
+      "id": "c8_hindi-23",
+      "name": "राह भटके हिरन के बच्चे को",
+      "grpHi": "किसलय भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "किसलय भाग-3 (कक्षा 8 हिंदी)",
+      "no": 24,
+      "id": "c8_hindi-24",
+      "name": "हिंदी व्याकरण (कक्षा 8)",
+      "grpHi": "किसलय भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
       "no": 1,
-      "name": "Rational Numbers",
-      "by": "",
-      "alt": ""
+      "id": "c8_english-1",
+      "name": "I Wonder",
+      "grpHi": "रेडिएंस भाग-3",
+      "by": "Jeannie Kirby",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_maths-2",
-      "sub": "maths",
-      "grp": "NCERT Class 8 Maths",
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
       "no": 2,
-      "name": "Linear Equations in One Variable",
-      "by": "",
-      "alt": ""
+      "id": "c8_english-2",
+      "name": "Sleep",
+      "grpHi": "रेडिएंस भाग-3",
+      "by": "Edward Thomas",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_maths-3",
-      "sub": "maths",
-      "grp": "NCERT Class 8 Maths",
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
       "no": 3,
-      "name": "Understanding Quadrilaterals",
-      "by": "",
-      "alt": ""
+      "id": "c8_english-3",
+      "name": "The Raja's Dream",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_maths-4",
-      "sub": "maths",
-      "grp": "NCERT Class 8 Maths",
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
       "no": 4,
-      "name": "Squares and Square Roots",
-      "by": "",
-      "alt": ""
+      "id": "c8_english-4",
+      "name": "Ice-Cream Man",
+      "grpHi": "रेडिएंस भाग-3",
+      "by": "Rachel Field",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_maths-5",
-      "sub": "maths",
-      "grp": "NCERT Class 8 Maths",
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
       "no": 5,
-      "name": "Cubes and Cube Roots",
-      "by": "",
-      "alt": ""
+      "id": "c8_english-5",
+      "name": "One Two Three",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_maths-6",
-      "sub": "maths",
-      "grp": "NCERT Class 8 Maths",
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
       "no": 6,
-      "name": "Comparing Quantities",
-      "by": "",
-      "alt": ""
+      "id": "c8_english-6",
+      "name": "Tess Buys a Miracle",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
     },
     {
-      "id": "c8_maths-7",
-      "sub": "maths",
-      "grp": "NCERT Class 8 Maths",
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
       "no": 7,
+      "id": "c8_english-7",
+      "name": "The Mountain and the Squirrel",
+      "grpHi": "रेडिएंस भाग-3",
+      "by": "Ralph Waldo Emerson",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
+      "no": 8,
+      "id": "c8_english-8",
+      "name": "Measure for Measure",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
+      "no": 9,
+      "id": "c8_english-9",
+      "name": "Sikkim",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
+      "no": 10,
+      "id": "c8_english-10",
+      "name": "My Land",
+      "grpHi": "रेडिएंस भाग-3",
+      "by": "Thomas Davis",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
+      "no": 11,
+      "id": "c8_english-11",
+      "name": "My First Role in Life",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
+      "no": 12,
+      "id": "c8_english-12",
+      "name": "Beat the Clock",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
+      "no": 13,
+      "id": "c8_english-13",
+      "name": "My Shadow",
+      "grpHi": "रेडिएंस भाग-3",
+      "by": "R. L. Stevenson",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
+      "no": 14,
+      "id": "c8_english-14",
+      "name": "She Lived Her Dream (Kalpana Chawla)",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
+      "no": 15,
+      "id": "c8_english-15",
+      "name": "The Outsider",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
+      "no": 16,
+      "id": "c8_english-16",
+      "name": "Harvesting Rain",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
+      "no": 17,
+      "id": "c8_english-17",
+      "name": "The Recycling Rap",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Radiance Part-3 (Class 8 English)",
+      "no": 18,
+      "id": "c8_english-18",
+      "name": "English Grammar & Writing (Class 8)",
+      "grpHi": "रेडिएंस भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 1,
+      "id": "c8_science-1",
+      "name": "Crop Production and Management",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "फसल उत्पादन एवं प्रबंध",
+      "ncert": [
+        "hesc101",
+        "hhsc101"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 2,
+      "id": "c8_science-2",
+      "name": "Microorganisms: Friend and Foe",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "सूक्ष्मजीव: मित्र एवं शत्रु",
+      "ncert": [
+        "hesc102",
+        "hhsc102"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 3,
+      "id": "c8_science-3",
+      "name": "Coal and Petroleum",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "कोयला और पेट्रोलियम",
+      "ncert": [
+        "hesc103",
+        "hhsc103"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 4,
+      "id": "c8_science-4",
+      "name": "Combustion and Flame",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "दहन और ज्वाला",
+      "ncert": [
+        "hesc104",
+        "hhsc104"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 5,
+      "id": "c8_science-5",
+      "name": "Conservation of Plants and Animals",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "पौधे एवं जंतुओं का संरक्षण",
+      "ncert": [
+        "hesc105",
+        "hhsc105"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 6,
+      "id": "c8_science-6",
+      "name": "Reproduction in Animals",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "जंतुओं में जनन",
+      "ncert": [
+        "hesc106",
+        "hhsc106"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 7,
+      "id": "c8_science-7",
+      "name": "Reaching the Age of Adolescence",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "किशोरावस्था की ओर",
+      "ncert": [
+        "hesc107",
+        "hhsc107"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 8,
+      "id": "c8_science-8",
+      "name": "Force and Pressure",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "बल तथा दाब",
+      "ncert": [
+        "hesc108",
+        "hhsc108"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 9,
+      "id": "c8_science-9",
+      "name": "Friction",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "घर्षण",
+      "ncert": [
+        "hesc109",
+        "hhsc109"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 10,
+      "id": "c8_science-10",
+      "name": "Sound",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "ध्वनि",
+      "ncert": [
+        "hesc110",
+        "hhsc110"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 11,
+      "id": "c8_science-11",
+      "name": "Chemical Effects of Electric Current",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "विद्युत धारा के रासायनिक प्रभाव",
+      "ncert": [
+        "hesc111",
+        "hhsc111"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 12,
+      "id": "c8_science-12",
+      "name": "Some Natural Phenomena",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "कुछ प्राकृतिक परिघटनाएँ",
+      "ncert": [
+        "hesc112",
+        "hhsc112"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 13,
+      "id": "c8_science-13",
+      "name": "Light",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "प्रकाश",
+      "ncert": [
+        "hesc113",
+        "hhsc113"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 8 Science (NCERT/BSEB)",
+      "no": 14,
+      "id": "c8_science-14",
+      "name": "Synthetic Fibres, Metals, Cell & Solar System (BSEB Extra)",
+      "grpHi": "कक्षा 8 विज्ञान",
+      "nameHi": "संश्लेषित रेशे, धातु-अधातु, कोशिका एवं सौरमंडल",
+      "ncert": "ncert"
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 1,
+      "id": "c8_maths-1",
+      "name": "Rational Numbers",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "परिमेय संख्याएँ",
+      "ncert": [
+        "hemh101",
+        "hhmh101"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 2,
+      "id": "c8_maths-2",
+      "name": "Linear Equations in One Variable",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "एक चर वाले रैखिक समीकरण",
+      "ncert": [
+        "hemh102",
+        "hhmh102"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 3,
+      "id": "c8_maths-3",
+      "name": "Understanding Quadrilaterals",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "चतुर्भुजों को समझना",
+      "ncert": [
+        "hemh103",
+        "hhmh103"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 4,
+      "id": "c8_maths-4",
+      "name": "Data Handling",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "आँकड़ों का प्रबंधन",
+      "ncert": [
+        "hemh104",
+        "hhmh104"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 5,
+      "id": "c8_maths-5",
+      "name": "Squares and Square Roots",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "वर्ग और वर्गमूल",
+      "ncert": [
+        "hemh105",
+        "hhmh105"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 6,
+      "id": "c8_maths-6",
+      "name": "Cubes and Cube Roots",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "घन और घनमूल",
+      "ncert": [
+        "hemh106",
+        "hhmh106"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 7,
+      "id": "c8_maths-7",
+      "name": "Comparing Quantities",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "राशियों की तुलना",
+      "ncert": [
+        "hemh107",
+        "hhmh107"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 8,
+      "id": "c8_maths-8",
+      "name": "Algebraic Expressions and Identities",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "बीजीय व्यंजक एवं सर्वसमिकाएँ",
+      "ncert": [
+        "hemh108",
+        "hhmh108"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 9,
+      "id": "c8_maths-9",
       "name": "Mensuration",
-      "by": "",
-      "alt": ""
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "क्षेत्रमिति",
+      "ncert": [
+        "hemh109",
+        "hhmh109"
+      ]
     },
     {
-      "id": "c8_sst-1",
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 10,
+      "id": "c8_maths-10",
+      "name": "Exponents and Powers",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "घातांक और घात",
+      "ncert": [
+        "hemh110",
+        "hhmh110"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 11,
+      "id": "c8_maths-11",
+      "name": "Direct and Inverse Proportions",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "सीधा और प्रतिलोम समानुपात",
+      "ncert": [
+        "hemh111",
+        "hhmh111"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 12,
+      "id": "c8_maths-12",
+      "name": "Factorisation",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "गुणनखंडन",
+      "ncert": [
+        "hemh112",
+        "hhmh112"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 8 Mathematics (NCERT/BSEB)",
+      "no": 13,
+      "id": "c8_maths-13",
+      "name": "Introduction to Graphs",
+      "grpHi": "कक्षा 8 गणित",
+      "nameHi": "आलेखों से परिचय",
+      "ncert": [
+        "hemh113",
+        "hhmh113"
+      ]
+    },
+    {
       "sub": "sst",
-      "grp": "Syllabus",
+      "grp": "History, Geography & Civics (Class 8)",
       "no": 1,
-      "name": "Chapter 1 (Ready for AI Factory Packs)",
-      "by": "",
-      "alt": ""
+      "id": "c8_sst-1",
+      "name": "How, When and Where",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "कैसे, कब और कहाँ",
+      "ncert": [
+        "hess201",
+        "hhss201"
+      ]
     },
     {
-      "id": "c8_sanskrit-1",
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 2,
+      "id": "c8_sst-2",
+      "name": "From Trade to Territory",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "व्यापार से साम्राज्य तक",
+      "ncert": [
+        "hess202",
+        "hhss202"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 3,
+      "id": "c8_sst-3",
+      "name": "Ruling the Countryside",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "ग्रामीण क्षेत्र पर शासन चलाना",
+      "ncert": [
+        "hess203",
+        "hhss203"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 4,
+      "id": "c8_sst-4",
+      "name": "Tribals, Dikus and the Vision of a Golden Age",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "आदिवासी, दीकु और एक स्वर्ण युग की कल्पना",
+      "ncert": [
+        "hess204",
+        "hhss204"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 5,
+      "id": "c8_sst-5",
+      "name": "When People Rebel (1857 and After)",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "जब जनता बग़ावत करती है (1857)",
+      "ncert": [
+        "hess205",
+        "hhss205"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 6,
+      "id": "c8_sst-6",
+      "name": "Civilising the Native, Educating the Nation",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "देशी जनता को सभ्य बनाना, राष्ट्र को शिक्षित करना",
+      "ncert": [
+        "hess206",
+        "hhss206"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 7,
+      "id": "c8_sst-7",
+      "name": "Women, Caste and Reform",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "महिलाएँ, जाति एवं सुधार",
+      "ncert": [
+        "hess207",
+        "hhss207"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 8,
+      "id": "c8_sst-8",
+      "name": "The Making of the National Movement: 1870s–1947",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "राष्ट्रीय आंदोलन का संघटन: 1870–1947",
+      "ncert": [
+        "hess208",
+        "hhss208"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 9,
+      "id": "c8_sst-9",
+      "name": "Resources",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "संसाधन",
+      "ncert": [
+        "hess401",
+        "hhss401"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 10,
+      "id": "c8_sst-10",
+      "name": "Land, Soil, Water, Natural Vegetation & Wildlife",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "भूमि, मृदा, जल, प्राकृतिक वनस्पति एवं वन्यजीव",
+      "ncert": [
+        "hess402",
+        "hhss402"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 11,
+      "id": "c8_sst-11",
+      "name": "Agriculture",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "कृषि",
+      "ncert": [
+        "hess403",
+        "hhss403"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 12,
+      "id": "c8_sst-12",
+      "name": "Industries",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "उद्योग",
+      "ncert": [
+        "hess404",
+        "hhss404"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 13,
+      "id": "c8_sst-13",
+      "name": "Human Resources",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "मानव संसाधन",
+      "ncert": [
+        "hess405",
+        "hhss405"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 14,
+      "id": "c8_sst-14",
+      "name": "The Indian Constitution & Secularism",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "भारतीय संविधान एवं धर्मनिरपेक्षता",
+      "ncert": [
+        "hess301",
+        "hhss301"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 15,
+      "id": "c8_sst-15",
+      "name": "Parliament, Laws & Judiciary",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "संसद, कानूनों की समझ एवं न्यायपालिका",
+      "ncert": [
+        "hess303",
+        "hhss303"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History, Geography & Civics (Class 8)",
+      "no": 16,
+      "id": "c8_sst-16",
+      "name": "Marginalisation, Public Facilities & Social Justice",
+      "grpHi": "सामाजिक विज्ञान (कक्षा 8)",
+      "nameHi": "हाशियाकरण, जनसुविधाएँ एवं सामाजिक न्याय",
+      "ncert": [
+        "hess305",
+        "hhss305"
+      ]
+    },
+    {
       "sub": "sanskrit",
-      "grp": "Syllabus",
+      "grp": "अमृता भाग-3 (कक्षा 8 संस्कृत)",
       "no": 1,
-      "name": "Chapter 1 (Ready for AI Factory Packs)",
-      "by": "",
-      "alt": ""
+      "id": "c8_sanskrit-1",
+      "name": "मंगलम्",
+      "grpHi": "अमृता भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "अमृता भाग-3 (कक्षा 8 संस्कृत)",
+      "no": 2,
+      "id": "c8_sanskrit-2",
+      "name": "संघे शक्तिः",
+      "grpHi": "अमृता भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "अमृता भाग-3 (कक्षा 8 संस्कृत)",
+      "no": 3,
+      "id": "c8_sanskrit-3",
+      "name": "अस्माकं देशः",
+      "grpHi": "अमृता भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "अमृता भाग-3 (कक्षा 8 संस्कृत)",
+      "no": 4,
+      "id": "c8_sanskrit-4",
+      "name": "प्रहेलिकाः",
+      "grpHi": "अमृता भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "अमृता भाग-3 (कक्षा 8 संस्कृत)",
+      "no": 5,
+      "id": "c8_sanskrit-5",
+      "name": "सामाजिकं कार्यम्",
+      "grpHi": "अमृता भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "अमृता भाग-3 (कक्षा 8 संस्कृत)",
+      "no": 6,
+      "id": "c8_sanskrit-6",
+      "name": "ईश्वरः यत्करोति शोभनं करोति",
+      "grpHi": "अमृता भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "अमृता भाग-3 (कक्षा 8 संस्कृत)",
+      "no": 7,
+      "id": "c8_sanskrit-7",
+      "name": "सुभाषितानि",
+      "grpHi": "अमृता भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "अमृता भाग-3 (कक्षा 8 संस्कृत)",
+      "no": 8,
+      "id": "c8_sanskrit-8",
+      "name": "नीतिश्लोकाः",
+      "grpHi": "अमृता भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "अमृता भाग-3 (कक्षा 8 संस्कृत)",
+      "no": 9,
+      "id": "c8_sanskrit-9",
+      "name": "बिहारस्य सांस्कृतिकं वैभवम्",
+      "grpHi": "अमृता भाग-3",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "अमृता भाग-3 (कक्षा 8 संस्कृत)",
+      "no": 10,
+      "id": "c8_sanskrit-10",
+      "name": "संस्कृत व्याकरण (कक्षा 8)",
+      "grpHi": "अमृता भाग-3",
+      "ncert": "bseb"
     }
-  ]
+  ],
+  "source": "builtin-master",
+  "rev": 1,
+  "updatedAt": 1797852907703
 }

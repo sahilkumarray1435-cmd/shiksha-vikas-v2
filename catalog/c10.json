@@ -1,519 +1,1278 @@
 {
-  "version": 1,
   "stream": "c10",
-  "title": "Class 10th Bihar Board / NCERT",
   "subjects": [
-    {
-      "id": "hindi",
-      "icon": "🇮🇳",
-      "name": "हिंदी",
-      "name_hi": "हिंदी",
-      "name_en": "Hindi"
-    },
-    {
-      "id": "english",
-      "icon": "🇬🇧",
-      "name": "English",
-      "name_hi": "English",
-      "name_en": "English"
-    },
-    {
-      "id": "science",
-      "icon": "🔬",
-      "name": "Science",
-      "name_hi": "विज्ञान (Science)",
-      "name_en": "Science"
-    },
-    {
-      "id": "maths",
-      "icon": "📐",
-      "name": "Maths",
-      "name_hi": "गणित (Maths)",
-      "name_en": "Maths"
-    },
-    {
-      "id": "sst",
-      "icon": "🌍",
-      "name": "Social Science",
-      "name_hi": "सामाजिक विज्ञान",
-      "name_en": "Social Science"
-    },
-    {
-      "id": "sanskrit",
-      "icon": "📜",
-      "name": "Sanskrit",
-      "name_hi": "संस्कृत",
-      "name_en": "Sanskrit"
-    }
+    [
+      "hindi",
+      "🇮🇳",
+      "हिंदी"
+    ],
+    [
+      "english",
+      "🇬🇧",
+      "English"
+    ],
+    [
+      "science",
+      "🔬",
+      "Science"
+    ],
+    [
+      "maths",
+      "📐",
+      "Maths"
+    ],
+    [
+      "sst",
+      "🌍",
+      "Social Science"
+    ],
+    [
+      "sanskrit",
+      "📜",
+      "Sanskrit"
+    ]
   ],
   "chapters": [
     {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
+      "no": 1,
       "id": "c10_hindi-1",
-      "sub": "hindi",
-      "grp": "गोधूलि भाग-2",
-      "no": 1,
       "name": "श्रम विभाजन और जाति प्रथा",
-      "by": "",
-      "alt": ""
+      "by": "भीमराव अंबेडकर",
+      "ncert": "bseb"
     },
     {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
+      "no": 2,
       "id": "c10_hindi-2",
-      "sub": "hindi",
-      "grp": "गोधूलि भाग-2",
-      "no": 2,
       "name": "विष के दाँत",
-      "by": "",
-      "alt": ""
+      "by": "नलिन विलोचन शर्मा",
+      "ncert": "bseb"
     },
     {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
+      "no": 3,
       "id": "c10_hindi-3",
-      "sub": "hindi",
-      "grp": "गोधूलि भाग-2",
-      "no": 3,
       "name": "भारत से हम क्या सीखें",
-      "by": "",
-      "alt": ""
+      "by": "मैक्स मूलर",
+      "ncert": "bseb"
     },
     {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
+      "no": 4,
       "id": "c10_hindi-4",
-      "sub": "hindi",
-      "grp": "गोधूलि भाग-2",
-      "no": 4,
       "name": "नाखून क्यों बढ़ते हैं",
-      "by": "",
-      "alt": ""
+      "by": "हजारी प्रसाद द्विवेदी",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_hindi-5",
       "sub": "hindi",
-      "grp": "गोधूलि भाग-2",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
       "no": 5,
-      "name": "हिंदी व्याकरण",
-      "by": "",
-      "alt": ""
+      "id": "c10_hindi-5",
+      "name": "नागरी लिपि",
+      "by": "गुणाकर मुले",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_english-1",
-      "sub": "english",
-      "grp": "Panorama Part-2",
-      "no": 1,
-      "name": "The Pace for Living",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c10_english-2",
-      "sub": "english",
-      "grp": "Panorama Part-2",
-      "no": 2,
-      "name": "Me and the Ecology Bit",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c10_english-3",
-      "sub": "english",
-      "grp": "Panorama Part-2",
-      "no": 3,
-      "name": "Gillu",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c10_english-4",
-      "sub": "english",
-      "grp": "Panorama Part-2",
-      "no": 4,
-      "name": "Grammar & Composition",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c10_science-1",
-      "sub": "science",
-      "grp": "Chemistry",
-      "no": 1,
-      "name": "Chemical Reactions and Equations",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c10_science-2",
-      "sub": "science",
-      "grp": "Chemistry",
-      "no": 2,
-      "name": "Acids, Bases and Salts",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c10_science-3",
-      "sub": "science",
-      "grp": "Chemistry",
-      "no": 3,
-      "name": "Metals and Non-metals",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c10_science-4",
-      "sub": "science",
-      "grp": "Chemistry",
-      "no": 4,
-      "name": "Carbon and its Compounds",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c10_science-5",
-      "sub": "science",
-      "grp": "Chemistry",
-      "no": 5,
-      "name": "Periodic Classification of Elements",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c10_science-6",
-      "sub": "science",
-      "grp": "Biology",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
       "no": 6,
-      "name": "Life Processes",
-      "by": "",
-      "alt": ""
+      "id": "c10_hindi-6",
+      "name": "बहादुर",
+      "by": "अमरकांत",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_science-7",
-      "sub": "science",
-      "grp": "Biology",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
       "no": 7,
-      "name": "Control and Coordination",
-      "by": "",
-      "alt": ""
+      "id": "c10_hindi-7",
+      "name": "परंपरा का मूल्यांकन",
+      "by": "रामविलास शर्मा",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_science-8",
-      "sub": "science",
-      "grp": "Biology",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
       "no": 8,
-      "name": "How do Organisms Reproduce?",
-      "by": "",
-      "alt": ""
+      "id": "c10_hindi-8",
+      "name": "जित-जित मैं निरखत हूँ",
+      "by": "पंडित बिरजू महाराज",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_science-9",
-      "sub": "science",
-      "grp": "Biology",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
       "no": 9,
-      "name": "Heredity and Evolution",
-      "by": "",
-      "alt": ""
+      "id": "c10_hindi-9",
+      "name": "आविन्यों",
+      "by": "अशोक वाजपेयी",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_science-10",
-      "sub": "science",
-      "grp": "Biology",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
       "no": 10,
-      "name": "Our Environment",
-      "by": "",
-      "alt": ""
+      "id": "c10_hindi-10",
+      "name": "मछली",
+      "by": "विनोद कुमार शुक्ल",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_science-11",
-      "sub": "science",
-      "grp": "Physics",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
       "no": 11,
-      "name": "Light — Reflection and Refraction",
-      "by": "",
-      "alt": ""
+      "id": "c10_hindi-11",
+      "name": "नौबतखाने में इबादत",
+      "by": "यतींद्र मिश्र",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_science-12",
-      "sub": "science",
-      "grp": "Physics",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — गद्य खंड",
       "no": 12,
-      "name": "The Human Eye and the Colourful World",
-      "by": "",
-      "alt": ""
+      "id": "c10_hindi-12",
+      "name": "शिक्षा और संस्कृति",
+      "by": "महात्मा गाँधी",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_science-13",
-      "sub": "science",
-      "grp": "Physics",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
       "no": 13,
-      "name": "Electricity",
-      "by": "",
-      "alt": ""
+      "id": "c10_hindi-13",
+      "name": "राम नाम बिनु बिरथे जगि जनमा",
+      "by": "गुरु नानक",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_science-14",
-      "sub": "science",
-      "grp": "Physics",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
       "no": 14,
-      "name": "Magnetic Effects of Electric Current",
-      "by": "",
-      "alt": ""
+      "id": "c10_hindi-14",
+      "name": "प्रेम अयनी श्री राधिका",
+      "by": "रसखान",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_science-15",
-      "sub": "science",
-      "grp": "Physics",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
       "no": 15,
-      "name": "Sources of Energy",
-      "by": "",
-      "alt": ""
+      "id": "c10_hindi-15",
+      "name": "अति सूधो सनेह को मारग है",
+      "by": "घनानंद",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-1",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
+      "no": 16,
+      "id": "c10_hindi-16",
+      "name": "स्वदेशी",
+      "by": "प्रेमघन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
+      "no": 17,
+      "id": "c10_hindi-17",
+      "name": "भारतमाता",
+      "by": "सुमित्रानंदन पंत",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
+      "no": 18,
+      "id": "c10_hindi-18",
+      "name": "जनतंत्र का जन्म",
+      "by": "रामधारी सिंह दिनकर",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
+      "no": 19,
+      "id": "c10_hindi-19",
+      "name": "हिरोशिमा",
+      "by": "सच्चिदानंद हीरानंद वात्स्यायन अज्ञेय",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
+      "no": 20,
+      "id": "c10_hindi-20",
+      "name": "एक वृक्ष की हत्या",
+      "by": "कुँवर नारायण",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
+      "no": 21,
+      "id": "c10_hindi-21",
+      "name": "हमारी नींद",
+      "by": "वीरेन डंगवाल",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
+      "no": 22,
+      "id": "c10_hindi-22",
+      "name": "अक्षर-ज्ञान",
+      "by": "अनामिका",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
+      "no": 23,
+      "id": "c10_hindi-23",
+      "name": "लौटकर आऊँगा फिर",
+      "by": "जीवनानंद दास",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गोधूलि भाग-2 — काव्य खंड",
+      "no": 24,
+      "id": "c10_hindi-24",
+      "name": "मेरे बिना तुम प्रभु",
+      "by": "रेनर मारिया रिल्के",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "वर्णिका भाग-2 एवं व्याकरण",
+      "no": 25,
+      "id": "c10_hindi-25",
+      "name": "दही वाली मंगम्मा",
+      "by": "श्रीनिवास",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "वर्णिका भाग-2 एवं व्याकरण",
+      "no": 26,
+      "id": "c10_hindi-26",
+      "name": "ढहते विश्वास",
+      "by": "सातकोड़ी होता",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "वर्णिका भाग-2 एवं व्याकरण",
+      "no": 27,
+      "id": "c10_hindi-27",
+      "name": "माँ",
+      "by": "ईश्वर पेटलीकर",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "वर्णिका भाग-2 एवं व्याकरण",
+      "no": 28,
+      "id": "c10_hindi-28",
+      "name": "नगर",
+      "by": "सुजाता",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "वर्णिका भाग-2 एवं व्याकरण",
+      "no": 29,
+      "id": "c10_hindi-29",
+      "name": "धरती कब तक घूमेगी",
+      "by": "साँवर दइया",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "वर्णिका भाग-2 एवं व्याकरण",
+      "no": 30,
+      "id": "c10_hindi-30",
+      "name": "हिंदी व्याकरण (संज्ञा, संधि, समास, मुहावरे, निबंध)",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 1,
-      "name": "Real Numbers",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-1",
+      "name": "The Pace for Living",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "R. C. Hutchinson",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-2",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 2,
-      "name": "Polynomials",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-2",
+      "name": "Me and the Ecology Bit",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Joan Lexau",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-3",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 3,
-      "name": "Pair of Linear Equations in Two Variables",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-3",
+      "name": "Gillu",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Mahadevi Verma",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-4",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 4,
-      "name": "Quadratic Equations",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-4",
+      "name": "What is Wrong with Indian Films",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Satyajit Ray",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-5",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 5,
-      "name": "Arithmetic Progressions",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-5",
+      "name": "Acceptance Speech",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Aung San Suu Kyi",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-6",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 6,
-      "name": "Triangles",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-6",
+      "name": "Once Upon a Time",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Toni Morrison",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-7",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 7,
-      "name": "Coordinate Geometry",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-7",
+      "name": "The Unity of Indian Culture",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Humayun Kabir",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-8",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 8,
-      "name": "Introduction to Trigonometry",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-8",
+      "name": "Little Girls Wiser Than Men",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Leo Tolstoy",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-9",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 9,
-      "name": "Some Applications of Trigonometry",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-9",
+      "name": "God Made the Country",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "William Cowper",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-10",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 10,
-      "name": "Circles",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-10",
+      "name": "Ode on Solitude",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Alexander Pope",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-11",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 11,
-      "name": "Areas Related to Circles",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-11",
+      "name": "Polythene Bag",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Durga Prasad Panda",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-12",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 12,
-      "name": "Surface Areas and Volumes",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-12",
+      "name": "Thinner Than a Crescent",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Vidyapati",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-13",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 13,
-      "name": "Statistics",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-13",
+      "name": "The Empty Heart",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Periasamy Thooran",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_maths-14",
-      "sub": "maths",
-      "grp": "NCERT / BSEB Class 10 Maths",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
       "no": 14,
-      "name": "Probability",
-      "by": "",
-      "alt": ""
+      "id": "c10_english-14",
+      "name": "Koel",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Puran Singh",
+      "ncert": "bseb"
     },
     {
-      "id": "c10_sst-1",
-      "sub": "sst",
-      "grp": "History",
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
+      "no": 15,
+      "id": "c10_english-15",
+      "name": "The Sleeping Porter",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Laxmi Prasad Devkota",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
+      "no": 16,
+      "id": "c10_english-16",
+      "name": "Martha",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "by": "Walter de la Mare",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Panorama Part-2 — Prose & Poetry",
+      "no": 17,
+      "id": "c10_english-17",
+      "name": "English Grammar & Writing (Class 10)",
+      "grpHi": "पैनोरमा भाग-2 — गद्य एवं काव्य",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
       "no": 1,
-      "name": "Rise of Nationalism in Europe",
-      "by": "",
-      "alt": ""
+      "id": "c10_science-1",
+      "name": "Chemical Reactions and Equations",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+      "ncert": [
+        "jesc101",
+        "jhsc101"
+      ]
     },
     {
-      "id": "c10_sst-2",
-      "sub": "sst",
-      "grp": "History",
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
       "no": 2,
-      "name": "Socialism and Communism",
-      "by": "",
-      "alt": ""
+      "id": "c10_science-2",
+      "name": "Acids, Bases and Salts",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "अम्ल, क्षारक एवं लवण",
+      "ncert": [
+        "jesc102",
+        "jhsc102"
+      ]
     },
     {
-      "id": "c10_sst-3",
-      "sub": "sst",
-      "grp": "History",
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
       "no": 3,
-      "name": "Nationalism in India",
-      "by": "",
-      "alt": ""
+      "id": "c10_science-3",
+      "name": "Metals and Non-metals",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "धातु एवं अधातु",
+      "ncert": [
+        "jesc103",
+        "jhsc103"
+      ]
     },
     {
-      "id": "c10_sst-4",
-      "sub": "sst",
-      "grp": "Geography",
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
       "no": 4,
-      "name": "Resources and Development",
-      "by": "",
-      "alt": ""
+      "id": "c10_science-4",
+      "name": "Carbon and its Compounds",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "कार्बन एवं उसके यौगिक",
+      "ncert": [
+        "jesc104",
+        "jhsc104"
+      ]
     },
     {
-      "id": "c10_sst-5",
-      "sub": "sst",
-      "grp": "Geography",
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
       "no": 5,
-      "name": "Agriculture",
-      "by": "",
-      "alt": ""
+      "id": "c10_science-5",
+      "name": "Periodic Classification of Elements",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "तत्वों का आवर्त वर्गीकरण",
+      "ncert": "ncert"
     },
     {
-      "id": "c10_sst-6",
-      "sub": "sst",
-      "grp": "Geography",
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
       "no": 6,
-      "name": "Minerals and Energy Resources",
-      "by": "",
-      "alt": ""
+      "id": "c10_science-6",
+      "name": "Life Processes",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "जैव प्रक्रम",
+      "ncert": [
+        "jesc105",
+        "jhsc105"
+      ]
     },
     {
-      "id": "c10_sst-7",
-      "sub": "sst",
-      "grp": "Civics & Economics",
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
       "no": 7,
-      "name": "Power Sharing",
-      "by": "",
-      "alt": ""
+      "id": "c10_science-7",
+      "name": "Control and Coordination",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "नियंत्रण एवं समन्वय",
+      "ncert": [
+        "jesc106",
+        "jhsc106"
+      ]
     },
     {
-      "id": "c10_sst-8",
-      "sub": "sst",
-      "grp": "Civics & Economics",
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
       "no": 8,
-      "name": "Federalism",
-      "by": "",
-      "alt": ""
+      "id": "c10_science-8",
+      "name": "How do Organisms Reproduce?",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "जीव जनन कैसे करते हैं?",
+      "ncert": [
+        "jesc107",
+        "jhsc107"
+      ]
     },
     {
-      "id": "c10_sst-9",
-      "sub": "sst",
-      "grp": "Civics & Economics",
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
       "no": 9,
-      "name": "Development",
-      "by": "",
-      "alt": ""
+      "id": "c10_science-9",
+      "name": "Heredity and Evolution",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "आनुवंशिकता एवं जैव विकास",
+      "ncert": [
+        "jesc108",
+        "jhsc108"
+      ]
     },
     {
-      "id": "c10_sst-10",
-      "sub": "sst",
-      "grp": "Civics & Economics",
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
       "no": 10,
-      "name": "Money and Credit",
-      "by": "",
-      "alt": ""
+      "id": "c10_science-10",
+      "name": "Light — Reflection and Refraction",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "प्रकाश — परावर्तन तथा अपवर्तन",
+      "ncert": [
+        "jesc109",
+        "jhsc109"
+      ]
     },
     {
-      "id": "c10_sanskrit-1",
-      "sub": "sanskrit",
-      "grp": "पीयूषम् भाग-2",
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
+      "no": 11,
+      "id": "c10_science-11",
+      "name": "The Human Eye and the Colourful World",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "मानव नेत्र तथा रंगबिरंगा संसार",
+      "ncert": [
+        "jesc110",
+        "jhsc110"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
+      "no": 12,
+      "id": "c10_science-12",
+      "name": "Electricity",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "विद्युत",
+      "ncert": [
+        "jesc111",
+        "jhsc111"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
+      "no": 13,
+      "id": "c10_science-13",
+      "name": "Magnetic Effects of Electric Current",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "विद्युत धारा के चुंबकीय प्रभाव",
+      "ncert": [
+        "jesc112",
+        "jhsc112"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
+      "no": 14,
+      "id": "c10_science-14",
+      "name": "Sources of Energy",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "ऊर्जा के स्रोत",
+      "ncert": "ncert"
+    },
+    {
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
+      "no": 15,
+      "id": "c10_science-15",
+      "name": "Our Environment",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "हमारा पर्यावरण",
+      "ncert": [
+        "jesc113",
+        "jhsc113"
+      ]
+    },
+    {
+      "sub": "science",
+      "grp": "Class 10 Science (Physics, Chemistry & Biology)",
+      "no": 16,
+      "id": "c10_science-16",
+      "name": "Sustainable Management of Natural Resources",
+      "grpHi": "कक्षा 10 विज्ञान",
+      "nameHi": "प्राकृतिक संसाधनों का संपोषित प्रबंधन",
+      "ncert": "ncert"
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
       "no": 1,
-      "name": "मङ्गलम्",
-      "by": "",
-      "alt": ""
+      "id": "c10_maths-1",
+      "name": "Real Numbers",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "वास्तविक संख्याएँ",
+      "ncert": [
+        "jemh101",
+        "jhmh101"
+      ]
     },
     {
-      "id": "c10_sanskrit-2",
-      "sub": "sanskrit",
-      "grp": "पीयूषम् भाग-2",
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
       "no": 2,
-      "name": "पाटलिपुत्रवैभवम्",
-      "by": "",
-      "alt": ""
+      "id": "c10_maths-2",
+      "name": "Polynomials",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "बहुपद",
+      "ncert": [
+        "jemh102",
+        "jhmh102"
+      ]
     },
     {
-      "id": "c10_sanskrit-3",
-      "sub": "sanskrit",
-      "grp": "पीयूषम् भाग-2",
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
       "no": 3,
-      "name": "अलसकथा",
-      "by": "",
-      "alt": ""
+      "id": "c10_maths-3",
+      "name": "Pair of Linear Equations in Two Variables",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "दो चर वाले रैखिक समीकरण युग्म",
+      "ncert": [
+        "jemh103",
+        "jhmh103"
+      ]
     },
     {
-      "id": "c10_sanskrit-4",
-      "sub": "sanskrit",
-      "grp": "पीयूषम् भाग-2",
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
       "no": 4,
-      "name": "संस्कृत व्याकरण",
-      "by": "",
-      "alt": ""
+      "id": "c10_maths-4",
+      "name": "Quadratic Equations",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "द्विघात समीकरण",
+      "ncert": [
+        "jemh104",
+        "jhmh104"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
+      "no": 5,
+      "id": "c10_maths-5",
+      "name": "Arithmetic Progressions",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "समांतर श्रेढ़ियाँ",
+      "ncert": [
+        "jemh105",
+        "jhmh105"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
+      "no": 6,
+      "id": "c10_maths-6",
+      "name": "Triangles",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "त्रिभुज",
+      "ncert": [
+        "jemh106",
+        "jhmh106"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
+      "no": 7,
+      "id": "c10_maths-7",
+      "name": "Coordinate Geometry",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "निर्देशांक ज्यामिति",
+      "ncert": [
+        "jemh107",
+        "jhmh107"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
+      "no": 8,
+      "id": "c10_maths-8",
+      "name": "Introduction to Trigonometry",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "त्रिकोणमिति का परिचय",
+      "ncert": [
+        "jemh108",
+        "jhmh108"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
+      "no": 9,
+      "id": "c10_maths-9",
+      "name": "Some Applications of Trigonometry",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "त्रिकोणमिति के कुछ अनुप्रयोग",
+      "ncert": [
+        "jemh109",
+        "jhmh109"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
+      "no": 10,
+      "id": "c10_maths-10",
+      "name": "Circles",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "वृत्त",
+      "ncert": [
+        "jemh110",
+        "jhmh110"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
+      "no": 11,
+      "id": "c10_maths-11",
+      "name": "Constructions",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "रचनाएँ",
+      "ncert": "ncert"
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
+      "no": 12,
+      "id": "c10_maths-12",
+      "name": "Areas Related to Circles",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "वृत्तों से संबंधित क्षेत्रफल",
+      "ncert": [
+        "jemh111",
+        "jhmh111"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
+      "no": 13,
+      "id": "c10_maths-13",
+      "name": "Surface Areas and Volumes",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "पृष्ठीय क्षेत्रफल और आयतन",
+      "ncert": [
+        "jemh112",
+        "jhmh112"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
+      "no": 14,
+      "id": "c10_maths-14",
+      "name": "Statistics",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "सांख्यिकी",
+      "ncert": [
+        "jemh113",
+        "jhmh113"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 10 Mathematics",
+      "no": 15,
+      "id": "c10_maths-15",
+      "name": "Probability",
+      "grpHi": "कक्षा 10 गणित",
+      "nameHi": "प्रायिकता",
+      "ncert": [
+        "jemh114",
+        "jhmh114"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History (इतिहास — भारत और समकालीन विश्व-II)",
+      "no": 1,
+      "id": "c10_sst-1",
+      "name": "The Rise of Nationalism in Europe",
+      "grpHi": "इतिहास",
+      "nameHi": "यूरोप में राष्ट्रवाद का उदय",
+      "ncert": [
+        "jess301",
+        "jhss301"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History (इतिहास — भारत और समकालीन विश्व-II)",
+      "no": 2,
+      "id": "c10_sst-2",
+      "name": "Socialism and Communism",
+      "grpHi": "इतिहास",
+      "nameHi": "समाजवाद एवं साम्यवाद",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sst",
+      "grp": "History (इतिहास — भारत और समकालीन विश्व-II)",
+      "no": 3,
+      "id": "c10_sst-3",
+      "name": "Nationalist Movement in Indo-China",
+      "grpHi": "इतिहास",
+      "nameHi": "हिंद-चीन में राष्ट्रवादी आंदोलन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sst",
+      "grp": "History (इतिहास — भारत और समकालीन विश्व-II)",
+      "no": 4,
+      "id": "c10_sst-4",
+      "name": "Nationalism in India",
+      "grpHi": "इतिहास",
+      "nameHi": "भारत में राष्ट्रवाद",
+      "ncert": [
+        "jess302",
+        "jhss302"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History (इतिहास — भारत और समकालीन विश्व-II)",
+      "no": 5,
+      "id": "c10_sst-5",
+      "name": "Economy and Livelihood (Industrialisation)",
+      "grpHi": "इतिहास",
+      "nameHi": "अर्थव्यवस्था और आजीविका",
+      "ncert": [
+        "jess304",
+        "jhss304"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History (इतिहास — भारत और समकालीन विश्व-II)",
+      "no": 6,
+      "id": "c10_sst-6",
+      "name": "Urbanisation and Urban Life",
+      "grpHi": "इतिहास",
+      "nameHi": "शहरीकरण एवं शहरी जीवन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sst",
+      "grp": "History (इतिहास — भारत और समकालीन विश्व-II)",
+      "no": 7,
+      "id": "c10_sst-7",
+      "name": "Trade and Globalisation",
+      "grpHi": "इतिहास",
+      "nameHi": "व्यापार और भूमंडलीकरण",
+      "ncert": [
+        "jess303",
+        "jhss303"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "History (इतिहास — भारत और समकालीन विश्व-II)",
+      "no": 8,
+      "id": "c10_sst-8",
+      "name": "Print Culture and Nationalism",
+      "grpHi": "इतिहास",
+      "nameHi": "प्रेस-संस्कृति एवं राष्ट्रवाद",
+      "ncert": [
+        "jess305",
+        "jhss305"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 9,
+      "id": "c10_sst-9",
+      "name": "Resources and Development",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "संसाधन एवं विकास",
+      "ncert": [
+        "jess101",
+        "jhss101"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 10,
+      "id": "c10_sst-10",
+      "name": "Forest and Wildlife Resources",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "वन एवं वन्यजीव संसाधन",
+      "ncert": [
+        "jess102",
+        "jhss102"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 11,
+      "id": "c10_sst-11",
+      "name": "Water Resources",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "जल संसाधन",
+      "ncert": [
+        "jess103",
+        "jhss103"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 12,
+      "id": "c10_sst-12",
+      "name": "Agriculture",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "कृषि",
+      "ncert": [
+        "jess104",
+        "jhss104"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 13,
+      "id": "c10_sst-13",
+      "name": "Minerals and Energy Resources",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "खनिज तथा ऊर्जा संसाधन",
+      "ncert": [
+        "jess105",
+        "jhss105"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 14,
+      "id": "c10_sst-14",
+      "name": "Manufacturing Industries",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "विनिर्माण उद्योग",
+      "ncert": [
+        "jess106",
+        "jhss106"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 15,
+      "id": "c10_sst-15",
+      "name": "Lifelines of National Economy",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ",
+      "ncert": [
+        "jess107",
+        "jhss107"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 16,
+      "id": "c10_sst-16",
+      "name": "Power Sharing & Federalism",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "सत्ता की साझेदारी एवं संघवाद",
+      "ncert": [
+        "jess401",
+        "jhss401"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 17,
+      "id": "c10_sst-17",
+      "name": "Democracy, Gender, Religion & Caste",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "लोकतंत्र में प्रतिस्पर्धा, संघर्ष एवं विविधता",
+      "ncert": [
+        "jess403",
+        "jhss403"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 18,
+      "id": "c10_sst-18",
+      "name": "Political Parties & Outcomes of Democracy",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "राजनीतिक दल एवं लोकतंत्र की उपलब्धियाँ",
+      "ncert": [
+        "jess404",
+        "jhss404"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 19,
+      "id": "c10_sst-19",
+      "name": "Economy & Development (Bihar & India)",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "अर्थव्यवस्था एवं इसके विकास का इतिहास",
+      "ncert": [
+        "jess201",
+        "jhss201"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 20,
+      "id": "c10_sst-20",
+      "name": "Money, Credit & Financial Institutions",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "मुद्रा, बचत एवं साख",
+      "ncert": [
+        "jess203",
+        "jhss203"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 21,
+      "id": "c10_sst-21",
+      "name": "Globalisation & Consumer Awareness",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "वैश्वीकरण एवं उपभोक्ता जागरण",
+      "ncert": [
+        "jess204",
+        "jhss204"
+      ]
+    },
+    {
+      "sub": "sst",
+      "grp": "Geography, Civics, Economics & Disaster Management",
+      "no": 22,
+      "id": "c10_sst-22",
+      "name": "Disaster Management (Natural & Man-made Disasters)",
+      "grpHi": "भूगोल, राजनीति, अर्थशास्त्र एवं आपदा प्रबंधन",
+      "nameHi": "आपदा प्रबंधन (बाढ़, सुखाड़, भूकंप, सुनामी)",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 1,
+      "id": "c10_sanskrit-1",
+      "name": "मंगलम्",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 2,
+      "id": "c10_sanskrit-2",
+      "name": "पाटलिपुत्रवैभवम्",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 3,
+      "id": "c10_sanskrit-3",
+      "name": "अलसकथा",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 4,
+      "id": "c10_sanskrit-4",
+      "name": "संस्कृतसाहित्ये लेखिकाः",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 5,
+      "id": "c10_sanskrit-5",
+      "name": "भारतमहिमा",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 6,
+      "id": "c10_sanskrit-6",
+      "name": "भारतीयसंस्काराः",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 7,
+      "id": "c10_sanskrit-7",
+      "name": "नीतिश्लोकाः",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 8,
+      "id": "c10_sanskrit-8",
+      "name": "कर्मवीरकथा",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 9,
+      "id": "c10_sanskrit-9",
+      "name": "स्वामी दयानन्दः",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 10,
+      "id": "c10_sanskrit-10",
+      "name": "मन्दाकिनीवर्णनम्",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 11,
+      "id": "c10_sanskrit-11",
+      "name": "व्याघ्रपथिककथा",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 12,
+      "id": "c10_sanskrit-12",
+      "name": "कर्णस्य दानवीरता",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 13,
+      "id": "c10_sanskrit-13",
+      "name": "विश्वशान्तिः",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 14,
+      "id": "c10_sanskrit-14",
+      "name": "शास्त्रकाराः",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "sanskrit",
+      "grp": "पीयूषम् भाग-2 (14 पाठ + व्याकरण)",
+      "no": 15,
+      "id": "c10_sanskrit-15",
+      "name": "संस्कृत व्याकरण (संधि, समास, कारक, प्रत्यय, अनुवाद)",
+      "grpHi": "पीयूषम् भाग-2",
+      "ncert": "bseb"
     }
-  ]
+  ],
+  "source": "builtin-master",
+  "rev": 1,
+  "updatedAt": 1797852907702
 }

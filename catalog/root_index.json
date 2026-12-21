@@ -1,52 +1,62 @@
 {
   "version": 2,
-  "app": "Shiksha Vikas V2",
-  "updatedAt": "2026-12-20",
+  "updatedAt": 1797852900636,
   "streams": {
     "c12_science": {
-      "title": "Class 12 Science",
       "catalog": "catalog/c12_science.json",
-      "chapters": 149
+      "chapters": 149,
+      "rev": 1
     },
     "c12_arts": {
-      "title": "Class 12 Arts",
       "catalog": "catalog/c12_arts.json",
-      "chapters": 24
+      "chapters": 149,
+      "rev": 1
     },
     "c12_commerce": {
-      "title": "Class 12 Commerce",
       "catalog": "catalog/c12_commerce.json",
-      "chapters": 20
+      "chapters": 136,
+      "rev": 1
     },
     "c11_science": {
-      "title": "Class 11 Science",
       "catalog": "catalog/c11_science.json",
-      "chapters": 32
+      "chapters": 119,
+      "rev": 1
     },
     "c11_arts": {
-      "title": "Class 11 Arts",
       "catalog": "catalog/c11_arts.json",
-      "chapters": 6
+      "chapters": 118,
+      "rev": 1
     },
     "c11_commerce": {
-      "title": "Class 11 Commerce",
       "catalog": "catalog/c11_commerce.json",
-      "chapters": 6
+      "chapters": 100,
+      "rev": 1
     },
     "c10": {
-      "title": "Class 10",
       "catalog": "catalog/c10.json",
-      "chapters": 52
+      "chapters": 115,
+      "rev": 1
     },
     "c9": {
-      "title": "Class 9",
       "catalog": "catalog/c9.json",
-      "chapters": 21
+      "chapters": 92,
+      "rev": 1
     },
     "c8": {
-      "title": "Class 8",
       "catalog": "catalog/c8.json",
-      "chapters": 19
+      "chapters": 95,
+      "rev": 1
     }
+  },
+  "catalogs": {
+    "c12_science": "catalog/c12_science.json",
+    "c12_arts": "catalog/c12_arts.json",
+    "c12_commerce": "catalog/c12_commerce.json",
+    "c11_science": "catalog/c11_science.json",
+    "c11_arts": "catalog/c11_arts.json",
+    "c11_commerce": "catalog/c11_commerce.json",
+    "c10": "catalog/c10.json",
+    "c9": "catalog/c9.json",
+    "c8": "catalog/c8.json"
   }
 }

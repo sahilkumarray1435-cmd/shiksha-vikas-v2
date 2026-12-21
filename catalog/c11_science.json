@@ -1,339 +1,1399 @@
 {
-  "version": 1,
   "stream": "c11_science",
-  "title": "Class 11th Science",
   "subjects": [
-    {
-      "id": "hindi",
-      "icon": "🇮🇳",
-      "name": "हिंदी",
-      "name_hi": "हिंदी",
-      "name_en": "Hindi"
-    },
-    {
-      "id": "english",
-      "icon": "🇬🇧",
-      "name": "English",
-      "name_hi": "English",
-      "name_en": "English"
-    },
-    {
-      "id": "biology",
-      "icon": "🧬",
-      "name": "Biology",
-      "name_hi": "जीव विज्ञान (Bio)",
-      "name_en": "Biology"
-    },
-    {
-      "id": "chemistry",
-      "icon": "⚗️",
-      "name": "Chemistry",
-      "name_hi": "रसायन (Chem)",
-      "name_en": "Chemistry"
-    },
-    {
-      "id": "physics",
-      "icon": "⚛️",
-      "name": "Physics",
-      "name_hi": "भौतिकी (Phy)",
-      "name_en": "Physics"
-    },
-    {
-      "id": "maths",
-      "icon": "📐",
-      "name": "Maths",
-      "name_hi": "गणित (Maths)",
-      "name_en": "Maths"
-    }
+    [
+      "hindi",
+      "🇮🇳",
+      "हिंदी"
+    ],
+    [
+      "english",
+      "🇬🇧",
+      "English"
+    ],
+    [
+      "biology",
+      "🧬",
+      "Biology"
+    ],
+    [
+      "chemistry",
+      "⚗️",
+      "Chemistry"
+    ],
+    [
+      "physics",
+      "⚛️",
+      "Physics"
+    ],
+    [
+      "maths",
+      "📐",
+      "Maths"
+    ]
   ],
   "chapters": [
     {
-      "id": "c11_science_hindi-1",
       "sub": "hindi",
-      "grp": "दिगंत भाग-1",
+      "grp": "गद्य खंड — Digant Part-1",
       "no": 1,
+      "id": "c11_hindi-1",
       "name": "पूस की रात",
-      "by": "",
-      "alt": ""
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "प्रेमचंद • कहानी",
+      "alt": "Poos Ki Raat",
+      "ncert": "bseb"
     },
     {
-      "id": "c11_science_hindi-2",
       "sub": "hindi",
-      "grp": "दिगंत भाग-1",
+      "grp": "गद्य खंड — Digant Part-1",
       "no": 2,
+      "id": "c11_hindi-2",
       "name": "कविता की परख",
-      "by": "",
-      "alt": ""
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "रामचंद्र शुक्ल • निबंध",
+      "alt": "Kavita Ki Parakh",
+      "ncert": "bseb"
     },
     {
-      "id": "c11_science_hindi-3",
       "sub": "hindi",
-      "grp": "दिगंत भाग-1",
+      "grp": "गद्य खंड — Digant Part-1",
       "no": 3,
-      "name": "हिंदी व्याकरण",
-      "by": "",
-      "alt": ""
+      "id": "c11_hindi-3",
+      "name": "आँखों देखा गदर",
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "विष्णुभट्ट गोडसे वरसईकर",
+      "alt": "Aankhon Dekha Gadar",
+      "ncert": "bseb"
     },
     {
-      "id": "c11_science_english-1",
+      "sub": "hindi",
+      "grp": "गद्य खंड — Digant Part-1",
+      "no": 4,
+      "id": "c11_hindi-4",
+      "name": "बेजोड़ गायिका: लता मंगेशकर",
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "कुमार गंधर्व",
+      "alt": "Lata Mangeshkar",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गद्य खंड — Digant Part-1",
+      "no": 5,
+      "id": "c11_hindi-5",
+      "name": "चलचित्र",
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "सत्यजित राय",
+      "alt": "Chalchitra",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गद्य खंड — Digant Part-1",
+      "no": 6,
+      "id": "c11_hindi-6",
+      "name": "मेरी वियतनाम यात्रा",
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "भोला पासवान शास्त्री",
+      "alt": "Meri Vietnam Yatra",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गद्य खंड — Digant Part-1",
+      "no": 7,
+      "id": "c11_hindi-7",
+      "name": "सिक्का बदल गया",
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "कृष्णा सोबती • कहानी",
+      "alt": "Sikka Badal Gaya",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गद्य खंड — Digant Part-1",
+      "no": 8,
+      "id": "c11_hindi-8",
+      "name": "उत्तरी स्वप्न परी: हरी क्रांति",
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "फणीश्वरनाथ रेणु",
+      "alt": "Hari Kranti",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गद्य खंड — Digant Part-1",
+      "no": 9,
+      "id": "c11_hindi-9",
+      "name": "एक दीक्षांत भाषण",
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "हरिशंकर परसाई • व्यंग्य",
+      "alt": "Ek Dikshant Bhashan",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गद्य खंड — Digant Part-1",
+      "no": 10,
+      "id": "c11_hindi-10",
+      "name": "सूर्य",
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "ओदोलेन स्मेकल",
+      "alt": "Surya",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गद्य खंड — Digant Part-1",
+      "no": 11,
+      "id": "c11_hindi-11",
+      "name": "भोगे हुए दिन",
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "मेहरुन्निसा परवेज़",
+      "alt": "Bhoge Hue Din",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "गद्य खंड — Digant Part-1",
+      "no": 12,
+      "id": "c11_hindi-12",
+      "name": "गाँव के बच्चों की शिक्षा",
+      "grpHi": "गद्य खंड — दिगंत भाग-1",
+      "by": "कृष्ण कुमार",
+      "alt": "Gaon Ke Bachchon Ki Shiksha",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 13,
+      "id": "c11_hindi-13",
+      "name": "पद (विद्यापति)",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "विद्यापति",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 14,
+      "id": "c11_hindi-14",
+      "name": "पद (कबीर)",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "कबीरदास",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 15,
+      "id": "c11_hindi-15",
+      "name": "पद (मीराबाई)",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "मीराबाई",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 16,
+      "id": "c11_hindi-16",
+      "name": "सवैये",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "रसखान",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 17,
+      "id": "c11_hindi-17",
+      "name": "कवित्त",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "घनानंद",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 18,
+      "id": "c11_hindi-18",
+      "name": "भारत-दुर्दशा",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "भारतेंदु हरिश्चंद्र",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 19,
+      "id": "c11_hindi-19",
+      "name": "झंकार",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "मैथिलीशरण गुप्त",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 20,
+      "id": "c11_hindi-20",
+      "name": "तोड़ती पत्थर",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "सूर्यकांत त्रिपाठी 'निराला'",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 21,
+      "id": "c11_hindi-21",
+      "name": "बहुत दिनों के बाद",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "नागार्जुन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 22,
+      "id": "c11_hindi-22",
+      "name": "गालिब",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "त्रिलोचन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 23,
+      "id": "c11_hindi-23",
+      "name": "जगरनाथ",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "केदारनाथ सिंह",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "काव्य खंड — Digant Part-1",
+      "no": 24,
+      "id": "c11_hindi-24",
+      "name": "पृथ्वी",
+      "grpHi": "काव्य खंड — दिगंत भाग-1",
+      "by": "नरेश सक्सेना",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Class 11",
+      "no": 25,
+      "id": "c11_hindi-25",
+      "name": "वर्ण-विचार एवं शब्द-विचार",
+      "grpHi": "व्याकरण एवं रचना",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Class 11",
+      "no": 26,
+      "id": "c11_hindi-26",
+      "name": "संज्ञा, सर्वनाम, विशेषण, क्रिया",
+      "grpHi": "व्याकरण एवं रचना",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Class 11",
+      "no": 27,
+      "id": "c11_hindi-27",
+      "name": "संधि एवं समास",
+      "grpHi": "व्याकरण एवं रचना",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Class 11",
+      "no": 28,
+      "id": "c11_hindi-28",
+      "name": "उपसर्ग एवं प्रत्यय",
+      "grpHi": "व्याकरण एवं रचना",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Class 11",
+      "no": 29,
+      "id": "c11_hindi-29",
+      "name": "पर्यायवाची, विलोम एवं मुहावरे",
+      "grpHi": "व्याकरण एवं रचना",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "hindi",
+      "grp": "व्याकरण एवं रचना — Class 11",
+      "no": 30,
+      "id": "c11_hindi-30",
+      "name": "निबंध, पत्र-लेखन एवं संक्षेपण",
+      "grpHi": "व्याकरण एवं रचना",
+      "ncert": "bseb"
+    },
+    {
       "sub": "english",
-      "grp": "Rainbow Part-1",
+      "grp": "Prose — Rainbow Part-1",
       "no": 1,
+      "id": "c11_english-1",
       "name": "Animals in Prison",
-      "by": "",
-      "alt": ""
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "Jawaharlal Nehru",
+      "ncert": "bseb"
     },
     {
-      "id": "c11_science_english-2",
       "sub": "english",
-      "grp": "Rainbow Part-1",
+      "grp": "Prose — Rainbow Part-1",
       "no": 2,
+      "id": "c11_english-2",
       "name": "Nalanda: Ancient Seat of Learning",
-      "by": "",
-      "alt": ""
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "Dr. Rajendra Prasad",
+      "ncert": "bseb"
     },
     {
-      "id": "c11_science_english-3",
       "sub": "english",
-      "grp": "Rainbow Part-1",
+      "grp": "Prose — Rainbow Part-1",
       "no": 3,
-      "name": "Grammar",
-      "by": "",
-      "alt": ""
+      "id": "c11_english-3",
+      "name": "A Snake in the Grass",
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "R. K. Narayan",
+      "ncert": "bseb"
     },
     {
-      "id": "c11_science_biology-1",
-      "sub": "biology",
-      "grp": "NCERT Class 11 Biology",
-      "no": 1,
-      "name": "The Living World",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c11_science_biology-2",
-      "sub": "biology",
-      "grp": "NCERT Class 11 Biology",
-      "no": 2,
-      "name": "Biological Classification",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c11_science_biology-3",
-      "sub": "biology",
-      "grp": "NCERT Class 11 Biology",
-      "no": 3,
-      "name": "Plant Kingdom",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c11_science_biology-4",
-      "sub": "biology",
-      "grp": "NCERT Class 11 Biology",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-1",
       "no": 4,
-      "name": "Animal Kingdom",
-      "by": "",
-      "alt": ""
+      "id": "c11_english-4",
+      "name": "The Rule of the Road",
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "A. G. Gardiner",
+      "ncert": "bseb"
     },
     {
-      "id": "c11_science_biology-5",
-      "sub": "biology",
-      "grp": "NCERT Class 11 Biology",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-1",
       "no": 5,
-      "name": "Cell: The Unit of Life",
-      "by": "",
-      "alt": ""
+      "id": "c11_english-5",
+      "name": "The Scientific Point of View",
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "J. B. S. Haldane",
+      "ncert": "bseb"
     },
     {
-      "id": "c11_science_biology-6",
-      "sub": "biology",
-      "grp": "NCERT Class 11 Biology",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-1",
       "no": 6,
-      "name": "Biomolecules",
-      "by": "",
-      "alt": ""
+      "id": "c11_english-6",
+      "name": "I Pass the Delhi Test",
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "Sunil Gavaskar",
+      "ncert": "bseb"
     },
     {
-      "id": "c11_science_chemistry-1",
-      "sub": "chemistry",
-      "grp": "NCERT Class 11 Chemistry",
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-1",
+      "no": 7,
+      "id": "c11_english-7",
+      "name": "The Leader of Men",
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "Siddharth Chowdhury",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-1",
+      "no": 8,
+      "id": "c11_english-8",
+      "name": "Mother India",
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "Subhash Chandra Bose",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-1",
+      "no": 9,
+      "id": "c11_english-9",
+      "name": "National Unity, Nation and Nationality",
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "Jayaprakash Narayan",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-1",
+      "no": 10,
+      "id": "c11_english-10",
+      "name": "Dolly at the Dentist",
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "George Bernard Shaw",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-1",
+      "no": 11,
+      "id": "c11_english-11",
+      "name": "The Three Vows",
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "Mulkh Raj Anand",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Prose — Rainbow Part-1",
+      "no": 12,
+      "id": "c11_english-12",
+      "name": "Exceptional Role of Newspapers in Development",
+      "grpHi": "गद्य — रेनबो भाग-1",
+      "by": "K. R. Narayanan",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Poetry — Rainbow Part-1",
+      "no": 13,
+      "id": "c11_english-13",
+      "name": "Where the Mind is Without Fear",
+      "grpHi": "काव्य — रेनबो भाग-1",
+      "by": "Rabindranath Tagore",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Poetry — Rainbow Part-1",
+      "no": 14,
+      "id": "c11_english-14",
+      "name": "The Marriage of True Minds",
+      "grpHi": "काव्य — रेनबो भाग-1",
+      "by": "William Shakespeare",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Poetry — Rainbow Part-1",
+      "no": 15,
+      "id": "c11_english-15",
+      "name": "The Chimney Sweeper",
+      "grpHi": "काव्य — रेनबो भाग-1",
+      "by": "William Blake",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Poetry — Rainbow Part-1",
+      "no": 16,
+      "id": "c11_english-16",
+      "name": "Stopping by Woods on a Snowy Evening",
+      "grpHi": "काव्य — रेनबो भाग-1",
+      "by": "Robert Frost",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Poetry — Rainbow Part-1",
+      "no": 17,
+      "id": "c11_english-17",
+      "name": "The Lamentation of the Old Pensioner",
+      "grpHi": "काव्य — रेनबो भाग-1",
+      "by": "W. B. Yeats",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Poetry — Rainbow Part-1",
+      "no": 18,
+      "id": "c11_english-18",
+      "name": "Three Years She Grew",
+      "grpHi": "काव्य — रेनबो भाग-1",
+      "by": "William Wordsworth",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Poetry — Rainbow Part-1",
+      "no": 19,
+      "id": "c11_english-19",
+      "name": "Village Song",
+      "grpHi": "काव्य — रेनबो भाग-1",
+      "by": "Sarojini Naidu",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Poetry — Rainbow Part-1",
+      "no": 20,
+      "id": "c11_english-20",
+      "name": "Follower",
+      "grpHi": "काव्य — रेनबो भाग-1",
+      "by": "Seamus Heaney",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Poetry — Rainbow Part-1",
+      "no": 21,
+      "id": "c11_english-21",
+      "name": "Voice of the Unwanted Girl",
+      "grpHi": "काव्य — रेनबो भाग-1",
+      "by": "Sujata Bhatt",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Poetry — Rainbow Part-1",
+      "no": 22,
+      "id": "c11_english-22",
+      "name": "South Delhi Murder",
+      "grpHi": "काव्य — रेनबो भाग-1",
+      "by": "Tabish Khair",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Grammar & Composition — Class 11",
+      "no": 23,
+      "id": "c11_english-23",
+      "name": "Parts of Speech & Determiners",
+      "grpHi": "व्याकरण एवं लेखन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Grammar & Composition — Class 11",
+      "no": 24,
+      "id": "c11_english-24",
+      "name": "Tense & Time",
+      "grpHi": "व्याकरण एवं लेखन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Grammar & Composition — Class 11",
+      "no": 25,
+      "id": "c11_english-25",
+      "name": "Voice & Narration",
+      "grpHi": "व्याकरण एवं लेखन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Grammar & Composition — Class 11",
+      "no": 26,
+      "id": "c11_english-26",
+      "name": "Prepositions & Modals",
+      "grpHi": "व्याकरण एवं लेखन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "english",
+      "grp": "Grammar & Composition — Class 11",
+      "no": 27,
+      "id": "c11_english-27",
+      "name": "Comprehension, Letter & Essay",
+      "grpHi": "व्याकरण एवं लेखन",
+      "ncert": "bseb"
+    },
+    {
+      "sub": "physics",
+      "grp": "Part 1: Mechanics & Gravitation",
       "no": 1,
-      "name": "Some Basic Concepts of Chemistry",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c11_science_chemistry-2",
-      "sub": "chemistry",
-      "grp": "NCERT Class 11 Chemistry",
-      "no": 2,
-      "name": "Structure of Atom",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c11_science_chemistry-3",
-      "sub": "chemistry",
-      "grp": "NCERT Class 11 Chemistry",
-      "no": 3,
-      "name": "Classification of Elements",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c11_science_chemistry-4",
-      "sub": "chemistry",
-      "grp": "NCERT Class 11 Chemistry",
-      "no": 4,
-      "name": "Chemical Bonding",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c11_science_chemistry-5",
-      "sub": "chemistry",
-      "grp": "NCERT Class 11 Chemistry",
-      "no": 5,
-      "name": "Thermodynamics",
-      "by": "",
-      "alt": ""
-    },
-    {
-      "id": "c11_science_chemistry-6",
-      "sub": "chemistry",
-      "grp": "NCERT Class 11 Chemistry",
-      "no": 6,
-      "name": "Equilibrium",
-      "by": "",
-      "alt": ""
-    },
-    {
       "id": "c11_science_physics-1",
-      "sub": "physics",
-      "grp": "NCERT Class 11 Physics",
-      "no": 1,
-      "name": "Units and Measurements",
-      "by": "",
-      "alt": ""
+      "name": "Physical World",
+      "grpHi": "भाग 1: यांत्रिकी एवं गुरुत्वाकर्षण",
+      "nameHi": "भौतिक जगत",
+      "ncert": "ncert"
     },
     {
+      "sub": "physics",
+      "grp": "Part 1: Mechanics & Gravitation",
+      "no": 2,
       "id": "c11_science_physics-2",
-      "sub": "physics",
-      "grp": "NCERT Class 11 Physics",
-      "no": 2,
-      "name": "Motion in a Straight Line",
-      "by": "",
-      "alt": ""
+      "name": "Units and Measurements",
+      "grpHi": "भाग 1: यांत्रिकी एवं गुरुत्वाकर्षण",
+      "nameHi": "मात्रक और मापन",
+      "ncert": [
+        "keph101",
+        "khph101"
+      ]
     },
     {
+      "sub": "physics",
+      "grp": "Part 1: Mechanics & Gravitation",
+      "no": 3,
       "id": "c11_science_physics-3",
-      "sub": "physics",
-      "grp": "NCERT Class 11 Physics",
-      "no": 3,
-      "name": "Motion in a Plane",
-      "by": "",
-      "alt": ""
+      "name": "Motion in a Straight Line",
+      "grpHi": "भाग 1: यांत्रिकी एवं गुरुत्वाकर्षण",
+      "nameHi": "सरल रेखा में गति",
+      "ncert": [
+        "keph102",
+        "khph102"
+      ]
     },
     {
+      "sub": "physics",
+      "grp": "Part 1: Mechanics & Gravitation",
+      "no": 4,
       "id": "c11_science_physics-4",
-      "sub": "physics",
-      "grp": "NCERT Class 11 Physics",
-      "no": 4,
-      "name": "Laws of Motion",
-      "by": "",
-      "alt": ""
+      "name": "Motion in a Plane",
+      "grpHi": "भाग 1: यांत्रिकी एवं गुरुत्वाकर्षण",
+      "nameHi": "समतल में गति",
+      "ncert": [
+        "keph103",
+        "khph103"
+      ]
     },
     {
+      "sub": "physics",
+      "grp": "Part 1: Mechanics & Gravitation",
+      "no": 5,
       "id": "c11_science_physics-5",
-      "sub": "physics",
-      "grp": "NCERT Class 11 Physics",
-      "no": 5,
-      "name": "Work, Energy and Power",
-      "by": "",
-      "alt": ""
+      "name": "Laws of Motion",
+      "grpHi": "भाग 1: यांत्रिकी एवं गुरुत्वाकर्षण",
+      "nameHi": "गति के नियम",
+      "ncert": [
+        "keph104",
+        "khph104"
+      ]
     },
     {
+      "sub": "physics",
+      "grp": "Part 1: Mechanics & Gravitation",
+      "no": 6,
       "id": "c11_science_physics-6",
-      "sub": "physics",
-      "grp": "NCERT Class 11 Physics",
-      "no": 6,
-      "name": "Gravitation",
-      "by": "",
-      "alt": ""
+      "name": "Work, Energy and Power",
+      "grpHi": "भाग 1: यांत्रिकी एवं गुरुत्वाकर्षण",
+      "nameHi": "कार्य, ऊर्जा और शक्ति",
+      "ncert": [
+        "keph105",
+        "khph105"
+      ]
     },
     {
+      "sub": "physics",
+      "grp": "Part 1: Mechanics & Gravitation",
+      "no": 7,
       "id": "c11_science_physics-7",
+      "name": "System of Particles and Rotational Motion",
+      "grpHi": "भाग 1: यांत्रिकी एवं गुरुत्वाकर्षण",
+      "nameHi": "कणों के निकाय तथा घूर्णी गति",
+      "ncert": [
+        "keph106",
+        "khph106"
+      ]
+    },
+    {
       "sub": "physics",
-      "grp": "NCERT Class 11 Physics",
-      "no": 7,
+      "grp": "Part 1: Mechanics & Gravitation",
+      "no": 8,
+      "id": "c11_science_physics-8",
+      "name": "Gravitation",
+      "grpHi": "भाग 1: यांत्रिकी एवं गुरुत्वाकर्षण",
+      "nameHi": "गुरुत्वाकर्षण",
+      "ncert": [
+        "keph107",
+        "khph107"
+      ]
+    },
+    {
+      "sub": "physics",
+      "grp": "Part 2: Properties of Matter, Thermodynamics & Waves",
+      "no": 9,
+      "id": "c11_science_physics-9",
+      "name": "Mechanical Properties of Solids",
+      "grpHi": "भाग 2: द्रव्य के गुण, ऊष्मागतिकी एवं तरंगें",
+      "nameHi": "ठोसों के यांत्रिक गुण",
+      "ncert": [
+        "keph201",
+        "khph201"
+      ]
+    },
+    {
+      "sub": "physics",
+      "grp": "Part 2: Properties of Matter, Thermodynamics & Waves",
+      "no": 10,
+      "id": "c11_science_physics-10",
+      "name": "Mechanical Properties of Fluids",
+      "grpHi": "भाग 2: द्रव्य के गुण, ऊष्मागतिकी एवं तरंगें",
+      "nameHi": "तरलों के यांत्रिकी गुण",
+      "ncert": [
+        "keph202",
+        "khph202"
+      ]
+    },
+    {
+      "sub": "physics",
+      "grp": "Part 2: Properties of Matter, Thermodynamics & Waves",
+      "no": 11,
+      "id": "c11_science_physics-11",
+      "name": "Thermal Properties of Matter",
+      "grpHi": "भाग 2: द्रव्य के गुण, ऊष्मागतिकी एवं तरंगें",
+      "nameHi": "द्रव्य के तापीय गुण",
+      "ncert": [
+        "keph203",
+        "khph203"
+      ]
+    },
+    {
+      "sub": "physics",
+      "grp": "Part 2: Properties of Matter, Thermodynamics & Waves",
+      "no": 12,
+      "id": "c11_science_physics-12",
       "name": "Thermodynamics",
-      "by": "",
-      "alt": ""
+      "grpHi": "भाग 2: द्रव्य के गुण, ऊष्मागतिकी एवं तरंगें",
+      "nameHi": "ऊष्मागतिकी",
+      "ncert": [
+        "keph204",
+        "khph204"
+      ]
     },
     {
-      "id": "c11_science_maths-1",
-      "sub": "maths",
-      "grp": "NCERT Class 11 Maths",
+      "sub": "physics",
+      "grp": "Part 2: Properties of Matter, Thermodynamics & Waves",
+      "no": 13,
+      "id": "c11_science_physics-13",
+      "name": "Kinetic Theory",
+      "grpHi": "भाग 2: द्रव्य के गुण, ऊष्मागतिकी एवं तरंगें",
+      "nameHi": "अणुगति सिद्धांत",
+      "ncert": [
+        "keph205",
+        "khph205"
+      ]
+    },
+    {
+      "sub": "physics",
+      "grp": "Part 2: Properties of Matter, Thermodynamics & Waves",
+      "no": 14,
+      "id": "c11_science_physics-14",
+      "name": "Oscillations",
+      "grpHi": "भाग 2: द्रव्य के गुण, ऊष्मागतिकी एवं तरंगें",
+      "nameHi": "दोलन",
+      "ncert": [
+        "keph206",
+        "khph206"
+      ]
+    },
+    {
+      "sub": "physics",
+      "grp": "Part 2: Properties of Matter, Thermodynamics & Waves",
+      "no": 15,
+      "id": "c11_science_physics-15",
+      "name": "Waves",
+      "grpHi": "भाग 2: द्रव्य के गुण, ऊष्मागतिकी एवं तरंगें",
+      "nameHi": "तरंगें",
+      "ncert": [
+        "keph207",
+        "khph207"
+      ]
+    },
+    {
+      "sub": "chemistry",
+      "grp": "Part 1: Physical & General Chemistry",
       "no": 1,
-      "name": "Sets",
-      "by": "",
-      "alt": ""
+      "id": "c11_science_chemistry-1",
+      "name": "Some Basic Concepts of Chemistry",
+      "grpHi": "भाग 1: भौतिक एवं सामान्य रसायन",
+      "nameHi": "रसायन विज्ञान की कुछ मूल अवधारणाएँ",
+      "ncert": [
+        "kech101",
+        "khch101"
+      ]
     },
     {
-      "id": "c11_science_maths-2",
-      "sub": "maths",
-      "grp": "NCERT Class 11 Maths",
+      "sub": "chemistry",
+      "grp": "Part 1: Physical & General Chemistry",
       "no": 2,
-      "name": "Relations and Functions",
-      "by": "",
-      "alt": ""
+      "id": "c11_science_chemistry-2",
+      "name": "Structure of Atom",
+      "grpHi": "भाग 1: भौतिक एवं सामान्य रसायन",
+      "nameHi": "परमाणु की संरचना",
+      "ncert": [
+        "kech102",
+        "khch102"
+      ]
     },
     {
-      "id": "c11_science_maths-3",
-      "sub": "maths",
-      "grp": "NCERT Class 11 Maths",
+      "sub": "chemistry",
+      "grp": "Part 1: Physical & General Chemistry",
       "no": 3,
-      "name": "Trigonometric Functions",
-      "by": "",
-      "alt": ""
+      "id": "c11_science_chemistry-3",
+      "name": "Classification of Elements and Periodicity",
+      "grpHi": "भाग 1: भौतिक एवं सामान्य रसायन",
+      "nameHi": "तत्वों का वर्गीकरण एवं गुणधर्मों में आवर्तिता",
+      "ncert": [
+        "kech103",
+        "khch103"
+      ]
     },
     {
-      "id": "c11_science_maths-4",
-      "sub": "maths",
-      "grp": "NCERT Class 11 Maths",
+      "sub": "chemistry",
+      "grp": "Part 1: Physical & General Chemistry",
       "no": 4,
-      "name": "Complex Numbers",
-      "by": "",
-      "alt": ""
+      "id": "c11_science_chemistry-4",
+      "name": "Chemical Bonding and Molecular Structure",
+      "grpHi": "भाग 1: भौतिक एवं सामान्य रसायन",
+      "nameHi": "रासायनिक आबंधन तथा आण्विक संरचना",
+      "ncert": [
+        "kech104",
+        "khch104"
+      ]
     },
     {
-      "id": "c11_science_maths-5",
-      "sub": "maths",
-      "grp": "NCERT Class 11 Maths",
+      "sub": "chemistry",
+      "grp": "Part 1: Physical & General Chemistry",
       "no": 5,
-      "name": "Permutations and Combinations",
-      "by": "",
-      "alt": ""
+      "id": "c11_science_chemistry-5",
+      "name": "States of Matter",
+      "grpHi": "भाग 1: भौतिक एवं सामान्य रसायन",
+      "nameHi": "द्रव्य की अवस्थाएँ",
+      "ncert": "ncert"
     },
     {
-      "id": "c11_science_maths-6",
-      "sub": "maths",
-      "grp": "NCERT Class 11 Maths",
+      "sub": "chemistry",
+      "grp": "Part 1: Physical & General Chemistry",
       "no": 6,
-      "name": "Straight Lines",
-      "by": "",
-      "alt": ""
+      "id": "c11_science_chemistry-6",
+      "name": "Thermodynamics",
+      "grpHi": "भाग 1: भौतिक एवं सामान्य रसायन",
+      "nameHi": "ऊष्मागतिकी",
+      "ncert": [
+        "kech105",
+        "khch105"
+      ]
     },
     {
-      "id": "c11_science_maths-7",
-      "sub": "maths",
-      "grp": "NCERT Class 11 Maths",
+      "sub": "chemistry",
+      "grp": "Part 1: Physical & General Chemistry",
       "no": 7,
+      "id": "c11_science_chemistry-7",
+      "name": "Equilibrium",
+      "grpHi": "भाग 1: भौतिक एवं सामान्य रसायन",
+      "nameHi": "साम्यावस्था",
+      "ncert": [
+        "kech106",
+        "khch106"
+      ]
+    },
+    {
+      "sub": "chemistry",
+      "grp": "Part 2: Inorganic & Organic Chemistry",
+      "no": 8,
+      "id": "c11_science_chemistry-8",
+      "name": "Redox Reactions",
+      "grpHi": "भाग 2: अकार्बनिक एवं कार्बनिक रसायन",
+      "nameHi": "अपचयोपचय अभिक्रियाएँ",
+      "ncert": [
+        "kech201",
+        "khch201"
+      ]
+    },
+    {
+      "sub": "chemistry",
+      "grp": "Part 2: Inorganic & Organic Chemistry",
+      "no": 9,
+      "id": "c11_science_chemistry-9",
+      "name": "Hydrogen",
+      "grpHi": "भाग 2: अकार्बनिक एवं कार्बनिक रसायन",
+      "nameHi": "हाइड्रोजन",
+      "ncert": "ncert"
+    },
+    {
+      "sub": "chemistry",
+      "grp": "Part 2: Inorganic & Organic Chemistry",
+      "no": 10,
+      "id": "c11_science_chemistry-10",
+      "name": "The s-Block Elements",
+      "grpHi": "भाग 2: अकार्बनिक एवं कार्बनिक रसायन",
+      "nameHi": "s-ब्लॉक के तत्व",
+      "ncert": "ncert"
+    },
+    {
+      "sub": "chemistry",
+      "grp": "Part 2: Inorganic & Organic Chemistry",
+      "no": 11,
+      "id": "c11_science_chemistry-11",
+      "name": "The p-Block Elements",
+      "grpHi": "भाग 2: अकार्बनिक एवं कार्बनिक रसायन",
+      "nameHi": "p-ब्लॉक के तत्व",
+      "ncert": "ncert"
+    },
+    {
+      "sub": "chemistry",
+      "grp": "Part 2: Inorganic & Organic Chemistry",
+      "no": 12,
+      "id": "c11_science_chemistry-12",
+      "name": "Organic Chemistry: Some Basic Principles and Techniques",
+      "grpHi": "भाग 2: अकार्बनिक एवं कार्बनिक रसायन",
+      "nameHi": "कार्बनिक रसायन: कुछ आधारभूत सिद्धांत तथा तकनीकें",
+      "ncert": [
+        "kech202",
+        "khch202"
+      ]
+    },
+    {
+      "sub": "chemistry",
+      "grp": "Part 2: Inorganic & Organic Chemistry",
+      "no": 13,
+      "id": "c11_science_chemistry-13",
+      "name": "Hydrocarbons",
+      "grpHi": "भाग 2: अकार्बनिक एवं कार्बनिक रसायन",
+      "nameHi": "हाइड्रोकार्बन",
+      "ncert": [
+        "kech203",
+        "khch203"
+      ]
+    },
+    {
+      "sub": "chemistry",
+      "grp": "Part 2: Inorganic & Organic Chemistry",
+      "no": 14,
+      "id": "c11_science_chemistry-14",
+      "name": "Environmental Chemistry",
+      "grpHi": "भाग 2: अकार्बनिक एवं कार्बनिक रसायन",
+      "nameHi": "पर्यावरणीय रसायन",
+      "ncert": "ncert"
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 1–2: Diversity & Structural Organisation",
+      "no": 1,
+      "id": "c11_science_biology-1",
+      "name": "The Living World",
+      "grpHi": "इकाई 1–2: जीव जगत की विविधता एवं संरचनात्मक संगठन",
+      "nameHi": "जीव जगत",
+      "ncert": [
+        "kebo101",
+        "khbo101"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 1–2: Diversity & Structural Organisation",
+      "no": 2,
+      "id": "c11_science_biology-2",
+      "name": "Biological Classification",
+      "grpHi": "इकाई 1–2: जीव जगत की विविधता एवं संरचनात्मक संगठन",
+      "nameHi": "जीव जगत का वर्गीकरण",
+      "ncert": [
+        "kebo102",
+        "khbo102"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 1–2: Diversity & Structural Organisation",
+      "no": 3,
+      "id": "c11_science_biology-3",
+      "name": "Plant Kingdom",
+      "grpHi": "इकाई 1–2: जीव जगत की विविधता एवं संरचनात्मक संगठन",
+      "nameHi": "वनस्पति जगत",
+      "ncert": [
+        "kebo103",
+        "khbo103"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 1–2: Diversity & Structural Organisation",
+      "no": 4,
+      "id": "c11_science_biology-4",
+      "name": "Animal Kingdom",
+      "grpHi": "इकाई 1–2: जीव जगत की विविधता एवं संरचनात्मक संगठन",
+      "nameHi": "प्राणि जगत",
+      "ncert": [
+        "kebo104",
+        "khbo104"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 1–2: Diversity & Structural Organisation",
+      "no": 5,
+      "id": "c11_science_biology-5",
+      "name": "Morphology of Flowering Plants",
+      "grpHi": "इकाई 1–2: जीव जगत की विविधता एवं संरचनात्मक संगठन",
+      "nameHi": "पुष्पी पादपों की आकारिकी",
+      "ncert": [
+        "kebo105",
+        "khbo105"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 1–2: Diversity & Structural Organisation",
+      "no": 6,
+      "id": "c11_science_biology-6",
+      "name": "Anatomy of Flowering Plants",
+      "grpHi": "इकाई 1–2: जीव जगत की विविधता एवं संरचनात्मक संगठन",
+      "nameHi": "पुष्पी पादपों का शारीर",
+      "ncert": [
+        "kebo106",
+        "khbo106"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 1–2: Diversity & Structural Organisation",
+      "no": 7,
+      "id": "c11_science_biology-7",
+      "name": "Structural Organisation in Animals",
+      "grpHi": "इकाई 1–2: जीव जगत की विविधता एवं संरचनात्मक संगठन",
+      "nameHi": "प्राणियों में संरचनात्मक संगठन",
+      "ncert": [
+        "kebo107",
+        "khbo107"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 3–4: Cell & Plant Physiology",
+      "no": 8,
+      "id": "c11_science_biology-8",
+      "name": "Cell: The Unit of Life",
+      "grpHi": "इकाई 3–4: कोशिका एवं पादप कार्यिकी",
+      "nameHi": "कोशिका: जीवन की इकाई",
+      "ncert": [
+        "kebo108",
+        "khbo108"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 3–4: Cell & Plant Physiology",
+      "no": 9,
+      "id": "c11_science_biology-9",
+      "name": "Biomolecules",
+      "grpHi": "इकाई 3–4: कोशिका एवं पादप कार्यिकी",
+      "nameHi": "जैव अणु",
+      "ncert": [
+        "kebo109",
+        "khbo109"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 3–4: Cell & Plant Physiology",
+      "no": 10,
+      "id": "c11_science_biology-10",
+      "name": "Cell Cycle and Cell Division",
+      "grpHi": "इकाई 3–4: कोशिका एवं पादप कार्यिकी",
+      "nameHi": "कोशिका चक्र और कोशिका विभाजन",
+      "ncert": [
+        "kebo110",
+        "khbo110"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 3–4: Cell & Plant Physiology",
+      "no": 11,
+      "id": "c11_science_biology-11",
+      "name": "Photosynthesis in Higher Plants",
+      "grpHi": "इकाई 3–4: कोशिका एवं पादप कार्यिकी",
+      "nameHi": "उच्च पादपों में प्रकाश-संश्लेषण",
+      "ncert": [
+        "kebo111",
+        "khbo111"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 3–4: Cell & Plant Physiology",
+      "no": 12,
+      "id": "c11_science_biology-12",
+      "name": "Respiration in Plants",
+      "grpHi": "इकाई 3–4: कोशिका एवं पादप कार्यिकी",
+      "nameHi": "पादप में श्वसन",
+      "ncert": [
+        "kebo112",
+        "khbo112"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 3–4: Cell & Plant Physiology",
+      "no": 13,
+      "id": "c11_science_biology-13",
+      "name": "Plant Growth and Development",
+      "grpHi": "इकाई 3–4: कोशिका एवं पादप कार्यिकी",
+      "nameHi": "पादप वृद्धि एवं परिवर्धन",
+      "ncert": [
+        "kebo113",
+        "khbo113"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 5: Human Physiology",
+      "no": 14,
+      "id": "c11_science_biology-14",
+      "name": "Breathing and Exchange of Gases",
+      "grpHi": "इकाई 5: मानव शरीर विज्ञान",
+      "nameHi": "श्वसन और गैसों का विनिमय",
+      "ncert": [
+        "kebo114",
+        "khbo114"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 5: Human Physiology",
+      "no": 15,
+      "id": "c11_science_biology-15",
+      "name": "Body Fluids and Circulation",
+      "grpHi": "इकाई 5: मानव शरीर विज्ञान",
+      "nameHi": "शरीर द्रव तथा परिसंचरण",
+      "ncert": [
+        "kebo115",
+        "khbo115"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 5: Human Physiology",
+      "no": 16,
+      "id": "c11_science_biology-16",
+      "name": "Excretory Products and their Elimination",
+      "grpHi": "इकाई 5: मानव शरीर विज्ञान",
+      "nameHi": "उत्सर्जी उत्पाद एवं उनका निष्कासन",
+      "ncert": [
+        "kebo116",
+        "khbo116"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 5: Human Physiology",
+      "no": 17,
+      "id": "c11_science_biology-17",
+      "name": "Locomotion and Movement",
+      "grpHi": "इकाई 5: मानव शरीर विज्ञान",
+      "nameHi": "गमन एवं संचलन",
+      "ncert": [
+        "kebo117",
+        "khbo117"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 5: Human Physiology",
+      "no": 18,
+      "id": "c11_science_biology-18",
+      "name": "Neural Control and Coordination",
+      "grpHi": "इकाई 5: मानव शरीर विज्ञान",
+      "nameHi": "तंत्रिकीय नियंत्रण एवं समन्वय",
+      "ncert": [
+        "kebo118",
+        "khbo118"
+      ]
+    },
+    {
+      "sub": "biology",
+      "grp": "Unit 5: Human Physiology",
+      "no": 19,
+      "id": "c11_science_biology-19",
+      "name": "Chemical Coordination and Integration",
+      "grpHi": "इकाई 5: मानव शरीर विज्ञान",
+      "nameHi": "रासायनिक समन्वय तथा एकीकरण",
+      "ncert": [
+        "kebo119",
+        "khbo119"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 1,
+      "id": "c11_science_maths-1",
+      "name": "Sets",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "समुच्चय",
+      "ncert": [
+        "kemh101",
+        "khmh101"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 2,
+      "id": "c11_science_maths-2",
+      "name": "Relations and Functions",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "संबंध एवं फलन",
+      "ncert": [
+        "kemh102",
+        "khmh102"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 3,
+      "id": "c11_science_maths-3",
+      "name": "Trigonometric Functions",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "त्रिकोणमितीय फलन",
+      "ncert": [
+        "kemh103",
+        "khmh103"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 4,
+      "id": "c11_science_maths-4",
+      "name": "Complex Numbers and Quadratic Equations",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "सम्मिश्र संख्याएँ और द्विघातीय समीकरण",
+      "ncert": [
+        "kemh104",
+        "khmh104"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 5,
+      "id": "c11_science_maths-5",
+      "name": "Linear Inequalities",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "रैखिक असमिकाएँ",
+      "ncert": [
+        "kemh105",
+        "khmh105"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 6,
+      "id": "c11_science_maths-6",
+      "name": "Permutations and Combinations",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "क्रमचय और संचय",
+      "ncert": [
+        "kemh106",
+        "khmh106"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 7,
+      "id": "c11_science_maths-7",
+      "name": "Binomial Theorem",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "द्विपद प्रमेय",
+      "ncert": [
+        "kemh107",
+        "khmh107"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 8,
+      "id": "c11_science_maths-8",
+      "name": "Sequences and Series",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "अनुक्रम तथा श्रेणी",
+      "ncert": [
+        "kemh108",
+        "khmh108"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 9,
+      "id": "c11_science_maths-9",
+      "name": "Straight Lines",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "सरल रेखाएँ",
+      "ncert": [
+        "kemh109",
+        "khmh109"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 10,
+      "id": "c11_science_maths-10",
+      "name": "Conic Sections",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "शंकु परिच्छेद",
+      "ncert": [
+        "kemh110",
+        "khmh110"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 11,
+      "id": "c11_science_maths-11",
+      "name": "Introduction to Three Dimensional Geometry",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "त्रिविमीय ज्यामिति का परिचय",
+      "ncert": [
+        "kemh111",
+        "khmh111"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 12,
+      "id": "c11_science_maths-12",
       "name": "Limits and Derivatives",
-      "by": "",
-      "alt": ""
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "सीमा और अवकलज",
+      "ncert": [
+        "kemh112",
+        "khmh112"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 13,
+      "id": "c11_science_maths-13",
+      "name": "Statistics",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "सांख्यिकी",
+      "ncert": [
+        "kemh113",
+        "khmh113"
+      ]
+    },
+    {
+      "sub": "maths",
+      "grp": "Class 11 Mathematics (NCERT/BSEB)",
+      "no": 14,
+      "id": "c11_science_maths-14",
+      "name": "Probability",
+      "grpHi": "कक्षा 11 गणित",
+      "nameHi": "प्रायिकता",
+      "ncert": [
+        "kemh114",
+        "khmh114"
+      ]
     }
-  ]
+  ],
+  "source": "builtin-master",
+  "rev": 1,
+  "updatedAt": 1797852907696
 }
