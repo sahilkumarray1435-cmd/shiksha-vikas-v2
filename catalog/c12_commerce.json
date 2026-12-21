@@ -42,7 +42,10 @@
       "grpHi": "गद्य खंड — दिगंत भाग-2",
       "by": "बालकृष्ण भट्ट • निबंध",
       "alt": "Baatcheet",
-      "ncert": "bseb"
+      "ncert": "bseb",
+      "mcqPack": "packs/c12/common/hindi/hindi-1_mcq.json",
+      "mcqCount": 15,
+      "mcqRev": 1
     },
     {
       "sub": "hindi",
@@ -1510,6 +1513,6 @@
     }
   ],
   "source": "builtin-master",
-  "rev": 2,
-  "updatedAt": 1797857937773
+  "rev": 3,
+  "updatedAt": 1797858413878
 }
