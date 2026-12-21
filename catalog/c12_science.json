@@ -119,7 +119,10 @@
       "grpHi": "गद्य खंड — दिगंत भाग-2",
       "by": "मोहन राकेश • एकांकी",
       "alt": "Sipahi Ki Maa",
-      "ncert": "bseb"
+      "ncert": "bseb",
+      "mcqPack": "packs/c12/common/hindi/hindi-8_mcq.json",
+      "mcqCount": 15,
+      "mcqRev": 1
     },
     {
       "sub": "hindi",
@@ -1718,6 +1721,6 @@
     }
   ],
   "source": "builtin-master",
-  "rev": 1,
-  "updatedAt": 1797852907687
+  "rev": 2,
+  "updatedAt": 1797857937773
 }
