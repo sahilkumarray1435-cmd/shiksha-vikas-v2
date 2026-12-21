@@ -1,41 +1,30 @@
 {
-  "chapterId": "physics-1",
-  "title": "Electric Charges and Fields — Quick Revision Notes",
-  "summary": "Core NCERT Class 12 Physics Chapter 1 formulas, SI units, vector relations, and Gauss's Law applications for fast board revision.",
-  "sections": [
-    {
-      "heading": "1. Basic Properties of Electric Charge",
-      "points": [
-        "Additivity: Total charge is the algebraic sum of individual charges.",
-        "Conservation: Net charge of an isolated system remains constant.",
-        "Quantization: q = ± n e, where e = 1.6 × 10⁻¹⁹ C."
-      ]
-    },
-    {
-      "heading": "2. Coulomb's Law & Permittivity",
-      "points": [
-        "Scalar form: F = (1 / 4πε₀) · (|q₁q₂| / r²), where 1 / 4πε₀ ≈ 9 × 10⁹ N·m²·C⁻².",
-        "Permittivity of free space: ε₀ = 8.854 × 10⁻¹² C²·N⁻¹·m⁻².",
-        "Dielectric constant: K = ε / ε₀ = F_vacuum / F_medium."
-      ]
-    },
-    {
-      "heading": "3. Electric Dipole Formulas (Short Dipole, r >> a)",
-      "points": [
-        "Dipole moment: p = q × 2a (directed from −q to +q, SI unit: C·m).",
-        "Axial field: E_axial = (1 / 4πε₀) · (2p / r³).",
-        "Equatorial field: E_eq = (1 / 4πε₀) · (p / r³), opposite to p.",
-        "Torque in uniform field: τ = p × E = pE sin θ (maximum at θ = 90°)."
-      ]
-    },
-    {
-      "heading": "4. Gauss's Law & Key Results",
-      "points": [
-        "Gauss's Law: Φ = ∮ E · dS = q_enclosed / ε₀ (SI unit of flux: N·m²·C⁻¹ or V·m).",
-        "Infinitely long straight wire: E = λ / (2πε₀r).",
-        "Infinite plane sheet of charge: E = σ / (2ε₀) (independent of distance).",
-        "Uniformly charged spherical shell: E_outside = kQ/r², E_inside = 0."
-      ]
-    }
+  "summary": "This chapter covers the fundamental properties of electric charges, Coulomb's Law, the concept of electric field and electric field lines, electric dipole and its dipole moment, electric flux, and Gauss's Law along with its applications to symmetrical charge distributions.",
+  "keyPoints": [
+    "Quantization of charge: $q = ne$, where $n$ is an integer and $e = 1.6 \\times 10^{-19}\\text{ C}$.",
+    "Conservation of charge: The total isolated charge in the universe is constant.",
+    "Coulomb's Law: Force between two point charges is $F = \\frac{1}{4\\pi\\varepsilon_0} \\frac{q_1 q_2}{r^2}$.",
+    "Electric field intensity $\\vec{E} = \\frac{\\vec{F}}{q_0}$.",
+    "Electric field lines never intersect, start at positive charges and end at negative charges, and form continuous curves without loops.",
+    "Electric dipole moment $\\vec{p} = q \\times (2\\vec{a})$ directed from negative to positive charge.",
+    "Torque on a dipole in a uniform electric field: $\\vec{\\tau} = \\vec{p} \\times \\vec{E}$.",
+    "Electric flux $\\Phi = \\vec{E} \\cdot \\vec{A} = EA \\cos\\theta$.",
+    "Gauss's Law: Total electric flux through a closed surface is $\\Phi = \\oint \\vec{E} \\cdot d\\vec{A} = \\frac{q_{\\text{enc}}}{\\varepsilon_0}$."
+  ],
+  "formulas": [
+    "Coulomb's Force: $F = \\frac{1}{4\\pi\\varepsilon_0} \\frac{q_1 q_2}{r^2}$",
+    "Electric field due to point charge: $E = \\frac{1}{4\\pi\\varepsilon_0} \\frac{q}{r^2}$",
+    "Electric field on axial line of dipole: $E = \\frac{1}{4\\pi\\varepsilon_0} \\frac{2pr}{(r^2 - a^2)^2} \\approx \\frac{1}{4\\pi\\varepsilon_0} \\frac{2p}{r^3}$ (for $r \\gg a$)",
+    "Electric field on equatorial line of dipole: $E = \\frac{1}{4\\pi\\varepsilon_0} \\frac{p}{(r^2 + a^2)^{3/2}} \\approx \\frac{1}{4\\pi\\varepsilon_0} \\frac{p}{r^3}$ (for $r \\gg a$)",
+    "Potential energy of dipole in electric field: $U = -\\vec{p} \\cdot \\vec{E}$",
+    "Electric field due to infinite line charge: $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}$",
+    "Electric field due to infinite plane sheet of charge: $E = \\frac{\\sigma}{2\\varepsilon_0}$",
+    "Electric field due to thin spherical shell: $E = \\frac{1}{4\\pi\\varepsilon_0} \\frac{q}{r^2}$ (for $r > R$)"
+  ],
+  "examTips": [
+    "Memorize the SI units and dimensional formulas of permittivity ($\\varepsilon_0$) and electric dipole moment ($p$).",
+    "Practice derivations of Gauss's law applications (especially infinite wire and plane sheet) as they frequently appear as long-answer questions in BSEB exams.",
+    "Be careful with vector directions while calculating net electric field or force using the superposition principle.",
+    "Remember that the electric field inside a charged conducting spherical shell is always zero."
   ]
 }
