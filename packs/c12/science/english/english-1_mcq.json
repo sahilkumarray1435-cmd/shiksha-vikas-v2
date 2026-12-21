@@ -908,5 +908,395 @@
     "Conclusion",
     "HIGH YIELD",
     "Main takeaway of the essay."
+  ],
+  [
+    "Who is the author of 'Indian Civilization and Culture'?",
+    [
+      "Mahatma Gandhi",
+      "Rabindranath Tagore",
+      "Jawaharlal Nehru",
+      "Sarojini Naidu"
+    ],
+    0,
+    "Author",
+    "HIGH YIELD",
+    "The author is a prominent figure in Indian history."
+  ],
+  [
+    "What is the central theme of 'Indian Civilization and Culture'?",
+    [
+      "Indian freedom struggle",
+      "Indian art and architecture",
+      "Indian philosophy and spirituality",
+      "Indian political systems"
+    ],
+    2,
+    "Theme",
+    "HIGH YIELD",
+    "The theme revolves around the philosophical and spiritual aspects of Indian culture."
+  ],
+  [
+    "Which civilization is considered the foundation of Indian culture?",
+    [
+      "Indus Valley Civilization",
+      "Mesopotamian Civilization",
+      "Egyptian Civilization",
+      "Greek Civilization"
+    ],
+    0,
+    "Civilization",
+    "HIGH YIELD",
+    "This civilization is one of the oldest in the world and located in the Indian subcontinent."
+  ],
+  [
+    "What does Mahatma Gandhi emphasize in 'Indian Civilization and Culture'?",
+    [
+      "Industrialization",
+      "Materialism",
+      "Spiritualism",
+      "Urbanization"
+    ],
+    2,
+    "Emphasis",
+    "HIGH YIELD",
+    "Gandhi focuses on the spiritual aspects rather than materialistic gains."
+  ],
+  [
+    "Which of the following is NOT a characteristic of Indian civilization as per the text?",
+    [
+      "Hierarchical society",
+      "Unity in diversity",
+      "Spiritual outlook",
+      "Materialistic approach"
+    ],
+    3,
+    "Characteristics",
+    "HIGH YIELD",
+    "Indian civilization is known for its spiritual and diverse nature, not materialism."
+  ],
+  [
+    "What is the significance of the village in Indian civilization?",
+    [
+      "Center of industrialization",
+      "Hub of political power",
+      "Basic unit of society",
+      "Source of urbanization"
+    ],
+    2,
+    "Village",
+    "HIGH YIELD",
+    "Villages are considered the fundamental social units in Indian civilization."
+  ],
+  [
+    "Which aspect of Indian culture is highlighted by Mahatma Gandhi?",
+    [
+      "Technological advancements",
+      "Military strength",
+      "Spiritual and moral values",
+      "Economic prosperity"
+    ],
+    2,
+    "Cultural Aspect",
+    "HIGH YIELD",
+    "Gandhi emphasizes the spiritual and moral dimensions of Indian culture."
+  ],
+  [
+    "What is the role of religion in Indian civilization according to the text?",
+    [
+      "Division among people",
+      "Source of conflict",
+      "Integral part of life",
+      "Irrelevant to society"
+    ],
+    2,
+    "Religion",
+    "HIGH YIELD",
+    "Religion is deeply intertwined with daily life in Indian civilization."
+  ],
+  [
+    "Which of the following is a key feature of Indian culture?",
+    [
+      "Homogeneity",
+      "Uniformity",
+      "Diversity",
+      "Isolation"
+    ],
+    2,
+    "Cultural Feature",
+    "HIGH YIELD",
+    "Indian culture is known for its rich diversity."
+  ],
+  [
+    "What does Mahatma Gandhi criticize in 'Indian Civilization and Culture'?",
+    [
+      "Traditional practices",
+      "Modern civilization",
+      "Rural life",
+      "Spiritual teachings"
+    ],
+    1,
+    "Criticism",
+    "HIGH YIELD",
+    "Gandhi critiques the modern way of life and its impact on society."
+  ],
+  [
+    "Which of the following is a contribution of Indian civilization to the world?",
+    [
+      "Democracy",
+      "Industrialization",
+      "Philosophy and spirituality",
+      "Military strategies"
+    ],
+    2,
+    "Contribution",
+    "HIGH YIELD",
+    "Indian civilization has greatly influenced global philosophical and spiritual thought."
+  ],
+  [
+    "What is the importance of family in Indian civilization?",
+    [
+      "Economic unit",
+      "Political entity",
+      "Social and moral foundation",
+      "Religious institution"
+    ],
+    2,
+    "Family",
+    "HIGH YIELD",
+    "Family is seen as the cornerstone of social and moral values in Indian civilization."
+  ],
+  [
+    "Which of the following is a traditional Indian value?",
+    [
+      "Individualism",
+      "Materialism",
+      "Collectivism",
+      "Consumerism"
+    ],
+    2,
+    "Values",
+    "HIGH YIELD",
+    "Indian culture traditionally emphasizes collective well-being over individualism."
+  ],
+  [
+    "What is the role of education in Indian civilization?",
+    [
+      "Promote industrialization",
+      "Develop military skills",
+      "Foster spiritual and moral growth",
+      "Encourage urbanization"
+    ],
+    2,
+    "Education",
+    "HIGH YIELD",
+    "Education in Indian civilization aims at spiritual and moral development."
+  ],
+  [
+    "Which of the following is a symbol of Indian culture?",
+    [
+      "Skyscrapers",
+      "Shopping malls",
+      "Temples and ashrams",
+      "Factories"
+    ],
+    2,
+    "Symbols",
+    "HIGH YIELD",
+    "Temples and ashrams are iconic representations of Indian culture."
+  ],
+  [
+    "What is the impact of Indian civilization on global culture?",
+    [
+      "Technological advancements",
+      "Military strategies",
+      "Philosophical and spiritual ideas",
+      "Economic policies"
+    ],
+    2,
+    "Global Impact",
+    "HIGH YIELD",
+    "Indian civilization has significantly influenced global philosophical and spiritual thought."
+  ],
+  [
+    "Which of the following is a characteristic of Indian art?",
+    [
+      "Realism",
+      "Abstract expressionism",
+      "Spiritual symbolism",
+      "Pop art"
+    ],
+    2,
+    "Art",
+    "HIGH YIELD",
+    "Indian art often incorporates spiritual and symbolic elements."
+  ],
+  [
+    "What is the significance of festivals in Indian culture?",
+    [
+      "Economic boost",
+      "Political gatherings",
+      "Social and religious unity",
+      "Technological exhibitions"
+    ],
+    2,
+    "Festivals",
+    "HIGH YIELD",
+    "Festivals play a crucial role in fostering social and religious unity."
+  ],
+  [
+    "Which of the following is a traditional Indian practice?",
+    [
+      "Consumerism",
+      "Meditation and yoga",
+      "Urbanization",
+      "Industrialization"
+    ],
+    1,
+    "Practices",
+    "HIGH YIELD",
+    "Meditation and yoga are deeply rooted in Indian tradition."
+  ],
+  [
+    "What is the role of women in Indian civilization?",
+    [
+      "Limited to household chores",
+      "Active in political affairs",
+      "Equal partners in society",
+      "Primary breadwinners"
+    ],
+    2,
+    "Women",
+    "HIGH YIELD",
+    "Women are considered equal partners in the social structure of Indian civilization."
+  ],
+  [
+    "Which of the following is a key element of Indian philosophy?",
+    [
+      "Materialism",
+      "Hedonism",
+      "Spiritualism",
+      "Consumerism"
+    ],
+    2,
+    "Philosophy",
+    "HIGH YIELD",
+    "Indian philosophy emphasizes spiritual growth and self-realization."
+  ],
+  [
+    "What is the importance of the caste system in Indian civilization?",
+    [
+      "Promotes equality",
+      "Encourages social mobility",
+      "Maintains social order",
+      "Fosters individualism"
+    ],
+    2,
+    "Caste System",
+    "HIGH YIELD",
+    "The caste system historically played a role in organizing social structure."
+  ],
+  [
+    "Which of the following is a traditional Indian occupation?",
+    [
+      "Industrial worker",
+      "Farmer",
+      "Corporate executive",
+      "Software engineer"
+    ],
+    1,
+    "Occupation",
+    "HIGH YIELD",
+    "Agriculture has been a traditional occupation in Indian civilization."
+  ],
+  [
+    "What is the significance of rivers in Indian civilization?",
+    [
+      "Sources of pollution",
+      "Centers of urbanization",
+      "Symbols of life and spirituality",
+      "Barriers to trade"
+    ],
+    2,
+    "Rivers",
+    "HIGH YIELD",
+    "Rivers are revered as symbols of life and spirituality in Indian culture."
+  ],
+  [
+    "Which of the following is a characteristic of Indian music?",
+    [
+      "Western classical",
+      "Electronic beats",
+      "Spiritual and devotional themes",
+      "Pop and rock"
+    ],
+    2,
+    "Music",
+    "HIGH YIELD",
+    "Indian music often incorporates spiritual and devotional elements."
+  ],
+  [
+    "What is the role of literature in Indian civilization?",
+    [
+      "Promote consumerism",
+      "Encourage industrialization",
+      "Preserve cultural and spiritual values",
+      "Foster political ideologies"
+    ],
+    2,
+    "Literature",
+    "HIGH YIELD",
+    "Literature in Indian civilization serves to preserve cultural and spiritual heritage."
+  ],
+  [
+    "Which of the following is a traditional Indian dance form?",
+    [
+      "Ballet",
+      "Hip-hop",
+      "Bharatanatyam",
+      "Salsa"
+    ],
+    2,
+    "Dance",
+    "HIGH YIELD",
+    "Bharatanatyam is a classical dance form originating from India."
+  ],
+  [
+    "What is the importance of the guru-shishya tradition in Indian culture?",
+    [
+      "Promote individualism",
+      "Encourage materialism",
+      "Transmit spiritual knowledge",
+      "Foster political alliances"
+    ],
+    2,
+    "Guru-Shishya",
+    "HIGH YIELD",
+    "The guru-shishya tradition is vital for the transmission of spiritual and cultural knowledge."
+  ],
+  [
+    "Which of the following is a key aspect of Indian architecture?",
+    [
+      "Skyscrapers",
+      "Shopping malls",
+      "Temples and palaces",
+      "Industrial complexes"
+    ],
+    2,
+    "Architecture",
+    "HIGH YIELD",
+    "Indian architecture is renowned for its temples and palaces."
+  ],
+  [
+    "What is the significance of the joint family system in Indian civilization?",
+    [
+      "Promote individualism",
+      "Encourage materialism",
+      "Foster social cohesion",
+      "Facilitate urbanization"
+    ],
+    2,
+    "Family System",
+    "HIGH YIELD",
+    "The joint family system strengthens social bonds and cohesion in Indian society."
   ]
 ]
