@@ -1712,6 +1712,16 @@
     }
   ],
   "source": "builtin-master",
-  "rev": 4,
-  "updatedAt": 1797859082566
+  "rev": 5,
+  "updatedAt": 1797860370667,
+  "modelSets": {
+    "hindi": {
+      "1": {
+        "pack": "packs/c12/common/model_sets/hindi_set1.json",
+        "count": 0,
+        "rev": 1,
+        "updatedAt": 1797860370667
+      }
+    }
+  }
 }
