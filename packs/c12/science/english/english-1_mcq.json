@@ -258,5 +258,655 @@
     "Ancient Lifestyle",
     "HIGH YIELD",
     "They did not feel the need for sprawling, congested cities."
+  ],
+  [
+    "Who is the author of 'Indian Civilization and Culture'?",
+    [
+      "Mahatama Gandhi",
+      "Dr. Zakir Hussain",
+      "Martin Luther King Jr.",
+      "H.E. Bates"
+    ],
+    0,
+    "Author Introduction",
+    "HIGH YIELD",
+    "Recognize the Father of the Nation who wrote this essay."
+  ],
+  [
+    "Mahatma Gandhi was more of a _______ than a politician.",
+    [
+      "Social reformer",
+      "Spiritual leader",
+      "Philosopher",
+      "Scientist"
+    ],
+    1,
+    "Author's Persona",
+    "HIGH YIELD",
+    "He prioritized moral and spiritual values over active politics."
+  ],
+  [
+    "When was Mahatma Gandhi born?",
+    [
+      "1869",
+      "1948",
+      "1857",
+      "1905"
+    ],
+    0,
+    "Author Details",
+    "HIGH YIELD",
+    "Recall the birth year of the Father of the Nation."
+  ],
+  [
+    "When did Mahatma Gandhi pass away?",
+    [
+      "1948",
+      "1950",
+      "1930",
+      "1920"
+    ],
+    0,
+    "Author Details",
+    "HIGH YIELD",
+    "Remember the year of his assassination."
+  ],
+  [
+    "Which autobiography is written by Mahatma Gandhi?",
+    [
+      "My Experiments with Truth",
+      "Discovery of India",
+      "Wings of Fire",
+      "An Autobiography of an Unknown Indian"
+    ],
+    0,
+    "Literary Works",
+    "HIGH YIELD",
+    "His famous book detailing his life experiments."
+  ],
+  [
+    "The essay 'Indian Civilization and Culture' highlights the _______ of Indian civilization.",
+    [
+      "Sound foundation",
+      "Weak foundation",
+      "Modern outlook",
+      "Western influence"
+    ],
+    0,
+    "Core Theme",
+    "HIGH YIELD",
+    "Focus on the enduring and strong base of Indian heritage."
+  ],
+  [
+    "According to Gandhi, mind is a _______ bird.",
+    [
+      "Restless",
+      "Peaceful",
+      "Wise",
+      "Foolish"
+    ],
+    1,
+    "Philosophical View",
+    "HIGH YIELD",
+    "The more it gets, the more it wants."
+  ],
+  [
+    "What does the pursuit of more wants do to the mind, according to Gandhi?",
+    [
+      "Makes it happier",
+      "Makes it more restless",
+      "Satisfies it completely",
+      "Brings peace"
+    ],
+    1,
+    "Philosophical View",
+    "HIGH YIELD",
+    "Uncontrolled desires increase restlessness."
+  ],
+  [
+    "Our ancestors enjoyed true _______ rule.",
+    [
+      "Home",
+      "Foreign",
+      "King",
+      "Mob"
+    ],
+    0,
+    "Ancestral Wisdom",
+    "HIGH YIELD",
+    "Self-governance or swaraj at the domestic/local level."
+  ],
+  [
+    "To which country does Mahatma Gandhi belong?",
+    [
+      "India",
+      "America",
+      "England",
+      "South Africa"
+    ],
+    0,
+    "Basic Fact",
+    "HIGH YIELD",
+    "He is the supreme leader of the Indian freedom struggle."
+  ],
+  [
+    "Indian civilization elevates the _______ of man.",
+    [
+      "Moral being",
+      "Materialism",
+      "Greed",
+      "Physical strength"
+    ],
+    0,
+    "Civilizational Values",
+    "HIGH YIELD",
+    "Contrasted with Western emphasis on matter."
+  ],
+  [
+    "Western civilization is known for its worship of _______.",
+    [
+      "Material",
+      "Spirit",
+      "Soul",
+      "Truth"
+    ],
+    0,
+    "Comparison",
+    "HIGH YIELD",
+    "It promotes machinery and physical comfort."
+  ],
+  [
+    "The tendency of Indian civilization is to elevate _______.",
+    [
+      "Moral being",
+      "Immorality",
+      "Luxury",
+      "Laziness"
+    ],
+    0,
+    "Core Theme",
+    "HIGH YIELD",
+    "Focuses on controlling passions."
+  ],
+  [
+    "According to Gandhi, the Gujarati equivalent for civilization means _______.",
+    [
+      "Good conduct",
+      "Bad conduct",
+      "Progress",
+      "Modernity"
+    ],
+    0,
+    "Etymology",
+    "HIGH YIELD",
+    "Understanding civilization through language."
+  ],
+  [
+    "Good conduct implies mastery over _______ and our passions.",
+    [
+      "Mind",
+      "Enemies",
+      "Kings",
+      "Nature"
+    ],
+    0,
+    "Moral Teachings",
+    "HIGH YIELD",
+    "Self-discipline is at the heart of Indian ethos."
+  ],
+  [
+    "Our ancestors dissuaded us from _______ and luxuries.",
+    [
+      "Luxuries",
+      "Hard work",
+      "Education",
+      "Agriculture"
+    ],
+    0,
+    "Ancestral Wisdom",
+    "HIGH YIELD",
+    "Physical comforts can distract from spiritual growth."
+  ],
+  [
+    "Why did our ancestors prefer small villages?",
+    [
+      "They knew happiness was a mental condition",
+      "They did not know how to build cities",
+      "Cities were unsafe",
+      "There was no land"
+    ],
+    0,
+    "Village Life",
+    "HIGH YIELD",
+    "Happiness is not about big cities and machinery."
+  ],
+  [
+    "Machinery makes people _______.",
+    [
+      "Mad",
+      "Wise",
+      "Rich",
+      "Lazy"
+    ],
+    0,
+    "Modernity vs Tradition",
+    "HIGH YIELD",
+    "Gandhi's view on excessive industrialization."
+  ],
+  [
+    "Our ancestors did not invent machinery because _______.",
+    [
+      "They knew we would become slaves to it",
+      "They were not intelligent",
+      "They lacked resources",
+      "They hated technology"
+    ],
+    0,
+    "Machinery",
+    "HIGH YIELD",
+    "Foreseen consequences of relying on machines."
+  ],
+  [
+    "People in ancient days satisfied themselves with _______.",
+    [
+      "Small villages",
+      "Big cities",
+      "Foreign goods",
+      "Palaces"
+    ],
+    0,
+    "Ancient Lifestyle",
+    "HIGH YIELD",
+    "Simplicity was the hallmark of ancestors."
+  ],
+  [
+    "A man is not necessarily happy because he is _______.",
+    [
+      "Rich",
+      "Poor",
+      "Healthy",
+      "Ignorant"
+    ],
+    0,
+    "Philosophy of Happiness",
+    "HIGH YIELD",
+    "Wealth does not guarantee mental peace."
+  ],
+  [
+    "A man is not necessarily unhappy because he is _______.",
+    [
+      "Poor",
+      "Rich",
+      "Educated",
+      "Powerful"
+    ],
+    0,
+    "Philosophy of Happiness",
+    "HIGH YIELD",
+    "Poverty does not equate to misery."
+  ],
+  [
+    "Millions of people are always _______.",
+    [
+      "Happy",
+      "Angry",
+      "Sad",
+      "Rich"
+    ],
+    0,
+    "Observations on Life",
+    "HIGH YIELD",
+    "Observation of common human behavior in the text."
+  ],
+  [
+    "What did the common people follow as an occupation?",
+    [
+      "Agriculture",
+      "Business",
+      "Service",
+      "Technology"
+    ],
+    0,
+    "Livelihood",
+    "HIGH YIELD",
+    "The traditional backbone of Indian economy."
+  ],
+  [
+    "The Indian civilization has survived because it is _______.",
+    [
+      "Immovable",
+      "Fragile",
+      "Weak",
+      "Flexible"
+    ],
+    0,
+    "Civilizational Strength",
+    "HIGH YIELD",
+    "Unshakable foundation despite onslaughts."
+  ],
+  [
+    "Rome suffered the same fate as _______.",
+    [
+      "The Pharaohs of Egypt",
+      "Britain",
+      "Japan",
+      "China"
+    ],
+    0,
+    "Historical Examples",
+    "HIGH YIELD",
+    "Fall of great ancient civilizations."
+  ],
+  [
+    "What happened to many ancient civilizations like Rome?",
+    [
+      "They were broken",
+      "They grew stronger",
+      "They remained unchanged",
+      "They ruled the world"
+    ],
+    0,
+    "History",
+    "HIGH YIELD",
+    "Civilizations rise and fall based on their values."
+  ],
+  [
+    "Japan is known for its _______.",
+    [
+      "Modern civilization",
+      "Ancient values",
+      "Desert land",
+      "Vast empire"
+    ],
+    0,
+    "Global Comparison",
+    "HIGH YIELD",
+    "Mentioned in context of modernization."
+  ],
+  [
+    "The European civilization is written up by _______.",
+    [
+      "Western writers",
+      "Indian writers",
+      "African writers",
+      "Chinese writers"
+    ],
+    0,
+    "Perspectives",
+    "HIGH YIELD",
+    "Perspective on European history in the text."
+  ],
+  [
+    "To observe morality is to attain mastery over _______.",
+    [
+      "Mind and passions",
+      "Physical world",
+      "Other nations",
+      "Wealth"
+    ],
+    0,
+    "Morality",
+    "HIGH YIELD",
+    "Definition of moral living according to Gandhi."
+  ],
+  [
+    "We notice that the mind is a restless bird, the more it gets the more it _______.",
+    [
+      "Wants",
+      "Hates",
+      "Gives",
+      "Fears"
+    ],
+    0,
+    "Metaphor",
+    "HIGH YIELD",
+    "Classic metaphor used in the opening sections."
+  ],
+  [
+    "The Indian culture is the _______ of all cultures.",
+    [
+      "Best",
+      "Worst",
+      "Average",
+      "Newest"
+    ],
+    0,
+    "Cultural Pride",
+    "HIGH YIELD",
+    "Gandhi's assertion regarding Indian heritage."
+  ],
+  [
+    "Simple living and high thinking is the base of _______.",
+    [
+      "Indian civilization",
+      "Western civilization",
+      "Modern culture",
+      "Industrial age"
+    ],
+    0,
+    "Core Principle",
+    "HIGH YIELD",
+    "The guiding motto of traditional Indian life."
+  ],
+  [
+    "Our forefathers didn't set up a machine civilization because _______.",
+    [
+      "It would make us lazy and enslaved",
+      "They didn't know science",
+      "They were poor",
+      "They disliked metals"
+    ],
+    0,
+    "Technology",
+    "HIGH YIELD",
+    "Fear of losing human agency to machines."
+  ],
+  [
+    "In 'Indian Civilization and Culture', Gandhi ji talks about _______.",
+    [
+      "Indian culture",
+      "American history",
+      "British politics",
+      "French revolution"
+    ],
+    0,
+    "Theme",
+    "HIGH YIELD",
+    "Direct topic of the prose piece."
+  ],
+  [
+    "The sentence 'The distinguishing characteristic of modern civilisation is an indefinite multiplicity of human wants' is from _______.",
+    [
+      "Indian Civilization and Culture",
+      "Bharat is My Home",
+      "A Child is Born",
+      "The Artist"
+    ],
+    0,
+    "Passage Identification",
+    "HIGH YIELD",
+    "Source identification question."
+  ],
+  [
+    "Who said 'Plain living and high thinking' is the motto of the West?",
+    [
+      "Western philosophers",
+      "Indian saints",
+      "Gandhi ji",
+      "Nehru ji"
+    ],
+    0,
+    "Quotations",
+    "HIGH YIELD",
+    "Contrast between Western practice and preaching."
+  ],
+  [
+    "The true sense of civilization lies in _______.",
+    [
+      "Reduction of wants",
+      "Increase of wants",
+      "Accumulation of wealth",
+      "Building huge cities"
+    ],
+    0,
+    "Definition",
+    "HIGH YIELD",
+    "Controlling desires rather than multiplying them."
+  ],
+  [
+    "Our ancestors set a limit to our _______.",
+    [
+      "Indulgences",
+      "Education",
+      "Agriculture",
+      "Boundaries"
+    ],
+    0,
+    "Ancestral Wisdom",
+    "HIGH YIELD",
+    "Controlled physical enjoyments."
+  ],
+  [
+    "Civilization points out to man _______.",
+    [
+      "The path of duty",
+      "The way to earn money",
+      "How to fight",
+      "How to build machines"
+    ],
+    0,
+    "Definition of Civilization",
+    "HIGH YIELD",
+    "Moral duty is paramount."
+  ],
+  [
+    "The phrase 'All-round development' relates to _______.",
+    [
+      "Education and character",
+      "Only wealth",
+      "Only physical strength",
+      "Machinery"
+    ],
+    0,
+    "Concepts",
+    "HIGH YIELD",
+    "Holistic growth of an individual."
+  ],
+  [
+    "Gandhi ji views modern civilization as _______.",
+    [
+      "Worship of material",
+      "Worship of God",
+      "Spiritual awakening",
+      "True progress"
+    ],
+    0,
+    "Critique",
+    "HIGH YIELD",
+    "Critical perspective on modernism."
+  ],
+  [
+    "What did people use instead of luxury cars in ancient times?",
+    [
+      "Walking or bullock carts",
+      "Airplanes",
+      "Trains",
+      "Bicycles"
+    ],
+    0,
+    "Lifestyle",
+    "HIGH YIELD",
+    "Simple modes of transport."
+  ],
+  [
+    "Indian civilization is based on a belief in _______.",
+    [
+      "God",
+      "Money",
+      "Power",
+      "Machinery"
+    ],
+    0,
+    "Spiritual Basis",
+    "HIGH YIELD",
+    "Foundational spiritual faith."
+  ],
+  [
+    "The western civilization is characterized by _______.",
+    [
+      "Immorality",
+      "High morals",
+      "Spiritual depth",
+      "Simplicity"
+    ],
+    0,
+    "Western Traits",
+    "HIGH YIELD",
+    "Seen as a contrast to Indian spirituality."
+  ],
+  [
+    "Gandhi ji's series of writings were mostly published in _______.",
+    [
+      "Young India",
+      "The Times",
+      "Hindu",
+      "Statesman"
+    ],
+    0,
+    "Journalism",
+    "HIGH YIELD",
+    "His famous journal."
+  ],
+  [
+    "Which of the following describes Indian civilization best?",
+    [
+      "Unchanged and dynamic",
+      "Dead",
+      "Weak",
+      "Rigid and backward"
+    ],
+    0,
+    "Character",
+    "HIGH YIELD",
+    "Resilient yet alive."
+  ],
+  [
+    "He uses the metaphor of a bird to describe _______.",
+    [
+      "Mind",
+      "Soul",
+      "Body",
+      "Civilization"
+    ],
+    0,
+    "Metaphor",
+    "HIGH YIELD",
+    "Restless bird metaphor."
+  ],
+  [
+    "Our civilization was not battered down because of _______.",
+    [
+      "Its strong roots",
+      "Its weapons",
+      "Its wealth",
+      "Its large army"
+    ],
+    0,
+    "Defense",
+    "HIGH YIELD",
+    "Cultural resilience."
+  ],
+  [
+    "What is essential for the growth of Indian civilization?",
+    [
+      "Preserving its moral core",
+      "Adopting Western machines",
+      "Urbanization",
+      "Industrial revolution"
+    ],
+    0,
+    "Conclusion",
+    "HIGH YIELD",
+    "Main takeaway of the essay."
   ]
 ]
