@@ -128,5 +128,1201 @@
     "Electric Field Lines",
     "HIGH YIELD",
     "At any single point in space, the resultant electric field vector has only one unique direction."
+  ],
+  [
+    "What is the SI unit of electric charge?",
+    [
+      "Volt",
+      "Coulomb",
+      "Ampere",
+      "Ohm"
+    ],
+    1,
+    "Electric Charge",
+    "HIGH YIELD",
+    "Named after the French physicist Charles-Augustin de Coulomb."
+  ],
+  [
+    "Which of the following is the smallest possible independent charge in nature?",
+    [
+      "1.6 × 10^-19 C",
+      "1 C",
+      "9.1 × 10^-31 C",
+      "3 × 10^8 C"
+    ],
+    0,
+    "Quantization of Charge",
+    "HIGH YIELD",
+    "Charge of an electron or proton represents the elementary charge."
+  ],
+  [
+    "The force between two point charges separated by a distance r is proportional to:",
+    [
+      "r",
+      "r^2",
+      "1/r",
+      "1/r^2"
+    ],
+    3,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Follows the inverse-square law similar to Newton's law of gravitation."
+  ],
+  [
+    "What is the value of permittivity of free space (ε₀) in SI units?",
+    [
+      "8.854 × 10^-12 C^2 N^-1 m^-2",
+      "9 × 10^9 N m^2 C^-2",
+      "3 × 10^8 m/s",
+      "1.6 × 10^-19 C"
+    ],
+    0,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "It measures the ability of a vacuum to permit electric field lines."
+  ],
+  [
+    "The relative permittivity (dielectric constant) of water is:",
+    [
+      "1",
+      "80",
+      "infinity",
+      "0"
+    ],
+    1,
+    "Coulomb's Law in Medium",
+    "HIGH YIELD",
+    "Water has a very high dielectric constant compared to air."
+  ],
+  [
+    "Electric field intensity at a distance r from a point charge q is proportional to:",
+    [
+      "r",
+      "1/r",
+      "1/r^2",
+      "r^2"
+    ],
+    2,
+    "Electric Field",
+    "HIGH YIELD",
+    "Derived from Coulomb's law by dividing force by test charge."
+  ],
+  [
+    "The direction of electric field due to a positive point charge is:",
+    [
+      "Towards the charge",
+      "Away from the charge",
+      "Perpendicular to the position vector",
+      "Zero"
+    ],
+    1,
+    "Electric Field",
+    "HIGH YIELD",
+    "Field lines originate from positive charges and terminate at negative charges."
+  ],
+  [
+    "An electric dipole placed in a uniform electric field experiences:",
+    [
+      "Only a net force",
+      "Only a torque",
+      "Both net force and torque",
+      "Neither force nor torque"
+    ],
+    1,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Equal and opposite forces on charges create a turning effect."
+  ],
+  [
+    "The torque acting on an electric dipole of dipole moment p in a uniform electric field E is given by:",
+    [
+      "p · E",
+      "p × E",
+      "E × p",
+      "p / E"
+    ],
+    1,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Cross product of dipole moment vector and electric field vector."
+  ],
+  [
+    "The electric field at a large distance r from an electric dipole on its axis varies as:",
+    [
+      "1/r",
+      "1/r^2",
+      "1/r^3",
+      "1/r^4"
+    ],
+    2,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "For a dipole, field falls off faster than a point charge."
+  ],
+  [
+    "What is the total electric flux through a closed surface enclosing an electric dipole?",
+    [
+      "q/ε₀",
+      "2q/ε₀",
+      "Zero",
+      "q/2ε₀"
+    ],
+    2,
+    "Gauss's Law",
+    "HIGH YIELD",
+    "Net charge enclosed by a dipole is zero (+q and -q)."
+  ],
+  [
+    "Gauss's law is mathematically expressed as:",
+    [
+      "∮ E · dA = q/ε₀",
+      "∮ E · dA = ε₀/q",
+      "E = F/q",
+      "V = W/q"
+    ],
+    0,
+    "Gauss's Law",
+    "HIGH YIELD",
+    "Relates total flux through a closed surface to enclosed charge."
+  ],
+  [
+    "Electric field due to an infinite thin plane sheet of charge is:",
+    [
+      "Proportional to r",
+      "Independent of distance r",
+      "Inversely proportional to r",
+      "Inversely proportional to r^2"
+    ],
+    1,
+    "Applications of Gauss's Law",
+    "HIGH YIELD",
+    "Uniform field near an infinite sheet, independent of distance."
+  ],
+  [
+    "Electric field inside a uniformly charged spherical shell is:",
+    [
+      "Maximum",
+      "Zero",
+      "Proportional to distance",
+      "Inversely proportional to distance"
+    ],
+    1,
+    "Applications of Gauss's Law",
+    "HIGH YIELD",
+    "No enclosed charge inside a hollow spherical shell."
+  ],
+  [
+    "Dimension of electric charge is:",
+    [
+      "[AT]",
+      "[MLT^-2]",
+      "[A^-1 T]",
+      "[ML^2T^-2]"
+    ],
+    0,
+    "Electric Charge",
+    "HIGH YIELD",
+    "Derived from current (I = Q/t)."
+  ],
+  [
+    "When a body is charged, its mass:",
+    [
+      "Always increases",
+      "Always decreases",
+      "May increase or decrease",
+      "Remains constant"
+    ],
+    2,
+    "Charging by Friction/Induction",
+    "HIGH YIELD",
+    "Gain of electrons increases mass, loss of electrons decreases mass."
+  ],
+  [
+    "The property that charges are additive means:",
+    [
+      "Charges cannot be created",
+      "Total charge is algebraic sum",
+      "Charge is quantized",
+      "Charge is conserved"
+    ],
+    1,
+    "Properties of Electric Charge",
+    "HIGH YIELD",
+    "Charges can be added like scalar numbers with proper signs."
+  ],
+  [
+    "Quantization of charge implies:",
+    [
+      "Charge can have any value",
+      "Charge is an integral multiple of e",
+      "Charge is conserved",
+      "Charge is scalar"
+    ],
+    1,
+    "Quantization of Charge",
+    "HIGH YIELD",
+    "q = ne where n is an integer."
+  ],
+  [
+    "Coulomb force is a:",
+    [
+      "Short range force",
+      "Central force",
+      "Non-conservative force",
+      "Repulsive force always"
+    ],
+    1,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Acts along the line joining the centers of two charges."
+  ],
+  [
+    "The dielectric constant of a metal is:",
+    [
+      "Zero",
+      "One",
+      "Infinity",
+      "Between 0 and 1"
+    ],
+    2,
+    "Dielectrics",
+    "HIGH YIELD",
+    "Electric field inside a conductor/metal is zero."
+  ],
+  [
+    "Electric field lines never intersect each other because:",
+    [
+      "They are parallel",
+      "At intersection point there would be two directions of electric field",
+      "They form closed loops",
+      "They are discontinuous"
+    ],
+    1,
+    "Electric Field Lines",
+    "HIGH YIELD",
+    "A tangent at any point gives a unique direction of the electric field."
+  ],
+  [
+    "Electric field lines can never form closed loops because:",
+    [
+      "Electric field is conservative",
+      "Electric field is non-conservative",
+      "Charges are stationary",
+      "Field lines are imaginary"
+    ],
+    0,
+    "Electric Field Lines",
+    "HIGH YIELD",
+    "Electrostatic forces are conservative, work done in closed loop is zero."
+  ],
+  [
+    "The SI unit of electric dipole moment is:",
+    [
+      "Coulomb-meter (C·m)",
+      "Coulomb/meter",
+      "Newton/Coulomb",
+      "Joule-second"
+    ],
+    0,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Product of magnitude of charge and distance between them (p = q·2a)."
+  ],
+  [
+    "Potential energy of an electric dipole in a uniform electric field is given by:",
+    [
+      "-p · E",
+      "p × E",
+      "p · E",
+      "-p × E"
+    ],
+    0,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Scalar product of dipole moment and electric field with a negative sign."
+  ],
+  [
+    "Stable equilibrium of an electric dipole in an electric field occurs when the angle between p and E is:",
+    [
+      "0°",
+      "90°",
+      "180°",
+      "270°"
+    ],
+    0,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Minimum potential energy state at theta = 0°."
+  ],
+  [
+    "Unstable equilibrium of an electric dipole in an electric field occurs when the angle between p and E is:",
+    [
+      "0°",
+      "90°",
+      "180°",
+      "270°"
+    ],
+    2,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Maximum potential energy state at theta = 180°."
+  ],
+  [
+    "The SI unit of electric flux is:",
+    [
+      "N·m^2/C",
+      "N/C",
+      "C/N·m^2",
+      "V·m"
+    ],
+    0,
+    "Electric Flux",
+    "HIGH YIELD",
+    "Product of electric field and area vector."
+  ],
+  [
+    "Electric flux through a surface is a:",
+    [
+      "Scalar quantity",
+      "Vector quantity",
+      "Tensor",
+      "Dimensionless quantity"
+    ],
+    0,
+    "Electric Flux",
+    "HIGH YIELD",
+    "Dot product of electric field vector and area vector yields a scalar."
+  ],
+  [
+    "If a charge is placed at the center of a cube, the electric flux through one face of the cube is:",
+    [
+      "q/ε₀",
+      "q/6ε₀",
+      "q/4πε₀",
+      "6q/ε₀"
+    ],
+    1,
+    "Gauss's Law",
+    "HIGH YIELD",
+    "A cube has 6 identical faces."
+  ],
+  [
+    "If the radius of a Gaussian spherical surface enclosing a charge q is doubled, the total electric flux passing through the surface will:",
+    [
+      "Be halved",
+      "Be doubled",
+      "Remain unchanged",
+      "Become four times"
+    ],
+    2,
+    "Gauss's Law",
+    "HIGH YIELD",
+    "Flux depends only on the enclosed charge according to Gauss's law."
+  ],
+  [
+    "Surface charge density (σ) is defined as:",
+    [
+      "Charge per unit length",
+      "Charge per unit area",
+      "Charge per unit volume",
+      "Force per unit charge"
+    ],
+    1,
+    "Continuous Charge Distribution",
+    "HIGH YIELD",
+    "sigma = Q / A"
+  ],
+  [
+    "Linear charge density (λ) has the SI unit:",
+    [
+      "C/m",
+      "C/m^2",
+      "C/m^3",
+      "N/C"
+    ],
+    0,
+    "Continuous Charge Distribution",
+    "HIGH YIELD",
+    "Charge per unit length."
+  ],
+  [
+    "Volume charge density (ρ) has the SI unit:",
+    [
+      "C/m",
+      "C/m^2",
+      "C/m^3",
+      "N/C"
+    ],
+    2,
+    "Continuous Charge Distribution",
+    "HIGH YIELD",
+    "Charge per unit volume."
+  ],
+  [
+    "The force between two point charges in a medium of dielectric constant K is:",
+    [
+      "Increased by K times",
+      "Decreased by K times",
+      "Unaffected",
+      "Zero"
+    ],
+    1,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Force in medium is F/K."
+  ],
+  [
+    "A soap bubble is given a positive charge, its radius will:",
+    [
+      "Decrease",
+      "Increase",
+      "Remain unchanged",
+      "Oscillate"
+    ],
+    1,
+    "Electric Field and Pressure",
+    "HIGH YIELD",
+    "Like charges repel each other, expanding the bubble."
+  ],
+  [
+    "Two equal and opposite charges separated by a small distance constitute:",
+    [
+      "An electric monopole",
+      "An electric dipole",
+      "An electric quadrupole",
+      "A magnetic dipole"
+    ],
+    1,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Basic definition of an electric dipole."
+  ],
+  [
+    "The net force on an electric dipole placed in a non-uniform electric field is:",
+    [
+      "Always zero",
+      "Not necessarily zero",
+      "Always maximum",
+      "Equal to torque"
+    ],
+    1,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Non-uniform field exerts unequal forces on the two charges."
+  ],
+  [
+    "Which quantity is a vector?",
+    [
+      "Electric charge",
+      "Electric potential",
+      "Electric flux",
+      "Electric field intensity"
+    ],
+    3,
+    "Electric Field",
+    "HIGH YIELD",
+    "Has both magnitude and direction."
+  ],
+  [
+    "Dimensional formula of permittivity (ε₀) is:",
+    [
+      "[M^-1 L^-3 T^4 A^2]",
+      "[MLT^-3 A^-1]",
+      "[M^-1 L^-3 T^2 A]",
+      "[ML^2 T^-2 A^-2]"
+    ],
+    0,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Derived from F = (1/4πε₀) * (q1q2/r^2)."
+  ],
+  [
+    "The value of 1/(4πε₀) in SI units is:",
+    [
+      "9 × 10^9 N·m^2/C^2",
+      "8.854 × 10^-12 C^2/N·m^2",
+      "3 × 10^8 N/C",
+      "1.6 × 10^-19 N·m^2/C^2"
+    ],
+    0,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Standard electrostatic constant used in calculations."
+  ],
+  [
+    "If an object has a negative charge, it means it has:",
+    [
+      "Excess of protons",
+      "Excess of electrons",
+      "Deficiency of electrons",
+      "Equal protons and electrons"
+    ],
+    1,
+    "Electric Charge",
+    "HIGH YIELD",
+    "Electrons carry negative elementary charge."
+  ],
+  [
+    "Charging a body by rubbing involves the transfer of:",
+    [
+      "Protons",
+      "Neutrons",
+      "Electrons",
+      "Protons and electrons"
+    ],
+    2,
+    "Methods of Charging",
+    "HIGH YIELD",
+    "Outer shell electrons are easily transferred."
+  ],
+  [
+    "The electrostatic force is how many times stronger than gravitational force between two electrons?",
+    [
+      "10^20",
+      "10^30",
+      "10^39",
+      "10^10"
+    ],
+    2,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Comparison of fundamental forces shows gravity is extremely weak at atomic scales."
+  ],
+  [
+    "Superposition principle for electrostatic forces is based on:",
+    [
+      "Newton's third law",
+      "Conservation of energy",
+      "Linearity of electric force",
+      "Gauss's law"
+    ],
+    2,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Total force is vector sum of individual forces."
+  ],
+  [
+    "Electric field lines of a single positive charge are:",
+    [
+      "Circular",
+      "Radial and outward",
+      "Radial and inward",
+      "Parallel straight lines"
+    ],
+    1,
+    "Electric Field Lines",
+    "HIGH YIELD",
+    "Radiate symmetrically outward in all directions."
+  ],
+  [
+    "Electric field lines of a single negative charge are:",
+    [
+      "Circular",
+      "Radial and outward",
+      "Radial and inward",
+      "Parallel straight lines"
+    ],
+    2,
+    "Electric Field Lines",
+    "HIGH YIELD",
+    "Point inwards towards the negative charge."
+  ],
+  [
+    "A metallic spherical shell has a charge Q. The electric field inside the shell is:",
+    [
+      "Q/4πε₀r^2",
+      "Zero",
+      "Uniform but non-zero",
+      "Infinite"
+    ],
+    1,
+    "Conductors and Electrostatics",
+    "HIGH YIELD",
+    "Electrostatic shielding: field inside a conductor is always zero."
+  ],
+  [
+    "The electric potential inside a charged spherical conductor is:",
+    [
+      "Zero",
+      "Same as on the surface",
+      "Proportional to 1/r^2",
+      "Maximum at center"
+    ],
+    1,
+    "Conductors and Electrostatics",
+    "HIGH YIELD",
+    "Potential remains constant throughout the interior of a conductor."
+  ],
+  [
+    "What is the charge on a proton?",
+    [
+      "-1.6 × 10^-19 C",
+      "+1.6 × 10^-19 C",
+      "0 C",
+      "+9.1 × 10^-31 C"
+    ],
+    1,
+    "Electric Charge",
+    "HIGH YIELD",
+    "Elementary positive charge."
+  ],
+  [
+    "Conservation of charge means:",
+    [
+      "Charge can be created",
+      "Total charge in an isolated system is constant",
+      "Charge cannot move",
+      "Charge is always positive"
+    ],
+    1,
+    "Properties of Electric Charge",
+    "HIGH YIELD",
+    "Charge can neither be created nor destroyed, only transferred."
+  ],
+  [
+    "The electric field at the surface of a charged conductor is:",
+    [
+      "Parallel to the surface",
+      "Normal (perpendicular) to the surface",
+      "Zero",
+      "At 45° to the surface"
+    ],
+    1,
+    "Conductors and Electrostatics",
+    "HIGH YIELD",
+    "Tangential component of electric field is zero on a conductor surface."
+  ],
+  [
+    "If a body is charged by induction, the charge acquired is:",
+    [
+      "Always opposite to inducing charge",
+      "Always same as inducing charge",
+      "Zero",
+      "Equal to half the inducing charge"
+    ],
+    0,
+    "Methods of Charging",
+    "HIGH YIELD",
+    "Induction produces opposite polarity on the near face."
+  ],
+  [
+    "Coulomb's law is valid for:",
+    [
+      "Point charges at rest",
+      "Moving charges only",
+      "Any charges at any speed",
+      "Neutral particles"
+    ],
+    0,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Electrostatic laws apply strictly to stationary charges."
+  ],
+  [
+    "Dimensional formula of electric dipole moment is:",
+    [
+      "[ATL]",
+      "[A^-1 T^-1 L]",
+      "[M^0 L^1 T^1 A^1]",
+      "[MLT^-2]"
+    ],
+    2,
+    "Electric Dipole",
+    "CHAPTER MCQ",
+    "p = q * l => [A T] * [L]."
+  ],
+  [
+    "Electric flux is maximum when the angle between electric field and area vector is:",
+    [
+      "0°",
+      "90°",
+      "180°",
+      "45°"
+    ],
+    0,
+    "Electric Flux",
+    "HIGH YIELD",
+    "Phi = E A cos(theta); cos(0°) = 1."
+  ],
+  [
+    "Electric flux is zero when the angle between electric field and area vector is:",
+    [
+      "0°",
+      "90°",
+      "180°",
+      "60°"
+    ],
+    1,
+    "Electric Flux",
+    "HIGH YIELD",
+    "cos(90°) = 0."
+  ],
+  [
+    "The cause of charging is:",
+    [
+      "Transfer of mass",
+      "Transfer of electrons",
+      "Transfer of protons",
+      "Transfer of neutrons"
+    ],
+    1,
+    "Electric Charge",
+    "HIGH YIELD",
+    "Electrons reside in outer orbits and are mobile."
+  ],
+  [
+    "An uncharged metal sphere is placed near a positively charged rod. The net charge on the sphere is:",
+    [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Infinite"
+    ],
+    2,
+    "Methods of Charging",
+    "HIGH YIELD",
+    "Induction redistributes charge internally, net charge remains zero."
+  ],
+  [
+    "The electric field intensity due to an infinite line charge varies with distance r as:",
+    [
+      "1/r",
+      "1/r^2",
+      "r",
+      "1/r^3"
+    ],
+    0,
+    "Applications of Gauss's Law",
+    "HIGH YIELD",
+    "Derived using cylindrical Gaussian surface."
+  ],
+  [
+    "A point charge q is placed at a distance a/2 above the center of a square of side a. The electric flux through the square is:",
+    [
+      "q/ε₀",
+      "q/6ε₀",
+      "q/4πε₀",
+      "Zero"
+    ],
+    0,
+    "Gauss's Law",
+    "HIGH YIELD",
+    "Think of a closed cube of side a enclosing the charge."
+  ],
+  [
+    "Which of the following cannot be a value of charge on a body?",
+    [
+      "1.6 × 10^-19 C",
+      "3.2 × 10^-19 C",
+      "4.5 × 10^-19 C",
+      "6.4 × 10^-19 C"
+    ],
+    2,
+    "Quantization of Charge",
+    "HIGH YIELD",
+    "Must be an integral multiple of 1.6 × 10^-19 C."
+  ],
+  [
+    "The unit of electric field intensity is:",
+    [
+      "N/C",
+      "V/m",
+      "Both N/C and V/m",
+      "J/C"
+    ],
+    2,
+    "Electric Field",
+    "HIGH YIELD",
+    "Both are standard SI units for electric field."
+  ],
+  [
+    "Force acting on a test charge q₀ in an electric field E is:",
+    [
+      "F = q₀ / E",
+      "F = E / q₀",
+      "F = q₀ E",
+      "F = q₀ E^2"
+    ],
+    2,
+    "Electric Field",
+    "HIGH YIELD",
+    "Definition of electric field E = F / q₀."
+  ],
+  [
+    "The electric field inside a hollow charged conductor is zero. This is a consequence of:",
+    [
+      "Coulomb's Law",
+      "Gauss's Law",
+      "Faraday's Law",
+      "Lenz's Law"
+    ],
+    1,
+    "Gauss's Law",
+    "HIGH YIELD",
+    "Spherical symmetry and Gauss's law prove zero interior field."
+  ],
+  [
+    "Two point charges +q and -q are separated by distance 2a. The electric dipole moment is:",
+    [
+      "qa",
+      "2qa",
+      "qa/2",
+      "4qa"
+    ],
+    1,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Magnitude is charge multiplied by total separation (2a)."
+  ],
+  [
+    "What happens to the force between two charges if the distance between them is halved?",
+    [
+      "Halved",
+      "Doubled",
+      "Quadrupled",
+      "Increased by 4 times"
+    ],
+    3,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Inverse square law: F proportional to 1/r^2."
+  ],
+  [
+    "The ratio of electric force to gravitational force between two protons is of the order of:",
+    [
+      "10^36",
+      "10^-36",
+      "10^10",
+      "1"
+    ],
+    0,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Electrostatic repulsion dwarfs gravitational attraction at subatomic level."
+  ],
+  [
+    "Electric field lines start from ________ and end at ________.",
+    [
+      "Negative charge, Positive charge",
+      "Positive charge, Negative charge",
+      "Infinity, Infinity",
+      "Conductor, Insulator"
+    ],
+    1,
+    "Electric Field Lines",
+    "HIGH YIELD",
+    "Standard convention for mapping electric fields."
+  ],
+  [
+    "The total flux through any closed surface depends upon:",
+    [
+      "Shape of the surface",
+      "Size of the surface",
+      "Charge enclosed by the surface",
+      "Location of charges outside"
+    ],
+    2,
+    "Gauss's Law",
+    "HIGH YIELD",
+    "Gauss's law states flux depends solely on enclosed charge."
+  ],
+  [
+    "When air is replaced by a dielectric medium of constant K, the electrostatic force between charges:",
+    [
+      "Increases K times",
+      "Decreases K times",
+      "Remains unchanged",
+      "Becomes zero"
+    ],
+    1,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Medium polarization reduces the net electric force."
+  ],
+  [
+    "A glass rod rubbed with silk acquires:",
+    [
+      "Negative charge",
+      "Positive charge",
+      "No charge",
+      "Both positive and negative charge"
+    ],
+    1,
+    "Electric Charge",
+    "HIGH YIELD",
+    "Classic frictional electrification example."
+  ],
+  [
+    "An ebonite rod rubbed with fur acquires:",
+    [
+      "Positive charge",
+      "Negative charge",
+      "No charge",
+      "Magnetic property"
+    ],
+    1,
+    "Electric Charge",
+    "HIGH YIELD",
+    "Fur loses electrons to ebonite."
+  ],
+  [
+    "The dimensional formula of electric potential is same as:",
+    [
+      "Work per unit charge",
+      "Force per unit charge",
+      "Energy per unit volume",
+      "Torque"
+    ],
+    0,
+    "Electric Field and Potential",
+    "HIGH YIELD",
+    "V = W/q."
+  ],
+  [
+    "The work done in moving a test charge along an equipotential surface is:",
+    [
+      "Maximum",
+      "Minimum",
+      "Zero",
+      "Infinite"
+    ],
+    2,
+    "Electric Field",
+    "HIGH YIELD",
+    "No potential difference means zero work done (W = q ΔV)."
+  ],
+  [
+    "Equipotential surfaces are always ________ to electric field lines.",
+    [
+      "Parallel",
+      "Perpendicular",
+      "At 45°",
+      "At 60°"
+    ],
+    1,
+    "Electric Field",
+    "HIGH YIELD",
+    "Electric field is always in the direction of steepest potential drop, normal to equipotential surfaces."
+  ],
+  [
+    "The magnitude of electric field due to a point charge q at distance r is:",
+    [
+      "kq/r",
+      "kq/r^2",
+      "kq^2/r",
+      "kq/r^3"
+    ],
+    1,
+    "Electric Field",
+    "HIGH YIELD",
+    "E = (1/4πε₀) * (q/r^2)."
+  ],
+  [
+    "The electric field at an equatorial point of an electric dipole varies with distance r as:",
+    [
+      "1/r",
+      "1/r^2",
+      "1/r^3",
+      "1/r^4"
+    ],
+    2,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Dipole electric field falls off as cube of distance."
+  ],
+  [
+    "The electric field at an axial point of an electric dipole varies with distance r as:",
+    [
+      "1/r",
+      "1/r^2",
+      "1/r^3",
+      "1/r^4"
+    ],
+    2,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Both axial and equatorial fields for short dipoles fall off as 1/r^3."
+  ],
+  [
+    "If the distance between two point charges is tripled, the electrostatic force between them becomes:",
+    [
+      "3 times",
+      "1/3 times",
+      "9 times",
+      "1/9 times"
+    ],
+    3,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "Inverse square law: force scales as 1/3^2 = 1/9."
+  ],
+  [
+    "Which of the following is conserved in an isolated system of charges?",
+    [
+      "Only positive charges",
+      "Only negative charges",
+      "Total algebraic charge",
+      "Total mass only"
+    ],
+    2,
+    "Properties of Electric Charge",
+    "HIGH YIELD",
+    "Law of conservation of charge applies algebraically."
+  ],
+  [
+    "A region surrounding a stationary electric charge contains:",
+    [
+      "Only electric field",
+      "Only magnetic field",
+      "Both electric and magnetic fields",
+      "Electromagnetic waves"
+    ],
+    0,
+    "Electric Field",
+    "HIGH YIELD",
+    "Stationary charges produce only electric fields; moving charges produce magnetic fields too."
+  ],
+  [
+    "The electric field lines of a positive and negative charge system resemble the electric field of:",
+    [
+      "A point charge",
+      "An electric dipole",
+      "A quadrupole",
+      "A uniform field"
+    ],
+    1,
+    "Electric Field Lines",
+    "HIGH YIELD",
+    "Two opposite charges close together form a dipole."
+  ],
+  [
+    "What is the total charge of an electric dipole?",
+    [
+      "+q",
+      "-q",
+      "Zero",
+      "2q"
+    ],
+    2,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Consists of +q and -q, summing to zero net charge."
+  ],
+  [
+    "The force between two charges is F. If the magnitude of each charge is doubled and distance is halved, the new force is:",
+    [
+      "F",
+      "4F",
+      "8F",
+      "16F"
+    ],
+    3,
+    "Coulomb's Law",
+    "HIGH YIELD",
+    "F' = k * (2q1)(2q2) / (r/2)^2 = 16 * [k q1 q2 / r^2]."
+  ],
+  [
+    "The unit of surface charge density (σ) is:",
+    [
+      "C/m",
+      "C/m^2",
+      "C/m^3",
+      "N/C"
+    ],
+    1,
+    "Continuous Charge Distribution",
+    "HIGH YIELD",
+    "Charge divided by area."
+  ],
+  [
+    "Gauss's law is most useful for calculating electric field when the system has:",
+    [
+      "No symmetry",
+      "High degree of symmetry",
+      "Only one charge",
+      "Random charge distribution"
+    ],
+    1,
+    "Gauss's Law",
+    "HIGH YIELD",
+    "Symmetry (spherical, cylindrical, planar) simplifies surface integrals."
+  ],
+  [
+    "The electric flux through a closed surface depends on:",
+    [
+      "Volume of the surface",
+      "Net charge enclosed",
+      "Shape of the surface",
+      "Position of charges outside"
+    ],
+    1,
+    "Gauss's Law",
+    "HIGH YIELD",
+    "Φ = q_enclosed / ε₀."
+  ],
+  [
+    "If a body has a positive charge of 1 Coulomb, number of missing electrons is approximately:",
+    [
+      "6.25 × 10^18",
+      "1.6 × 10^-19",
+      "9.1 × 10^31",
+      "3 × 10^8"
+    ],
+    0,
+    "Quantization of Charge",
+    "HIGH YIELD",
+    "n = Q / e = 1 / (1.6 × 10^-19)."
+  ],
+  [
+    "The electric field lines of a uniform electric field are:",
+    [
+      "Converging",
+      "Diverging",
+      "Parallel and equidistant",
+      "Circles"
+    ],
+    2,
+    "Electric Field Lines",
+    "HIGH YIELD",
+    "Uniform fields have constant magnitude and direction represented by parallel lines."
+  ],
+  [
+    "An electric dipole in a non-uniform electric field experiences:",
+    [
+      "Only force",
+      "Only torque",
+      "Both force and torque",
+      "Neither force nor torque"
+    ],
+    2,
+    "Electric Dipole",
+    "HIGH YIELD",
+    "Net force due to field gradient and torque due to orientation."
+  ],
+  [
+    "The dimensional formula of electric flux is:",
+    [
+      "[ML^3 T^-3 A^-1]",
+      "[ML^2 T^-2 A^-1]",
+      "[MLT^-2 A^-1]",
+      "[M^0 L^2 T^-2 A^-2]"
+    ],
+    0,
+    "Electric Flux",
+    "HIGH YIELD",
+    "Φ = E * A = [MLT^-3 A^-1] * [L^2]."
+  ],
+  [
+    "The potential energy of two point charges q1 and q2 separated by distance r is:",
+    [
+      "kq1q2/r",
+      "kq1q2/r^2",
+      "kq1q2^2/r",
+      "zero"
+    ],
+    0,
+    "Electrostatic Potential Energy",
+    "HIGH YIELD",
+    "Work done in bringing charges together from infinity."
   ]
 ]
