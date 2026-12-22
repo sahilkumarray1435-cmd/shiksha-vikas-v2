@@ -1,101 +1,122 @@
 {
   "schemaVersion": 2,
-  "summary": "Reproduction ensures continuity of species. Sexual reproduction involves fusion of male and female gametes, giving rise to genetically diverse offspring. Asexual reproduction produces clones without gamete fusion, common in lower organisms. Hormonal regulation and gametogenesis are central to both modes.",
+  "summary": "Reproduction in organisms includes asexual and sexual modes, distinct life‑cycle patterns (haplontic, diplontic, haplodiplontic), and key events before and after fertilisation. Remember examples for each mode and the significance of alternation of generations in plants.",
   "sections": [
     {
       "heading": "⚡ 60-Second Chapter Overview",
       "points": [
-        "Reproduction ensures continuity of species. Sexual reproduction involves fusion of male and female gametes, giving rise to genetically diverse offspring. Asexual reproduction produces clones without gamete fusion, common in lower organisms. Hormonal regulation and gametogenesis are central to both modes."
+        "Reproduction in organisms includes asexual and sexual modes, distinct life‑cycle patterns (haplontic, diplontic, haplodiplontic), and key events before and after fertilisation. Remember examples for each mode and the significance of alternation of generations in plants."
       ]
     },
     {
       "heading": "🎯 High-Yield Exam Points",
       "points": [
-        "Sexual reproduction = fertilisation of haploid male gamete (sperm) with haploid female gamete (ovum).",
-        "Asexual reproduction produces offspring genetically identical to parent; examples: binary fission, budding, vegetative propagation.",
-        "Spermatogenesis: Spermatogonia → Primary spermatocyte → Secondary spermatocyte → Spermatid → Spermatozoa (S P O R E).",
-        "Oogenesis: Oogonia → Primary oocyte → Secondary oocyte (arrested at metaphase II; completes meiosis II after fertilisation) → Ovum + second polar body.",
-        "Hormones: FSH stimulates gametogenesis; LH triggers ovulation in females and stimulates testosterone production in males.",
-        "Placenta functions: nutrient & gas exchange, waste removal, endocrine (hCG, progesterone).",
-        "Modes of reproduction in plants: Alternation of generations – sporophyte (diploid) and gametophyte (haploid).",
-        "Parthenogenesis: development of embryo from unfertilised egg, seen in some insects and reptiles."
+        "Asexual reproduction produces genetically identical offspring; common types: binary fission, budding, fragmentation, spore formation, vegetative propagation.",
+        "Sexual reproduction involves fusion of haploid gametes → diploid zygote; includes pre‑fertilisation (courtship, gamete release), fertilisation (internal/external), and post‑fertilisation development.",
+        "Life‑cycle patterns: haplontic (haploid dominant, e.g., most algae), diplontic (diploid dominant, e.g., animals), haplodiplontic (alternation of generations, e.g., ferns, mosses).",
+        "In plants, double fertilisation leads to a diploid zygote + a triploid endosperm (e.g., angiosperms).",
+        "Vegetative propagation is a form of asexual reproduction in higher plants via structures like tubers, rhizomes, stolons, and bulbils.",
+        "Fragmentation is common in planarians and some sea‑weeds; each fragment can regenerate a whole organism.",
+        "Budding in hydra and yeast produces a new individual from a parent’s outgrowth without meiosis.",
+        "Spore formation in fungi and ferns allows dispersal and survival under adverse conditions.",
+        "Parental care varies: none in many fish (external fertilisation) to extensive in mammals (internal fertilisation).",
+        "Key terms: gametophyte (haploid), sporophyte (diploid), meiosis → spore, mitosis → gametophyte growth."
       ]
     },
     {
-      "heading": "🧪 Formula / SI Unit / Reaction / Lekhak Parichay",
+      "heading": "Key Terms, Processes & Examples",
       "points": [
-        "Fertilisation — Union of 1♂ + 1♀ gamete → Zygote (2n)",
-        "Spermatogenesis — Duration ≈ 64 days (human); 4 divisions → ~64 sperm per spermatogonium",
-        "Oogenesis — 1 ovum + 3 polar bodies per primary oocyte",
-        "Hormone FSH — Follicle Stimulating Hormone – stimulates gamete maturation",
-        "Hormone LH — Luteinising Hormone – triggers ovulation & testosterone surge",
-        "Placenta — Site of maternal‑fetal exchange; produces hCG, progesterone"
+        "Binary fission — Asexual division in bacteria; parent → two identical cells",
+        "Budding — Asexual outgrowth in yeast & hydra; new individual detaches",
+        "Fragmentation — Asexual regeneration in planaria; each piece forms a complete organism",
+        "Spore formation — Asexual dispersal in fungi & ferns; spores develop into gametophytes",
+        "Vegetative propagation — Asexual in plants via tubers, rhizomes, stolons (e.g., potato)",
+        "Double fertilisation — Angiosperm specific; one sperm + egg → zygote, other sperm + polar nuclei → endosperm",
+        "Haplodiplontic cycle — Alternation of generations; dominant sporophyte in ferns, dominant gametophyte in mosses",
+        "Diplontic cycle — Diploid dominant; animals, most higher plants",
+        "Haplodontic cycle — Haploid dominant; many algae"
       ]
     },
     {
       "heading": "⚖️ Antar Batayein (Comparison)",
       "points": [
         "▸ Important Antar Batayein (2-Mark/5-Mark Favourite) (Asexual Reproduction vs Sexual Reproduction)",
-        "• Number of parents  |  One parent",
-        "• Genetic variation  |  None (clones)",
-        "• Examples  |  Binary fission, budding, vegetative propagation"
+        "• Genetic variation: None (clones)  |  Genetic variation: High (new gene combinations)",
+        "• Number of parents: One parent  |  Number of parents: Two parents",
+        "• Energy & time cost: Low  |  Energy & time cost: High",
+        "• Examples: Binary fission in bacteria, budding in yeast  |  Examples: Gamete fusion in flowering plants",
+        "• Life‑cycle impact: No alternation of generations  |  Life‑cycle impact: Leads to haploid‑diploid alternation"
       ]
     },
     {
       "heading": "🧠 Desi Memory Trick (Mnemonic)",
       "points": [
-        "Spermatogenesis steps: S P O R E – Spermatogonia, Primary spermatocyte, Secondary spermatocyte, Spermatid, Spermatozoa"
+        "Yaad rakhne ki trick: BFSV = Binary fission, Fragmentation, Spore formation, Vegetative propagation – four main asexual modes."
       ]
     },
     {
       "heading": "⚠️ Examiner Trap Alert",
       "points": [
-        "Confusing diploid (2n) and haploid (n) stages – always state chromosome number for each stage.",
-        "Writing 'ovulation' as a hormonal event; actually ovulation is the release of the secondary oocyte, triggered by LH surge.",
-        "Mixing up sporophyte (diploid) and gametophyte (haploid) in plants – remember alternation of generations."
+        "Confusing ‘spore formation’ (asexual) with ‘sporangium’ (structure) – spore is the product, not the process.",
+        "Writing ‘double fertilisation’ occurs in all plants; it is exclusive to angiosperms.",
+        "Mixing up haploid and diploid phases in alternation of generations – remember: gametophyte = haploid, sporophyte = diploid."
       ]
     }
   ],
   "highYield": [
-    "Sexual reproduction = fertilisation of haploid male gamete (sperm) with haploid female gamete (ovum).",
-    "Asexual reproduction produces offspring genetically identical to parent; examples: binary fission, budding, vegetative propagation.",
-    "Spermatogenesis: Spermatogonia → Primary spermatocyte → Secondary spermatocyte → Spermatid → Spermatozoa (S P O R E).",
-    "Oogenesis: Oogonia → Primary oocyte → Secondary oocyte (arrested at metaphase II; completes meiosis II after fertilisation) → Ovum + second polar body.",
-    "Hormones: FSH stimulates gametogenesis; LH triggers ovulation in females and stimulates testosterone production in males.",
-    "Placenta functions: nutrient & gas exchange, waste removal, endocrine (hCG, progesterone).",
-    "Modes of reproduction in plants: Alternation of generations – sporophyte (diploid) and gametophyte (haploid).",
-    "Parthenogenesis: development of embryo from unfertilised egg, seen in some insects and reptiles."
+    "Asexual reproduction produces genetically identical offspring; common types: binary fission, budding, fragmentation, spore formation, vegetative propagation.",
+    "Sexual reproduction involves fusion of haploid gametes → diploid zygote; includes pre‑fertilisation (courtship, gamete release), fertilisation (internal/external), and post‑fertilisation development.",
+    "Life‑cycle patterns: haplontic (haploid dominant, e.g., most algae), diplontic (diploid dominant, e.g., animals), haplodiplontic (alternation of generations, e.g., ferns, mosses).",
+    "In plants, double fertilisation leads to a diploid zygote + a triploid endosperm (e.g., angiosperms).",
+    "Vegetative propagation is a form of asexual reproduction in higher plants via structures like tubers, rhizomes, stolons, and bulbils.",
+    "Fragmentation is common in planarians and some sea‑weeds; each fragment can regenerate a whole organism.",
+    "Budding in hydra and yeast produces a new individual from a parent’s outgrowth without meiosis.",
+    "Spore formation in fungi and ferns allows dispersal and survival under adverse conditions.",
+    "Parental care varies: none in many fish (external fertilisation) to extensive in mammals (internal fertilisation).",
+    "Key terms: gametophyte (haploid), sporophyte (diploid), meiosis → spore, mitosis → gametophyte growth."
   ],
   "factBox": {
-    "title": "🧪 Formula / SI Unit / Reaction / Lekhak Parichay",
+    "title": "Key Terms, Processes & Examples",
     "headers": [
-      "Concept/Name",
-      "Key Detail/Formula/Unit"
+      "Term / Process",
+      "Key Role / Example"
     ],
     "rows": [
       [
-        "Fertilisation",
-        "Union of 1♂ + 1♀ gamete → Zygote (2n)"
+        "Binary fission",
+        "Asexual division in bacteria; parent → two identical cells"
       ],
       [
-        "Spermatogenesis",
-        "Duration ≈ 64 days (human); 4 divisions → ~64 sperm per spermatogonium"
+        "Budding",
+        "Asexual outgrowth in yeast & hydra; new individual detaches"
       ],
       [
-        "Oogenesis",
-        "1 ovum + 3 polar bodies per primary oocyte"
+        "Fragmentation",
+        "Asexual regeneration in planaria; each piece forms a complete organism"
       ],
       [
-        "Hormone FSH",
-        "Follicle Stimulating Hormone – stimulates gamete maturation"
+        "Spore formation",
+        "Asexual dispersal in fungi & ferns; spores develop into gametophytes"
       ],
       [
-        "Hormone LH",
-        "Luteinising Hormone – triggers ovulation & testosterone surge"
+        "Vegetative propagation",
+        "Asexual in plants via tubers, rhizomes, stolons (e.g., potato)"
       ],
       [
-        "Placenta",
-        "Site of maternal‑fetal exchange; produces hCG, progesterone"
+        "Double fertilisation",
+        "Angiosperm specific; one sperm + egg → zygote, other sperm + polar nuclei → endosperm"
+      ],
+      [
+        "Haplodiplontic cycle",
+        "Alternation of generations; dominant sporophyte in ferns, dominant gametophyte in mosses"
+      ],
+      [
+        "Diplontic cycle",
+        "Diploid dominant; animals, most higher plants"
+      ],
+      [
+        "Haplodontic cycle",
+        "Haploid dominant; many algae"
       ]
     ]
   },
@@ -106,29 +127,37 @@
       "colB": "Sexual Reproduction",
       "rows": [
         [
-          "Number of parents",
-          "One parent"
+          "Genetic variation: None (clones)",
+          "Genetic variation: High (new gene combinations)"
         ],
         [
-          "Genetic variation",
-          "None (clones)"
+          "Number of parents: One parent",
+          "Number of parents: Two parents"
         ],
         [
-          "Examples",
-          "Binary fission, budding, vegetative propagation"
+          "Energy & time cost: Low",
+          "Energy & time cost: High"
+        ],
+        [
+          "Examples: Binary fission in bacteria, budding in yeast",
+          "Examples: Gamete fusion in flowering plants"
+        ],
+        [
+          "Life‑cycle impact: No alternation of generations",
+          "Life‑cycle impact: Leads to haploid‑diploid alternation"
         ]
       ]
     }
   ],
   "mnemonics": [
     {
-      "label": "Spermatogenesis steps",
-      "trick": "S P O R E – Spermatogonia, Primary spermatocyte, Secondary spermatocyte, Spermatid, Spermatozoa"
+      "label": "Yaad rakhne ki trick",
+      "trick": "BFSV = Binary fission, Fragmentation, Spore formation, Vegetative propagation – four main asexual modes."
     }
   ],
   "traps": [
-    "Confusing diploid (2n) and haploid (n) stages – always state chromosome number for each stage.",
-    "Writing 'ovulation' as a hormonal event; actually ovulation is the release of the secondary oocyte, triggered by LH surge.",
-    "Mixing up sporophyte (diploid) and gametophyte (haploid) in plants – remember alternation of generations."
+    "Confusing ‘spore formation’ (asexual) with ‘sporangium’ (structure) – spore is the product, not the process.",
+    "Writing ‘double fertilisation’ occurs in all plants; it is exclusive to angiosperms.",
+    "Mixing up haploid and diploid phases in alternation of generations – remember: gametophyte = haploid, sporophyte = diploid."
   ]
 }

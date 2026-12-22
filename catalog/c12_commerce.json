@@ -47,7 +47,7 @@
       "mcqCount": 30,
       "mcqRev": 2,
       "notesPack": "packs/c12/common/hindi/hindi-1_notes.json",
-      "notesRev": 1
+      "notesRev": 2
     },
     {
       "sub": "hindi",
@@ -1537,8 +1537,8 @@
       }
     }
   },
-  "rev": 18,
-  "updatedAt": 1797946323367,
+  "rev": 19,
+  "updatedAt": 1797947294569,
   "modelSetsSubj": {
     "hindi": {
       "1": {

@@ -47,7 +47,7 @@
       "mcqCount": 30,
       "mcqRev": 2,
       "notesPack": "packs/c12/common/hindi/hindi-1_notes.json",
-      "notesRev": 1
+      "notesRev": 2
     },
     {
       "sub": "hindi",
@@ -959,11 +959,11 @@
       "mcqPack": "c12/science/biology/biology-1_mcq.json",
       "mcqCount": 5,
       "notesPack_hi": "packs/c12/science/biology/biology-1_notes_hi.json",
-      "notesRev_hi": 1,
+      "notesRev_hi": 2,
       "notesPack": "packs/c12/science/biology/biology-1_notes_hi.json",
       "notesRev": 1,
       "notesPack_en": "packs/c12/science/biology/biology-1_notes_en.json",
-      "notesRev_en": 1
+      "notesRev_en": 2
     },
     {
       "sub": "biology",
@@ -1754,8 +1754,8 @@
       }
     }
   },
-  "rev": 20,
-  "updatedAt": 1797946350875,
+  "rev": 23,
+  "updatedAt": 1797947335494,
   "modelSetsSubj": {
     "hindi": {
       "1": {
