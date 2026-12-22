@@ -1737,9 +1737,15 @@
         "count": 132,
         "rev": 1,
         "updatedAt": 1797908124322
+      },
+      "3": {
+        "pack": "packs/c12/common/model_sets/hindi_set3.json",
+        "count": 103,
+        "rev": 1,
+        "updatedAt": 1797908536516
       }
     }
   },
-  "rev": 12,
-  "updatedAt": 1797908124323
+  "rev": 13,
+  "updatedAt": 1797908536516
 }
