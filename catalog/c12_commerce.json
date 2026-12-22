@@ -1535,6 +1535,16 @@
       }
     }
   },
-  "rev": 15,
-  "updatedAt": 1797915170635
+  "rev": 16,
+  "updatedAt": 1797916623263,
+  "modelSetsSubj": {
+    "hindi": {
+      "1": {
+        "pack": "packs/c12/common/model_sets_subj/hindi_set1_subj.json",
+        "count": 20,
+        "rev": 1,
+        "updatedAt": 1797916623263
+      }
+    }
+  }
 }
