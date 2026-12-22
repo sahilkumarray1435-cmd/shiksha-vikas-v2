@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "summary": "Reproductive health ensures safe, responsible sexual life and healthy offspring. It covers contraception, family planning, STIs, adolescent health and maternal care. Awareness, education and services reduce infertility and mortality.",
+  "sections": [
+    {
+      "heading": "⚡ 60-Second Chapter Overview",
+      "points": [
+        "Reproductive health ensures safe, responsible sexual life and healthy offspring. It covers contraception, family planning, STIs, adolescent health and maternal care. Awareness, education and services reduce infertility and mortality."
+      ]
+    },
+    {
+      "heading": "🎯 High-Yield Exam Points",
+      "points": [
+        "Reproductive health = physical, mental, social well-being in all reproductive processes.",
+        "Contraception prevents unwanted pregnancy; methods are barrier, hormonal, intra-uterine, and sterilisation.",
+        "Family planning includes spacing and limiting births using contraceptives and education.",
+        "STIs (including HIV/AIDS) are transmitted sexually; safe sex and condom use are primary control.",
+        "Maternal Mortality Ratio (MMR) = number of maternal deaths per 100,000 live births.",
+        "Adolescent reproductive health focuses on puberty, nutrition, safe sex and counselling.",
+        "Infertility = failure to conceive after 1 year of regular unprotected intercourse; treatable causes exist.",
+        "Reproductive health education (RHE) in schools reduces myths and promotes responsible behaviour."
+      ]
+    },
+    {
+      "heading": "Key Terms, Processes & Examples",
+      "points": [
+        "Contraception — Prevents unwanted pregnancy; e.g., condom, oral pill",
+        "Family Planning — Controls birth rate; spacing (2-3 yr) or limiting",
+        "STI (Sexually Transmitted Infection) — Disease spread by sexual contact; HIV, syphilis",
+        "RTI (Reproductive Tract Infection) — Infection of genital tract; often non-sexual",
+        "Infertility — Inability to conceive; male factor (low sperm) or female factor (blocked tubes)",
+        "Maternal Mortality Ratio (MMR) — Indicator of maternal health; lower MMR = better care",
+        "Adolescent Reproductive Health — Addresses puberty, nutrition, safe sex for 10-19 yr",
+        "Barrier Method — Physical block; condom, diaphragm",
+        "Hormonal Method — Alters cycle; oral pill, injectables, implants",
+        "Sterilisation — Permanent; vasectomy (male), tubectomy (female)"
+      ]
+    },
+    {
+      "heading": "⚖️ Antar Batayein (Comparison)",
+      "points": [
+        "▸ Important Comparisons (Contraceptive Methods vs Family Planning Methods)",
+        "• Temporary methods (e.g., condom)  |  Involves spacing and limiting births",
+        "• Reversible methods (e.g., oral pill)  |  Involves education and counselling",
+        "• User-dependent methods (need correct use)  |  Government programmes provide services"
+      ]
+    },
+    {
+      "heading": "🧠 Desi Memory Trick (Mnemonic)",
+      "points": [
+        "Memory Aid: Remember Contraceptive Methods: Barrier, Hormonal, Intra-uterine, Sterilisation"
+      ]
+    },
+    {
+      "heading": "⚠️ Examiner Trap Alert",
+      "points": [
+        "Confusing contraception (method) with family planning (programme) – they are not synonyms.",
+        "Writing MMR as measles-mumps-rubella instead of maternal mortality ratio.",
+        "Omitting male involvement in family planning discussions.",
+        "Mixing up STI (sexually transmitted) with RTI (non-sexual reproductive tract infection)."
+      ]
+    }
+  ],
+  "highYield": [
+    "Reproductive health = physical, mental, social well-being in all reproductive processes.",
+    "Contraception prevents unwanted pregnancy; methods are barrier, hormonal, intra-uterine, and sterilisation.",
+    "Family planning includes spacing and limiting births using contraceptives and education.",
+    "STIs (including HIV/AIDS) are transmitted sexually; safe sex and condom use are primary control.",
+    "Maternal Mortality Ratio (MMR) = number of maternal deaths per 100,000 live births.",
+    "Adolescent reproductive health focuses on puberty, nutrition, safe sex and counselling.",
+    "Infertility = failure to conceive after 1 year of regular unprotected intercourse; treatable causes exist.",
+    "Reproductive health education (RHE) in schools reduces myths and promotes responsible behaviour."
+  ],
+  "factBox": {
+    "title": "Key Terms, Processes & Examples",
+    "headers": [
+      "Term / Process",
+      "Key Role / Example"
+    ],
+    "rows": [
+      [
+        "Contraception",
+        "Prevents unwanted pregnancy; e.g., condom, oral pill"
+      ],
+      [
+        "Family Planning",
+        "Controls birth rate; spacing (2-3 yr) or limiting"
+      ],
+      [
+        "STI (Sexually Transmitted Infection)",
+        "Disease spread by sexual contact; HIV, syphilis"
+      ],
+      [
+        "RTI (Reproductive Tract Infection)",
+        "Infection of genital tract; often non-sexual"
+      ],
+      [
+        "Infertility",
+        "Inability to conceive; male factor (low sperm) or female factor (blocked tubes)"
+      ],
+      [
+        "Maternal Mortality Ratio (MMR)",
+        "Indicator of maternal health; lower MMR = better care"
+      ],
+      [
+        "Adolescent Reproductive Health",
+        "Addresses puberty, nutrition, safe sex for 10-19 yr"
+      ],
+      [
+        "Barrier Method",
+        "Physical block; condom, diaphragm"
+      ],
+      [
+        "Hormonal Method",
+        "Alters cycle; oral pill, injectables, implants"
+      ],
+      [
+        "Sterilisation",
+        "Permanent; vasectomy (male), tubectomy (female)"
+      ]
+    ]
+  },
+  "comparisons": [
+    {
+      "title": "Important Comparisons",
+      "colA": "Contraceptive Methods",
+      "colB": "Family Planning Methods",
+      "rows": [
+        [
+          "Temporary methods (e.g., condom)",
+          "Involves spacing and limiting births"
+        ],
+        [
+          "Reversible methods (e.g., oral pill)",
+          "Involves education and counselling"
+        ],
+        [
+          "User-dependent methods (need correct use)",
+          "Government programmes provide services"
+        ]
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "label": "Memory Aid",
+      "trick": "Remember Contraceptive Methods: Barrier, Hormonal, Intra-uterine, Sterilisation"
+    }
+  ],
+  "traps": [
+    "Confusing contraception (method) with family planning (programme) – they are not synonyms.",
+    "Writing MMR as measles-mumps-rubella instead of maternal mortality ratio.",
+    "Omitting male involvement in family planning discussions.",
+    "Mixing up STI (sexually transmitted) with RTI (non-sexual reproductive tract infection)."
+  ]
+}

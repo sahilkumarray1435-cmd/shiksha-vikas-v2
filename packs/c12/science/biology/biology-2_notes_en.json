@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 2,
+  "summary": "Flowering plants reproduce sexually via pollen and ovule. Microsporogenesis forms pollen grains; megasporogenesis forms the embryo sac. Double fertilization produces a diploid zygote and a triploid endosperm. Fruit and seed develop from ovary and fertilised ovule.",
+  "sections": [
+    {
+      "heading": "⚡ 60-Second Chapter Overview",
+      "points": [
+        "Flowering plants reproduce sexually via pollen and ovule. Microsporogenesis forms pollen grains; megasporogenesis forms the embryo sac. Double fertilization produces a diploid zygote and a triploid endosperm. Fruit and seed develop from ovary and fertilised ovule."
+      ]
+    },
+    {
+      "heading": "🎯 High-Yield Exam Points",
+      "points": [
+        "Microsporogenesis: microspore mother cell → meiosis → 4 microspores → pollen grain (tube cell + generative cell).",
+        "Megasporogenesis: megaspore mother cell → meiosis → 4 megaspores, only one functional → megagametogenesis.",
+        "Megagametogenesis: 3 mitoses → 8 nuclei → 7 cells (egg, 2 synergids, 3 antipodals, central cell with 2 polar nuclei).",
+        "Pollination types: self-pollination (autogamy) and cross-pollination (allogamy) with biotic (insects, birds) or abiotic (wind, water) vectors.",
+        "Double fertilization: one sperm + egg = diploid zygote; other sperm + 2 polar nuclei = triploid endosperm.",
+        "Fruit formation: mature ovary → simple, aggregate or multiple fruit; seed = embryo + endosperm + seed coat.",
+        "Hormonal control: auxin from developing seeds promotes fruit growth; gibberellins stimulate ovary enlargement.",
+        "Advantages of sexual reproduction: genetic variation, adaptation, survival under changing environment."
+      ]
+    },
+    {
+      "heading": "Key Terms, Processes & Examples",
+      "points": [
+        "Microsporogenesis — Meiosis in anther → pollen grain formation",
+        "Megasporogenesis — Meiosis in ovule → functional megaspore",
+        "Embryo sac (female gametophyte) — Site of double fertilization",
+        "Pollination — Transfer of pollen to stigma; e.g., wind-pollinated grasses",
+        "Double fertilization — Produces zygote + endosperm; unique to angiosperms",
+        "Fruit types — Simple fruit – apple; aggregate – strawberry; multiple – pineapple"
+      ]
+    },
+    {
+      "heading": "⚖️ Antar Batayein (Comparison)",
+      "points": [
+        "▸ Important Differences (Self-pollination (Autogamy) vs Cross-pollination (Allogamy))",
+        "• Occurs within same flower or plant  |  Pollen transferred between different plants",
+        "• Usually via gravity or self-compatible stigma  |  Requires vector: insects, wind, water",
+        "• Limited genetic variation  |  Promotes genetic diversity"
+      ]
+    },
+    {
+      "heading": "🧠 Desi Memory Trick (Mnemonic)",
+      "points": [
+        "Memory Aid: Remember Megagametogenesis steps: Mitosis occurs three times, resulting in Egg cell, synergids, antipodals, and central cell with polar nuclei."
+      ]
+    },
+    {
+      "heading": "⚠️ Examiner Trap Alert",
+      "points": [
+        "Confusing number of mitotic divisions: embryo sac forms after 3 mitoses, not 2.",
+        "Omitting the central cell (2 polar nuclei) in double fertilization description."
+      ]
+    }
+  ],
+  "highYield": [
+    "Microsporogenesis: microspore mother cell → meiosis → 4 microspores → pollen grain (tube cell + generative cell).",
+    "Megasporogenesis: megaspore mother cell → meiosis → 4 megaspores, only one functional → megagametogenesis.",
+    "Megagametogenesis: 3 mitoses → 8 nuclei → 7 cells (egg, 2 synergids, 3 antipodals, central cell with 2 polar nuclei).",
+    "Pollination types: self-pollination (autogamy) and cross-pollination (allogamy) with biotic (insects, birds) or abiotic (wind, water) vectors.",
+    "Double fertilization: one sperm + egg = diploid zygote; other sperm + 2 polar nuclei = triploid endosperm.",
+    "Fruit formation: mature ovary → simple, aggregate or multiple fruit; seed = embryo + endosperm + seed coat.",
+    "Hormonal control: auxin from developing seeds promotes fruit growth; gibberellins stimulate ovary enlargement.",
+    "Advantages of sexual reproduction: genetic variation, adaptation, survival under changing environment."
+  ],
+  "factBox": {
+    "title": "Key Terms, Processes & Examples",
+    "headers": [
+      "Term / Process",
+      "Key Role / Example"
+    ],
+    "rows": [
+      [
+        "Microsporogenesis",
+        "Meiosis in anther → pollen grain formation"
+      ],
+      [
+        "Megasporogenesis",
+        "Meiosis in ovule → functional megaspore"
+      ],
+      [
+        "Embryo sac (female gametophyte)",
+        "Site of double fertilization"
+      ],
+      [
+        "Pollination",
+        "Transfer of pollen to stigma; e.g., wind-pollinated grasses"
+      ],
+      [
+        "Double fertilization",
+        "Produces zygote + endosperm; unique to angiosperms"
+      ],
+      [
+        "Fruit types",
+        "Simple fruit – apple; aggregate – strawberry; multiple – pineapple"
+      ]
+    ]
+  },
+  "comparisons": [
+    {
+      "title": "Important Differences",
+      "colA": "Self-pollination (Autogamy)",
+      "colB": "Cross-pollination (Allogamy)",
+      "rows": [
+        [
+          "Occurs within same flower or plant",
+          "Pollen transferred between different plants"
+        ],
+        [
+          "Usually via gravity or self-compatible stigma",
+          "Requires vector: insects, wind, water"
+        ],
+        [
+          "Limited genetic variation",
+          "Promotes genetic diversity"
+        ]
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "label": "Memory Aid",
+      "trick": "Remember Megagametogenesis steps: Mitosis occurs three times, resulting in Egg cell, synergids, antipodals, and central cell with polar nuclei."
+    }
+  ],
+  "traps": [
+    "Confusing number of mitotic divisions: embryo sac forms after 3 mitoses, not 2.",
+    "Omitting the central cell (2 polar nuclei) in double fertilization description."
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "summary": "Mendel ke laws, chromosome theory aur gene interaction ko yaad rakho. Monohybrid aur dihybrid cross ke ratios yaad karo. Sex-linked, multiple-allele aur polygenic inheritance ke examples samjho. Blood groups aur genetic disorders ke inheritance pattern ko revise karo.",
+  "sections": [
+    {
+      "heading": "⚡ 60-Second Chapter Overview",
+      "points": [
+        "Mendel ke laws, chromosome theory aur gene interaction ko yaad rakho. Monohybrid aur dihybrid cross ke ratios yaad karo. Sex-linked, multiple-allele aur polygenic inheritance ke examples samjho. Blood groups aur genetic disorders ke inheritance pattern ko revise karo."
+      ]
+    },
+    {
+      "heading": "🎯 High-Yield Exam Points",
+      "points": [
+        "Mendel ke 2 laws: Segregation (1:1) aur Independent Assortment (9:3:3:1).",
+        "Genotype = genetic constitution; Phenotype = observable trait.",
+        "Allele types: dominant, recessive, co-dominant, incomplete dominance.",
+        "Sex-linked inheritance: X-linked recessive traits affect males more.",
+        "Linkage: genes on same chromosome show <50% recombination; crossing-over gives recombinants.",
+        "Multiple alleles: ABO blood group – IA, IB, i alleles.",
+        "Polygenic inheritance: quantitative traits like skin colour, height.",
+        "Common genetic disorders: hemophilia (X-linked), sickle cell (autosomal recessive), thalassemia (multiple alleles)."
+      ]
+    },
+    {
+      "heading": "Key Terms, Processes & Examples",
+      "points": [
+        "Chromosome theory — Genes located on chromosomes; explains segregation & assortment.",
+        "Segregation — Alleles of a gene separate during gamete formation (Mendel I).",
+        "Independent assortment — Different gene pairs segregate independently (Mendel II).",
+        "Monohybrid cross — Single trait ratio 3:1 (dominant:recessive).",
+        "Dihybrid cross — Two traits ratio 9:3:3:1 (independent).",
+        "Sex-linked trait — X-linked recessive – e.g., hemophilia in males.",
+        "Linkage — Genes on same chromosome; recombination frequency <50%.",
+        "Polygenic inheritance — Multiple genes contribute – e.g., human skin colour."
+      ]
+    },
+    {
+      "heading": "⚖️ Antar Batayein (Comparison)",
+      "points": [
+        "▸ Important Differences (Monohybrid Cross vs Dihybrid Cross)",
+        "• One trait studied  |  Two traits studied simultaneously",
+        "• Phenotypic ratio 3:1  |  Phenotypic ratio 9:3:3:1",
+        "• Assumes independent segregation of one gene  |  Assumes independent assortment of two genes"
+      ]
+    },
+    {
+      "heading": "🧠 Desi Memory Trick (Mnemonic)",
+      "points": [
+        "Memory Aid: Mendel's laws - Segregation and Independent assortment, remember as 'SI'"
+      ]
+    },
+    {
+      "heading": "⚠️ Examiner Trap Alert",
+      "points": [
+        "Do not confuse genotype and phenotype; genotype is internal, phenotype is external.",
+        "In blood group inheritance, IA and IB are co-dominant, i is recessive - avoid confusion to get the correct ratio."
+      ]
+    }
+  ],
+  "highYield": [
+    "Mendel ke 2 laws: Segregation (1:1) aur Independent Assortment (9:3:3:1).",
+    "Genotype = genetic constitution; Phenotype = observable trait.",
+    "Allele types: dominant, recessive, co-dominant, incomplete dominance.",
+    "Sex-linked inheritance: X-linked recessive traits affect males more.",
+    "Linkage: genes on same chromosome show <50% recombination; crossing-over gives recombinants.",
+    "Multiple alleles: ABO blood group – IA, IB, i alleles.",
+    "Polygenic inheritance: quantitative traits like skin colour, height.",
+    "Common genetic disorders: hemophilia (X-linked), sickle cell (autosomal recessive), thalassemia (multiple alleles)."
+  ],
+  "factBox": {
+    "title": "Key Terms, Processes & Examples",
+    "headers": [
+      "Term / Process",
+      "Key Role / Example"
+    ],
+    "rows": [
+      [
+        "Chromosome theory",
+        "Genes located on chromosomes; explains segregation & assortment."
+      ],
+      [
+        "Segregation",
+        "Alleles of a gene separate during gamete formation (Mendel I)."
+      ],
+      [
+        "Independent assortment",
+        "Different gene pairs segregate independently (Mendel II)."
+      ],
+      [
+        "Monohybrid cross",
+        "Single trait ratio 3:1 (dominant:recessive)."
+      ],
+      [
+        "Dihybrid cross",
+        "Two traits ratio 9:3:3:1 (independent)."
+      ],
+      [
+        "Sex-linked trait",
+        "X-linked recessive – e.g., hemophilia in males."
+      ],
+      [
+        "Linkage",
+        "Genes on same chromosome; recombination frequency <50%."
+      ],
+      [
+        "Polygenic inheritance",
+        "Multiple genes contribute – e.g., human skin colour."
+      ]
+    ]
+  },
+  "comparisons": [
+    {
+      "title": "Important Differences",
+      "colA": "Monohybrid Cross",
+      "colB": "Dihybrid Cross",
+      "rows": [
+        [
+          "One trait studied",
+          "Two traits studied simultaneously"
+        ],
+        [
+          "Phenotypic ratio 3:1",
+          "Phenotypic ratio 9:3:3:1"
+        ],
+        [
+          "Assumes independent segregation of one gene",
+          "Assumes independent assortment of two genes"
+        ]
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "label": "Memory Aid",
+      "trick": "Mendel's laws - Segregation and Independent assortment, remember as 'SI'"
+    }
+  ],
+  "traps": [
+    "Do not confuse genotype and phenotype; genotype is internal, phenotype is external.",
+    "In blood group inheritance, IA and IB are co-dominant, i is recessive - avoid confusion to get the correct ratio."
+  ]
+}

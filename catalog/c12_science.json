@@ -976,7 +976,13 @@
       "ncert": [
         "lebo101",
         "lhbo101"
-      ]
+      ],
+      "notesPack_hi": "packs/c12/science/biology/biology-2_notes_hi.json",
+      "notesRev_hi": 1,
+      "notesPack": "packs/c12/science/biology/biology-2_notes_hi.json",
+      "notesRev": 1,
+      "notesPack_en": "packs/c12/science/biology/biology-2_notes_en.json",
+      "notesRev_en": 1
     },
     {
       "sub": "biology",
@@ -989,7 +995,13 @@
       "ncert": [
         "lebo102",
         "lhbo102"
-      ]
+      ],
+      "notesPack_hi": "packs/c12/science/biology/biology-3_notes_hi.json",
+      "notesRev_hi": 1,
+      "notesPack": "packs/c12/science/biology/biology-3_notes_hi.json",
+      "notesRev": 1,
+      "notesPack_en": "packs/c12/science/biology/biology-3_notes_en.json",
+      "notesRev_en": 1
     },
     {
       "sub": "biology",
@@ -1002,7 +1014,13 @@
       "ncert": [
         "lebo103",
         "lhbo103"
-      ]
+      ],
+      "notesPack_hi": "packs/c12/science/biology/biology-4_notes_hi.json",
+      "notesRev_hi": 1,
+      "notesPack": "packs/c12/science/biology/biology-4_notes_hi.json",
+      "notesRev": 1,
+      "notesPack_en": "packs/c12/science/biology/biology-4_notes_en.json",
+      "notesRev_en": 1
     },
     {
       "sub": "biology",
@@ -1015,7 +1033,13 @@
       "ncert": [
         "lebo104",
         "lhbo104"
-      ]
+      ],
+      "notesPack_hi": "packs/c12/science/biology/biology-5_notes_hi.json",
+      "notesRev_hi": 1,
+      "notesPack": "packs/c12/science/biology/biology-5_notes_hi.json",
+      "notesRev": 1,
+      "notesPack_en": "packs/c12/science/biology/biology-5_notes_en.json",
+      "notesRev_en": 1
     },
     {
       "sub": "biology",
@@ -1754,8 +1778,8 @@
       }
     }
   },
-  "rev": 23,
-  "updatedAt": 1797947335494,
+  "rev": 31,
+  "updatedAt": 1797947928520,
   "modelSetsSubj": {
     "hindi": {
       "1": {
