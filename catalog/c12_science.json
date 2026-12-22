@@ -45,7 +45,9 @@
       "ncert": "bseb",
       "mcqPack": "packs/c12/common/hindi/hindi-1_mcq.json",
       "mcqCount": 30,
-      "mcqRev": 2
+      "mcqRev": 2,
+      "notesPack": "packs/c12/common/hindi/hindi-1_notes.json",
+      "notesRev": 1
     },
     {
       "sub": "hindi",
@@ -955,7 +957,13 @@
       "nameHi": "जीवों में जनन",
       "ncert": "ncert",
       "mcqPack": "c12/science/biology/biology-1_mcq.json",
-      "mcqCount": 5
+      "mcqCount": 5,
+      "notesPack_hi": "packs/c12/science/biology/biology-1_notes_hi.json",
+      "notesRev_hi": 1,
+      "notesPack": "packs/c12/science/biology/biology-1_notes_hi.json",
+      "notesRev": 1,
+      "notesPack_en": "packs/c12/science/biology/biology-1_notes_en.json",
+      "notesRev_en": 1
     },
     {
       "sub": "biology",
@@ -1746,8 +1754,8 @@
       }
     }
   },
-  "rev": 17,
-  "updatedAt": 1797916858297,
+  "rev": 20,
+  "updatedAt": 1797946350875,
   "modelSetsSubj": {
     "hindi": {
       "1": {

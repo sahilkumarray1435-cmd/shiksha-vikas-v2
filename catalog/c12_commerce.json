@@ -45,7 +45,9 @@
       "ncert": "bseb",
       "mcqPack": "packs/c12/common/hindi/hindi-1_mcq.json",
       "mcqCount": 30,
-      "mcqRev": 2
+      "mcqRev": 2,
+      "notesPack": "packs/c12/common/hindi/hindi-1_notes.json",
+      "notesRev": 1
     },
     {
       "sub": "hindi",
@@ -1535,8 +1537,8 @@
       }
     }
   },
-  "rev": 17,
-  "updatedAt": 1797916858297,
+  "rev": 18,
+  "updatedAt": 1797946323367,
   "modelSetsSubj": {
     "hindi": {
       "1": {

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 2,
+  "summary": "Reproduction ensures continuity of species. Sexual reproduction involves fusion of male and female gametes, giving rise to genetically diverse offspring. Asexual reproduction produces clones without gamete fusion, common in lower organisms. Hormonal regulation and gametogenesis are central to both modes.",
+  "sections": [
+    {
+      "heading": "⚡ 60-Second Chapter Overview",
+      "points": [
+        "Reproduction ensures continuity of species. Sexual reproduction involves fusion of male and female gametes, giving rise to genetically diverse offspring. Asexual reproduction produces clones without gamete fusion, common in lower organisms. Hormonal regulation and gametogenesis are central to both modes."
+      ]
+    },
+    {
+      "heading": "🎯 High-Yield Exam Points",
+      "points": [
+        "Sexual reproduction = fertilisation of haploid male gamete (sperm) with haploid female gamete (ovum).",
+        "Asexual reproduction produces offspring genetically identical to parent; examples: binary fission, budding, vegetative propagation.",
+        "Spermatogenesis: Spermatogonia → Primary spermatocyte → Secondary spermatocyte → Spermatid → Spermatozoa (S P O R E).",
+        "Oogenesis: Oogonia → Primary oocyte → Secondary oocyte (arrested at metaphase II; completes meiosis II after fertilisation) → Ovum + second polar body.",
+        "Hormones: FSH stimulates gametogenesis; LH triggers ovulation in females and stimulates testosterone production in males.",
+        "Placenta functions: nutrient & gas exchange, waste removal, endocrine (hCG, progesterone).",
+        "Modes of reproduction in plants: Alternation of generations – sporophyte (diploid) and gametophyte (haploid).",
+        "Parthenogenesis: development of embryo from unfertilised egg, seen in some insects and reptiles."
+      ]
+    },
+    {
+      "heading": "🧪 Formula / SI Unit / Reaction / Lekhak Parichay",
+      "points": [
+        "Fertilisation — Union of 1♂ + 1♀ gamete → Zygote (2n)",
+        "Spermatogenesis — Duration ≈ 64 days (human); 4 divisions → ~64 sperm per spermatogonium",
+        "Oogenesis — 1 ovum + 3 polar bodies per primary oocyte",
+        "Hormone FSH — Follicle Stimulating Hormone – stimulates gamete maturation",
+        "Hormone LH — Luteinising Hormone – triggers ovulation & testosterone surge",
+        "Placenta — Site of maternal‑fetal exchange; produces hCG, progesterone"
+      ]
+    },
+    {
+      "heading": "⚖️ Antar Batayein (Comparison)",
+      "points": [
+        "▸ Important Antar Batayein (2-Mark/5-Mark Favourite) (Asexual Reproduction vs Sexual Reproduction)",
+        "• Number of parents  |  One parent",
+        "• Genetic variation  |  None (clones)",
+        "• Examples  |  Binary fission, budding, vegetative propagation"
+      ]
+    },
+    {
+      "heading": "🧠 Desi Memory Trick (Mnemonic)",
+      "points": [
+        "Spermatogenesis steps: S P O R E – Spermatogonia, Primary spermatocyte, Secondary spermatocyte, Spermatid, Spermatozoa"
+      ]
+    },
+    {
+      "heading": "⚠️ Examiner Trap Alert",
+      "points": [
+        "Confusing diploid (2n) and haploid (n) stages – always state chromosome number for each stage.",
+        "Writing 'ovulation' as a hormonal event; actually ovulation is the release of the secondary oocyte, triggered by LH surge.",
+        "Mixing up sporophyte (diploid) and gametophyte (haploid) in plants – remember alternation of generations."
+      ]
+    }
+  ],
+  "highYield": [
+    "Sexual reproduction = fertilisation of haploid male gamete (sperm) with haploid female gamete (ovum).",
+    "Asexual reproduction produces offspring genetically identical to parent; examples: binary fission, budding, vegetative propagation.",
+    "Spermatogenesis: Spermatogonia → Primary spermatocyte → Secondary spermatocyte → Spermatid → Spermatozoa (S P O R E).",
+    "Oogenesis: Oogonia → Primary oocyte → Secondary oocyte (arrested at metaphase II; completes meiosis II after fertilisation) → Ovum + second polar body.",
+    "Hormones: FSH stimulates gametogenesis; LH triggers ovulation in females and stimulates testosterone production in males.",
+    "Placenta functions: nutrient & gas exchange, waste removal, endocrine (hCG, progesterone).",
+    "Modes of reproduction in plants: Alternation of generations – sporophyte (diploid) and gametophyte (haploid).",
+    "Parthenogenesis: development of embryo from unfertilised egg, seen in some insects and reptiles."
+  ],
+  "factBox": {
+    "title": "🧪 Formula / SI Unit / Reaction / Lekhak Parichay",
+    "headers": [
+      "Concept/Name",
+      "Key Detail/Formula/Unit"
+    ],
+    "rows": [
+      [
+        "Fertilisation",
+        "Union of 1♂ + 1♀ gamete → Zygote (2n)"
+      ],
+      [
+        "Spermatogenesis",
+        "Duration ≈ 64 days (human); 4 divisions → ~64 sperm per spermatogonium"
+      ],
+      [
+        "Oogenesis",
+        "1 ovum + 3 polar bodies per primary oocyte"
+      ],
+      [
+        "Hormone FSH",
+        "Follicle Stimulating Hormone – stimulates gamete maturation"
+      ],
+      [
+        "Hormone LH",
+        "Luteinising Hormone – triggers ovulation & testosterone surge"
+      ],
+      [
+        "Placenta",
+        "Site of maternal‑fetal exchange; produces hCG, progesterone"
+      ]
+    ]
+  },
+  "comparisons": [
+    {
+      "title": "Important Antar Batayein (2-Mark/5-Mark Favourite)",
+      "colA": "Asexual Reproduction",
+      "colB": "Sexual Reproduction",
+      "rows": [
+        [
+          "Number of parents",
+          "One parent"
+        ],
+        [
+          "Genetic variation",
+          "None (clones)"
+        ],
+        [
+          "Examples",
+          "Binary fission, budding, vegetative propagation"
+        ]
+      ]
+    }
+  ],
+  "mnemonics": [
+    {
+      "label": "Spermatogenesis steps",
+      "trick": "S P O R E – Spermatogonia, Primary spermatocyte, Secondary spermatocyte, Spermatid, Spermatozoa"
+    }
+  ],
+  "traps": [
+    "Confusing diploid (2n) and haploid (n) stages – always state chromosome number for each stage.",
+    "Writing 'ovulation' as a hormonal event; actually ovulation is the release of the secondary oocyte, triggered by LH surge.",
+    "Mixing up sporophyte (diploid) and gametophyte (haploid) in plants – remember alternation of generations."
+  ]
+}
