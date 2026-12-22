@@ -1,51 +1,51 @@
 {
   "version": 2,
-  "updatedAt": 1797901430704,
+  "updatedAt": 1797914979232,
   "streams": {
     "c12_science": {
       "catalog": "catalog/c12_science.json",
       "chapters": 149,
-      "rev": 11
+      "rev": 14
     },
     "c12_arts": {
       "catalog": "catalog/c12_arts.json",
-      "chapters": 159,
-      "rev": 11
+      "chapters": 162,
+      "rev": 14
     },
     "c12_commerce": {
       "catalog": "catalog/c12_commerce.json",
       "chapters": 136,
-      "rev": 11
+      "rev": 14
     },
     "c11_science": {
       "catalog": "catalog/c11_science.json",
       "chapters": 119,
-      "rev": 2
+      "rev": 3
     },
     "c11_arts": {
       "catalog": "catalog/c11_arts.json",
-      "chapters": 128,
-      "rev": 2
+      "chapters": 121,
+      "rev": 3
     },
     "c11_commerce": {
       "catalog": "catalog/c11_commerce.json",
       "chapters": 100,
-      "rev": 2
+      "rev": 3
     },
     "c10": {
       "catalog": "catalog/c10.json",
-      "chapters": 125,
-      "rev": 2
+      "chapters": 135,
+      "rev": 3
     },
     "c9": {
       "catalog": "catalog/c9.json",
       "chapters": 102,
-      "rev": 2
+      "rev": 3
     },
     "c8": {
       "catalog": "catalog/c8.json",
       "chapters": 105,
-      "rev": 2
+      "rev": 3
     }
   },
   "catalogs": {
