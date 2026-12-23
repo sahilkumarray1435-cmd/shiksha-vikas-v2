@@ -1,0 +1,68 @@
+[
+  {
+    "marks": 2,
+    "tag": "VVI / High-Yield",
+    "question": "What is an essay in English composition?",
+    "answer": "An essay is a focused piece of writing that expresses the author's argument, perspective, or analysis regarding a specific subject. It typically follows a structured format consisting of an INTRODUCTION, body paragraphs, and a CONCLUSION."
+  },
+  {
+    "marks": 2,
+    "tag": "VVI / High-Yield",
+    "question": "State two essential features of a good essay.",
+    "answer": "Two essential features of a good essay are UNITY (focusing on one central theme) and COHERENCE (logical transition of ideas between sentences and paragraphs), both supported by relevant examples and clear organization."
+  },
+  {
+    "marks": 2,
+    "tag": "VVI / High-Yield",
+    "question": "Name the four primary types of essays commonly taught in writing.",
+    "answer": "The four primary types of essays are NARRATIVE (telling a story), DESCRIPTIVE (painting a picture with words), EXPOSITORY (explaining a topic), and PERSUASIVE (convincing the reader of a viewpoint)."
+  },
+  {
+    "marks": 5,
+    "tag": "VVI / High-Yield",
+    "question": "Explain the standard structural framework of an essay with suitable guidelines for each section.",
+    "answer": "A standard essay structure ensures clarity and logical progression of arguments. It is divided into three main components: the introduction, the body, and the conclusion. Each part plays a vital role in effectively communicating the author's message to the reader.",
+    "steps": [
+      {
+        "title": "Step 1: Introduction",
+        "text": "Start with a hook to grab attention, provide background context, and end with a clear thesis statement outlining the main argument."
+      },
+      {
+        "title": "Step 2: Body Paragraphs",
+        "text": "Develop main points in separate paragraphs. Each paragraph should have a topic sentence, supporting evidence, and a concluding link."
+      },
+      {
+        "title": "Step 3: Conclusion",
+        "text": "Restate the thesis in different words, summarize the core arguments, and leave the reader with a final impactful thought."
+      },
+      {
+        "title": "Step 4: Revision and Polish",
+        "text": "Review the draft for grammatical accuracy, spelling errors, and smooth transitions between paragraphs."
+      }
+    ]
+  },
+  {
+    "marks": 5,
+    "tag": "VVI / High-Yield",
+    "question": "Discuss the key steps involved in writing an effective essay during an examination.",
+    "answer": "Writing a high‑scoring essay in an examination requires careful planning, time management, and structured expression. Students must avoid rambling, stick strictly to the prompt, and maintain good vocabulary and grammatical precision.",
+    "steps": [
+      {
+        "title": "Step 1: Topic Selection and Brainstorming",
+        "text": "Choose the topic you know best. Spend 5 minutes jotting down rough points, vocabulary words, and arguments on a margin."
+      },
+      {
+        "title": "Step 2: Outline Creation",
+        "text": "Organize brainstormed points into an introduction, three body paragraphs, and a conclusion to maintain logical flow."
+      },
+      {
+        "title": "Step 3: Drafting with Precision",
+        "text": "Write clearly using formal language. Ensure paragraph breaks are distinct and avoid repetitive sentence structures."
+      },
+      {
+        "title": "Step 4: Final Proofreading",
+        "text": "Reserve the last 3 to 5 minutes to check for spelling mistakes, punctuation errors, and incomplete sentences."
+      }
+    ]
+  }
+]

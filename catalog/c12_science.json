@@ -927,7 +927,10 @@
       "id": "english-38",
       "name": "Essay",
       "grpHi": "व्याकरण एवं लेखन",
-      "ncert": "bseb"
+      "ncert": "bseb",
+      "subjPack": "packs/c12/common/english/english-38_subj.json",
+      "subjCount": 5,
+      "subjRev": 1
     },
     {
       "sub": "english",
@@ -1788,6 +1791,6 @@
       }
     }
   },
-  "rev": 32,
-  "updatedAt": 1797951880647
+  "rev": 33,
+  "updatedAt": 1797985848626
 }
